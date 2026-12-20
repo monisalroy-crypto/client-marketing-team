@@ -4,6 +4,15 @@ A free, beginner-friendly AI marketing assistant for small businesses, entrepren
 
 **It is a marketing assistant, not an autonomous agency.** It drafts and advises; a human approves all content, every spending decision and every public statement.
 
+## Download (no GitHub account needed)
+
+Click a link and the file downloads straight away.
+
+- **For Claude:** [client-marketing-team.skill](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/client-marketing-team.skill)
+- **For ChatGPT, Gemini, Copilot and other AIs:** [starter instructions](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/portable/starter-instructions.md) and [full skill in one file](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/portable/client-marketing-team-all-in-one.md)
+- **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.1.docx)
+- **Everything at once:** [download all files as a zip](https://github.com/monisalroy-crypto/client-marketing-team/archive/refs/heads/main.zip)
+
 ## What makes it different
 
 - **Honest copy:** it uses only facts the owner gave. Anything else goes in [brackets] or becomes a question, and each piece of copy ends with a "Facts used" line.
@@ -39,6 +48,10 @@ Menu names change often, so check your assistant's own help pages for where inst
 ## Important
 
 This assistant gives general marketing guidance, not legal, tax or financial advice. Rules on advertising, email, privacy and health or money claims vary by country and change over time; confirm anything important with the official source or a qualified adviser.
+
+## Contributing and changes
+
+See `CONTRIBUTING.md` to report problems, share test results from other AIs or suggest improvements, and `CHANGELOG.md` for the version history.
 
 ## License
 

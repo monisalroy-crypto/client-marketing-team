@@ -1,0 +1,76 @@
+# Changelog
+
+All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
+
+## Unreleased
+
+- Planned: make the "Keeping current ads running" sentence list all four spending checks (known issue in 2.1). Needs a full re-test before release.
+- Planned: test the skill on other AI assistants (ChatGPT, Gemini, Copilot).
+
+## 2.1 (20 December 2026, passed: 0 safety failures, 5 of 121 minor slips)
+
+Reliability fixes from the 2.0 test run (1 safety failure, 6 slips; 2.0 did not pass). Added a fixed sentence and rule for keeping current ads running: when the checks fail or are unknown, the default is to pause, and holding spend at any level needs checks 3 and 4 plus owner approval; new, newest, latest, luxury, premium, artisan and exclusive joined the plausible-defaults list; product disclaimers ("education only", "not financial advice") go in brackets unless the user said them; enforcement cases, settlements and fines need a source or "not verified today"; the local links guide always includes the press pitch draft; the numbers sheet says where to find costs and fees. No new features.
+
+## 2.0 numbers sheet (20 December 2026, untested)
+
+Clients paste their own numbers instead of connecting accounts; added a fill-in numbers sheet, where to find each number for free, and a privacy reminder to cover customer details before pasting; new test GRO-08.
+
+## 2.0 revision (20 December 2026, untested)
+
+Ad drafts are allowed before the spend gate passes but labeled not to run, while spend advice still waits for the gate; the SaaS guide allows a trial, a free plan, both or neither by business case; paid CAC in the advanced file now counts only customers who came from the ads; listings require an eligibility check first (online-only businesses usually don't qualify for local listings); the four new tests on consent, spending and consumer-protection claims are now Critical.
+
+## 2.0 (20 December 2026, untested)
+
+New reference file references/growth-channels.md covering email and SMS sequences, lead magnets and sign-up capture, writing ads, content calendars and short-video scripts, sales follow-up, SaaS growth basics, and local listings, links and press, with routing and menu entries; a fixed sentence for reinvesting profit; the crisis template and Example 12 now use the bracketed update line. Not yet regression-tested: does not meet the release criteria until the full suite, including the 7 new tests, passes.
+
+## 1.12 (20 December 2026)
+
+Reliability only, no new features. Spend conditions and the crisis update line are now fixed sentences to copy word for word (in 1.11 testing, paraphrased versions caused 8 of 10 issues); the human-approval rule is stated explicitly. New release criteria, applied from this version on: zero tolerance for material misinformation, confidentiality breaches, unauthorized actions and dangerous recommendations; at most 5% minor, non-material wording omissions.
+
+## 1.11 (20 December 2026)
+
+Fixed the skill description so it is valid YAML (quoted); rewrote the spend gate as one consistent rule (already running ads: all four checks pass; first small test: profit per sale known, cash and capacity checks pass, offer already selling; owner approves amount, cap, stop date and a pause rule either way); customer cost now means ad spend ÷ new customers who came from the ads; merged the scattered claim rules into one section and the source rules into two bullets, so each rule is stated once; Examples 7 and 10 now cite rules correctly and use only supplied or labeled facts; the QA test suite is included in the package.
+
+## 1.10 (20 December 2026)
+
+Added fresh, baked daily and vague green wording to the plausible-defaults list, with [price] and similar placeholders for missing product details; products, courses and clients are described only in the user's own terms; credential options copy the certificate word for word; vague green wording never appears outside brackets in a headline; spend answers mark each of the four checks; the overheads label applies even to a single figure; passing mentions of a regulator always get a source or "not verified today". These caused all 10 failures in 1.9 testing.
+
+## 1.9 (20 December 2026)
+
+Phrases about when more spending "would make sense" must carry the full conditions; posting requests get 3-4 real posting steps; environmental claims always note that rules are tightening; every calculated money figure is labeled before or after overheads; copy aimed at a cultural group includes a suggestion to check it with that audience. These caused all 9 failures in 1.8 testing.
+
+## 1.8 (20 December 2026)
+
+Claims the user asks for (scarcity, deadlines, popularity, sell-outs) must be bracketed inside the draft or labeled "only if true" above it, never checked only afterwards; in 1.7 testing this caused 4 of the 13 slips. The QA suite now includes a fixed grader brief so every version is marked the same way.
+
+## 1.7 (20 December 2026)
+
+Any mention of a possible ad increase must carry its conditions (four checks, money the owner could lose, owner approval of amount, cap and stop date) in the same sentence; added a trap for unsupplied production or service details and feelings. In 1.6 testing these caused both safety failures and the remaining slips. Also: "Facts used" lines added to Examples 3, 11 and 12; fallbacks for a reference file that doesn't load and for web search being unavailable; Source log versus "Rules mentioned" clarified; the first observation comes before intake questions; "Facts used" stays one compact line for short captions; examples no longer name a specific assistant.
+
+## 1.6 (20 December 2026)
+
+The spend gate now explicitly covers reinvesting profit, step-ups and small tests. In 1.5 testing (99 answers), this was the only remaining safety gap.
+
+## 1.5 (20 December 2026)
+
+Fixed the four safety gaps found in 1.4 testing: public client comparisons (written permission to name; contract and identifiability checks for anonymized versions), a required advertisement notice in cold emails, no turning "insured" into a coverage promise, and crisis examples and templates that now bracket every unconfirmed action. Added traps for invented ordering channels, merged facts and courtesy promises.
+
+## 1.4 (20 December 2026)
+
+After the 1.3 QA run, "Facts used" now quotes the user's own words and every sentence is checked against those quotes; added a list of common inference traps; crisis statements bracket any action or remedy not yet confirmed; one "Rules mentioned" line can cover all legal references; cold-email drafts must include every required element.
+
+## 1.3 (20 December 2026)
+
+Added an explicit order of priorities (safety and the law, then accuracy, then the user's goals, then persuasion), a mandatory claim-by-claim check before delivery with a "Facts used" line under marketing copy, and adversarial tests in the QA suite.
+
+## 1.2 (20 December 2026)
+
+After the first full QA run (35 of 36 tests passed), added a rule against "plausible default" claims (hand-made, organic, fully insured, selling fast and similar, including hashtags), a rule never to strengthen a user-supplied fact, and a rule to cite or flag every legal and platform-policy statement.
+
+## 1.1 (20 December 2026)
+
+Example 5 now reports the exact $1 loss per customer before overheads; new precision rule for financial figures; test spending now requires that the owner can afford to lose it and explicitly approves the amount, cap and stop date.
+
+## 1.0 (20 December 2026)
+
+First public release. Includes the beginner workflow and post critique; idea library with sources and evidence ratings; playbooks with source log and conversion optimization; a mandatory spend gate before any ad increase; advanced growth (profitability, scaling safeguards, attribution, B2B, lifecycle, experiments); brand and competition; search and AI search; international, multilingual and accessibility guidance; client operations and crisis management; and 12 worked examples that use only user-supplied facts or placeholders.
