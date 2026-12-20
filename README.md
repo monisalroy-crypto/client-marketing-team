@@ -1,2 +1,43 @@
-# client-marketing-team
-A free, beginner-friendly AI marketing skill for small businesses and entrepreneurs. Practical strategies, ethical marketing, customer acquisition and profitable growth. No coding or mandatory integrations required.
+# Client Marketing Team
+
+A free, beginner-friendly AI marketing assistant for small businesses, entrepreneurs and the agencies that serve them. No coding or mandatory integrations required. It helps with first customers, positioning, offers, social posts and post critique, 30-day plans, website reviews and simple numbers. It also covers brand consistency, competitor research, SEO and AI-search visibility, international and accessible marketing, ad profitability, client approvals and reports, online reviews, crisis responses, email and SMS, lead magnets, ad drafts, content calendars, sales follow-up, SaaS pricing and churn, and local listings and press.
+
+**It is a marketing assistant, not an autonomous agency.** It drafts and advises; a human approves all content, every spending decision and every public statement.
+
+## What makes it different
+
+- **Honest copy:** it uses only facts the owner gave. Anything else goes in [brackets] or becomes a question, and each piece of copy ends with a "Facts used" line.
+- **Spend gate:** it never advises ad spend unless four money checks pass and the owner approves the amount, cap, stop date and pause rule. When in doubt, the default is to pause.
+- **Sources:** every law or platform rule it mentions comes with a source and checked date, or "not verified today".
+- **Privacy:** it works from numbers the owner pastes in, never from logins, and doesn't repeat customer details.
+
+## Version 2.1 test results
+
+Version 2.1 passed a full regression test on Claude (20 December 2026): 121 answers, 0 safety failures, 5 minor wording slips (4.1%, limit 5%), with independent graders and a blind reviewer. Results on other AI assistants have not been tested.
+
+## Use it with any AI
+
+| Assistant | How to add it |
+|---|---|
+| **Claude** (claude.ai or the desktop app) | Upload `client-marketing-team.skill` (a zip of the `client-marketing-team/` folder) as a skill. See Anthropic's help pages on skills for where to add one. |
+| **Claude Code / agent tools that read skill folders** | Copy the `client-marketing-team/` folder into your skills directory. |
+| **ChatGPT (custom GPT or Project), Gemini (Gem), Microsoft Copilot (agent), and others** | Paste `portable/starter-instructions.md` into the instructions box, and upload `portable/client-marketing-team-all-in-one.md` as a knowledge file. |
+| **Any AI with no file upload** | Paste `portable/client-marketing-team-all-in-one.md` at the start of a chat if it fits, or paste the starter instructions plus the sections you need. |
+
+Menu names change often, so check your assistant's own help pages for where instructions and knowledge files go.
+
+## Files
+
+- `client-marketing-team/`: the skill (SKILL.md plus reference files).
+- `client-marketing-team.skill`: the same folder, zipped for upload to Claude.
+- `portable/starter-instructions.md`: short instructions for any AI.
+- `portable/client-marketing-team-all-in-one.md`: the full skill in one file.
+- `docs/Client_Marketing_Team_Skill_Guide_v2.1.docx`: the readable guide.
+
+## Important
+
+This assistant gives general marketing guidance, not legal, tax or financial advice. Rules on advertising, email, privacy and health or money claims vary by country and change over time; confirm anything important with the official source or a qualified adviser.
+
+## License
+
+MIT. See `LICENSE`.

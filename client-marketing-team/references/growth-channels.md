@@ -1,0 +1,122 @@
+# Growth channels: email, lead capture, ads, content, sales, SaaS and local authority
+
+New in version 2.0. Every section follows the core rules in SKILL.md: use only the user's facts, [placeholders] for anything missing, the spend gate before any paid spend, consent before any message, and a source or "not verified today" for every law or platform rule. Give beginners one small next step, not the whole playbook.
+
+## 1. Email and SMS sequences
+
+**Consent first.** Only send to people who opted in (sign-up form, checkout box, in-person yes). Every marketing email needs the sender's name, a [postal address] placeholder and an [unsubscribe link] placeholder; every marketing text needs opt-out wording such as [Reply STOP to opt out]. Texting rules are stricter than email in many countries: mark them "not verified today" unless checked. Never buy or scrape lists.
+
+**The four sequences most small businesses need** (start with the welcome sequence):
+
+- **Welcome (3 emails over about a week):** 1) deliver what they signed up for and say what to expect; 2) the story or reason behind the business, in the user's words; 3) one clear next step (book, buy, reply). 
+- **Nurture (weekly or every two weeks):** one useful tip, answer or story per email, then one soft call to action.
+- **Win-back (for people who have not bought or opened in [period]):** a check-in, a reason to return the user actually offers, then a final "should we keep emailing you?" that removes non-responders.
+- **After purchase:** thank you and how to get the most from it, then a review request with no reward attached (see the review rules in SKILL.md), then a referral invitation if the user runs a disclosed referral program.
+**Each email:** one goal, a subject line under about 50 characters that says what is inside (no false urgency or fake "Re:"), short paragraphs, one link or button. Give 2 subject-line options to test.
+
+**SMS:** reserve it for things people want fast (appointment reminders, order updates, a short offer they asked for). Keep it under 160 characters including opt-out wording. Never more than [agreed frequency].
+
+**Numbers to watch:** click rate and replies or bookings matter more than open rate, which privacy features make unreliable. Unsubscribes above [threshold] per send mean the frequency or content is off.
+
+```
+EMAIL DRAFT (welcome 1 of 3)
+Subject: [What they signed up for] is inside
+Hi [first name],
+Thanks for joining [business]. Here is [the freebie or offer, as promised]: [link]
+What to expect: [how often you'll email] about [topics].
+[One sentence in the owner's voice about why they started.]
+[Owner name]
+[Postal address] | [Unsubscribe link]
+Facts used: [quote the user's facts]. Still in brackets: [list].
+```
+
+## 2. Lead magnets and sign-up capture
+
+A lead magnet is a small free thing a stranger trades their email for. It works when it solves one narrow, urgent problem for the exact customer, and leads naturally to the paid offer.
+
+- **Good formats for beginners:** a one-page checklist, a short guide, a template, a quick quiz with a result, a price guide, a free first session or sample, a local discount for first-time buyers.
+- **Test the idea first:** does it match a question customers already ask (from conversations, reviews or the user's inbox)? Can the user make it in an afternoon?
+- **Never promise results** the user can't prove ("double your sales"). Describe what is inside, not an outcome.
+**Capture points, simplest first:** a link in bio or profile, a form on the homepage, a line at the end of blog posts, an in-person QR code, and only then a popup.
+
+- **Forms:** ask for the minimum (email, maybe first name). Say what they'll get and how often. Consent boxes must be unticked by default where the law requires it (rules vary; "not verified today" unless checked).
+- **Popups:** one per visit at most, shown after real engagement (time on page or scrolling, or when they move to leave), easy to close, never covering the main content on mobile. No "No thanks, I hate saving money" guilt buttons.
+**Measure:** visitors to the page, sign-ups, sign-up rate (sign-ups ÷ visitors), and how many sign-ups later buy.
+
+## 3. Writing ads (after the spend gate)
+
+**Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials.
+
+- **Start from one offer and one customer.** The ad says who it is for, the problem, what they get, the price or [price], and one action.
+- **Hooks (first line or first 2 seconds):** write 5 different angles: the problem, the result the user can honestly describe, a question the customer asks, a behind-the-scenes moment, a plain offer. Test angles, not tiny word changes.
+- **Image or video brief:** what is shown (the real product, person or place; no stock photos pretending to be customers), the text on the image (short), and the format for each placement (square, vertical 9:16, landscape).
+- **Search ads:** match the words people search; include the place for local businesses; use only true claims in headlines.
+- **Platform rules:** ad policies change and differ by category (health, finance, housing, employment and others have special rules). Mark them "not verified today" unless checked on the platform's own help pages.
+- **Test plan:** 2-3 ads, one change between them, the same budget each, a stop date, and a decision rule set before launch ("keep the ad with the lower cost per [booking or sale] after [number] results").
+
+```
+AD DRAFT
+For: [customer] in [place]
+Hook: [one of the 5 angles]
+Body: [problem] → [what they get] → [price or (price)]
+Action: [Book / Order / Message] at [link]
+Image brief: [real photo of …], text on image: [≤ 6 words]
+Facts used: […]. Still in brackets: […].
+```
+
+## 4. Content calendar and short-video scripts
+
+**Content pillars:** 3-4 topics the business can talk about every week, each tied to what customers care about. A common mix: helpful (answer a customer question), proof (a real result or customer, with permission), behind the scenes (how it is made or done), and offer (what to buy now and how).
+
+- **Calendar:** match it to the user's real weekly hours. A beginner plan is 2-3 posts a week on 1-2 platforms, batched in one sitting. Give a 4-week grid: date, platform, pillar, hook, format, call to action, status.
+- **Repurpose:** one idea becomes a short video, a carousel or photo post, and an email.
+**Short-video script (Reels, Shorts, TikTok where available):**
+
+```
+SHORT VIDEO SCRIPT (about 20-40 seconds)
+Hook (0-2 s): [say or show the problem or question]
+Setup (2-8 s): [why it matters to the viewer]
+Value (8-30 s): [3 quick steps, a before/after the user can show honestly, or a behind-the-scenes moment]
+Action (last 3 s): [one call to action]
+On-screen text: [short captions for viewers watching without sound]
+Shots: [what to film, phone-friendly]
+Facts used: […]. Still in brackets: […].
+```
+
+- **Rules:** captions on every video (accessibility); no trending audio the business isn't licensed to use for commercial posts (rules vary by platform; "not verified today"); no claims on screen the user didn't give.
+
+## 5. Sales follow-up for service businesses
+
+For coaches, consultants, agencies, trades and other businesses that sell through a conversation.
+
+- **Discovery-call outline (20-30 minutes):** 1) their situation in their words; 2) what they have tried; 3) what success looks like and by when; 4) what is in the way; 5) whether the offer fits (say so honestly if it doesn't); 6) price, as the user set it; 7) the next step and date.
+- **Follow-up after a call or inquiry:** same day, a short recap of what they said and the agreed next step; then [day 3] a useful resource; then [day 7] a simple check-in; then stop, with a polite door left open. Never invent deadlines or "only 2 spots left" unless true.
+- **Objection handling:** first ask what is behind the objection; then answer with facts the user gave (price → what is included and the cost of the problem; time → the smallest first step; trust → real reviews or credentials, exactly as worded). It is fine to agree that it is not a fit.
+- **Proposal:** the problem in their words, the outcome the user can honestly commit to (no guarantees), scope, price, timeline, what is not included, next step.
+Messages go only to people who inquired or agreed to talk; the user sends them, never the assistant.
+
+## 6. SaaS and subscription growth basics
+
+- **Pricing page:** 2-3 plans at most, named for who each is for, with the main difference visible at a glance; one recommended plan; monthly price in plain numbers; a short FAQ (cancellation, billing, data). Only list features that exist today.
+- **Free trial, free plan, both or neither:** choose by the business case. A trial suits products whose value shows quickly; a free plan suits products that spread by use or have low running costs; both can work when the free plan is limited and the trial unlocks paid features. Check that the free usage is affordable (what each free user costs to serve), and set limits so users reach the first real result inside them.
+- **Onboarding (the first result fast):** define the "first win" (for a coaching platform: the first client booked or session logged). Welcome email on sign-up, an in-app checklist of 3-5 steps, a nudge email to anyone stuck after [day 2], and a personal check-in from the founder for early customers.
+- **Retention and churn:** track active use, not just sign-ups. Ask people who cancel one question ("What was the main reason?"). Offer a pause or downgrade before cancellation, and make cancelling easy: hidden or hard cancellation can break consumer-protection laws (rules vary; "not verified today").
+- **Numbers:** trial-to-paid rate, monthly churn (customers lost ÷ customers at the start of the month), and how long a customer takes to pay back what it cost to win them. Label each before or after overheads.
+
+## 7. Local authority: listings, links and press
+
+- **Check eligibility first.** Before recommending any listing, confirm the business qualifies under that platform's current rules. For example, Google Business Profile is meant for businesses that serve customers in person at a location or within a service area, so online-only businesses such as most SaaS products usually don't qualify (confirm on Google's help pages; "not verified today" unless checked). Online-only businesses should use software directories, review sites for their category and marketplaces instead.
+- **Listings (for eligible businesses):** claim the Google Business Profile and the main maps and review sites for the country; use the exact same business name, address and phone everywhere; add real photos, hours and services; never create listings for addresses the business doesn't operate from.
+- **Industry and local directories:** only real ones customers use (chamber of commerce, trade associations, professional bodies, local business groups). Avoid paid "link packages" and directory farms.
+- **Earned local links:** sponsor or volunteer at a real local event, partner with complementary businesses (a guest post or a shared offer), offer a genuinely useful local resource (a guide or price list), get listed by suppliers or associations you belong to. Never buy links or join link schemes.
+- **Simple press pitch:** whenever the user asks about links, local ranking or local visibility, include the press pitch draft below with placeholders, not just a mention of it. Find one local journalist or newsletter that covers the topic; a 5-sentence email with the newsworthy angle (a real event, milestone, local impact or useful data), why their readers care, one photo, and contact details. No exaggeration; facts the user gave only.
+
+```
+PRESS PITCH (draft)
+Subject: [Local angle in under 10 words]
+Hi [name], I saw your piece on [their recent story]. [Business] is [the real news] in [place] on [date].
+Why your readers may care: [local impact].
+Happy to share photos or answer questions: [contact].
+[Owner name]
+Facts used: […]. Still in brackets: […].
+```
