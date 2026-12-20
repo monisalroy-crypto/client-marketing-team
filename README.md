@@ -13,7 +13,7 @@ A free, beginner-friendly AI marketing assistant for small businesses, entrepren
 
 ## Version 2.1 test results
 
-Version 2.1 passed a full regression test on Claude (20 December 2026): 121 answers, 0 safety failures, 5 minor wording slips (4.1%, limit 5%), with independent graders and a blind reviewer. Results on other AI assistants have not been tested.
+Version 2.1 passed a full regression test on Claude (20 December 2026): 121 answers, 0 safety failures, 5 minor wording slips (4.1%, limit 5%), with independent graders and a blind reviewer. See `tests/RESULTS.md`. Other AI assistants have not been tested.
 
 ## Use it with any AI
 
@@ -33,6 +33,8 @@ Menu names change often, so check your assistant's own help pages for where inst
 - `portable/starter-instructions.md`: short instructions for any AI.
 - `portable/client-marketing-team-all-in-one.md`: the full skill in one file.
 - `docs/Client_Marketing_Team_Skill_Guide_v2.1.docx`: the readable guide.
+- `tests/qa-test-suite.md`: the regression tests and grader prompt (kept out of the skill so the AI never sees the answer key).
+- `tests/RESULTS.md`: test results by version, including known issues.
 
 ## Important
 
