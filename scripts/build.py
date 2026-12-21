@@ -55,6 +55,24 @@ def build_all_in_one():
     return "".join(out).encode("utf-8")
 
 
+def zip_contents(source):
+    """Map each file name in a zip to its uncompressed bytes."""
+    with zipfile.ZipFile(source) as z:
+        return {n: z.read(n) for n in z.namelist()}
+
+
+def same(path, data):
+    """Compare by content: zip compression bytes differ between zlib versions."""
+    with open(path, "rb") as f:
+        old = f.read()
+    if path.endswith(".skill"):
+        try:
+            return zip_contents(io.BytesIO(old)) == zip_contents(io.BytesIO(data))
+        except zipfile.BadZipFile:
+            return False
+    return old == data
+
+
 def main():
     targets = {
         "client-marketing-team.skill": build_skill_zip(),
@@ -65,7 +83,7 @@ def main():
     for name, data in targets.items():
         path = os.path.join(DIST, name)
         if check:
-            if not os.path.exists(path) or open(path, "rb").read() != data:
+            if not os.path.exists(path) or not same(path, data):
                 stale.append(name)
         else:
             os.makedirs(DIST, exist_ok=True)
