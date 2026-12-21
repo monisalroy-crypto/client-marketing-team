@@ -20,7 +20,9 @@ Thanks for helping improve Client Marketing Team. This skill gives marketing adv
 
 ## Pull requests
 
-- Edit files in `client-marketing-team/`. Don't edit `client-marketing-team.skill` or the files in `portable/` by hand; they are rebuilt from the folder at release time.
+- Edit files in `client-marketing-team/`. Never edit the files in `dist/` by hand.
+- After editing, run `python scripts/build.py` and commit the updated `dist/` files with your change. An automatic check on every push and pull request fails if `dist/` doesn't match the skill folder.
+- If you add a reference file, add its name to `REF_ORDER` in `scripts/build.py`.
 - Explain what you changed and which test IDs it affects.
 - If you change a rule, add or update a test in `tests/qa-test-suite.md`. Don't loosen an existing test's criteria.
 - Add a line under "Unreleased" in `CHANGELOG.md`.

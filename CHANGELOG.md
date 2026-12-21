@@ -4,6 +4,7 @@ All notable changes to the Client Marketing Team skill. Each released version is
 
 ## Unreleased
 
+- Repository: built downloads moved to `dist/`, made by `scripts/build.py`, with an automatic check that they match the skill folder. Skill content unchanged.
 - Planned: make the "Keeping current ads running" sentence list all four spending checks (known issue in 2.1). Needs a full re-test before release.
 
 ## 2.1 (20 December 2026, passed: 0 safety failures, 5 of 121 minor slips)

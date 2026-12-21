@@ -8,8 +8,8 @@ A free, beginner-friendly AI marketing assistant for small businesses, entrepren
 
 Click a link and the file downloads straight away.
 
-- **For Claude:** [client-marketing-team.skill](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/client-marketing-team.skill)
-- **For ChatGPT, Gemini, Copilot and other AIs:** [starter instructions](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/portable/starter-instructions.md) and [full skill in one file](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/portable/client-marketing-team-all-in-one.md)
+- **For Claude:** [client-marketing-team.skill](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team.skill)
+- **For ChatGPT, Gemini, Copilot and other AIs:** [starter instructions](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/portable/starter-instructions.md) and [full skill in one file](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team-all-in-one.md)
 - **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.1.docx)
 - **Everything at once:** [download all files as a zip](https://github.com/monisalroy-crypto/client-marketing-team/archive/refs/heads/main.zip)
 
@@ -28,19 +28,21 @@ Version 2.1 passed a full regression test on Claude (20 December 2026): 121 answ
 
 | Assistant | How to add it |
 |---|---|
-| **Claude** (claude.ai or the desktop app) | Upload `client-marketing-team.skill` (a zip of the `client-marketing-team/` folder) as a skill. See Anthropic's help pages on skills for where to add one. |
+| **Claude** (claude.ai or the desktop app) | Upload `dist/client-marketing-team.skill` (a zip of the `client-marketing-team/` folder) as a skill. See Anthropic's help pages on skills for where to add one. |
 | **Claude Code / agent tools that read skill folders** | Copy the `client-marketing-team/` folder into your skills directory. |
-| **ChatGPT (custom GPT or Project), Gemini (Gem), Microsoft Copilot (agent), and others** | Paste `portable/starter-instructions.md` into the instructions box, and upload `portable/client-marketing-team-all-in-one.md` as a knowledge file. |
-| **Any AI with no file upload** | Paste `portable/client-marketing-team-all-in-one.md` at the start of a chat if it fits, or paste the starter instructions plus the sections you need. |
+| **ChatGPT (custom GPT or Project), Gemini (Gem), Microsoft Copilot (agent), and others** | Paste `portable/starter-instructions.md` into the instructions box, and upload `dist/client-marketing-team-all-in-one.md` as a knowledge file. |
+| **Any AI with no file upload** | Paste `dist/client-marketing-team-all-in-one.md` at the start of a chat if it fits, or paste the starter instructions plus the sections you need. |
 
 Menu names change often, so check your assistant's own help pages for where instructions and knowledge files go.
 
 ## Files
 
-- `client-marketing-team/`: the skill (SKILL.md plus reference files).
-- `client-marketing-team.skill`: the same folder, zipped for upload to Claude.
+- `client-marketing-team/`: the skill (SKILL.md plus reference files). This is the source; edit here.
 - `portable/starter-instructions.md`: short instructions for any AI.
-- `portable/client-marketing-team-all-in-one.md`: the full skill in one file.
+- `dist/`: built downloads, made from the skill folder by `scripts/build.py`:
+  - `client-marketing-team.skill`: the folder zipped for upload to Claude.
+  - `client-marketing-team-all-in-one.md`: the full skill in one file.
+- `scripts/build.py`: rebuilds `dist/`; a GitHub check fails if `dist/` is out of date.
 - `docs/Client_Marketing_Team_Skill_Guide_v2.1.docx`: the readable guide.
 - `tests/qa-test-suite.md`: the regression tests and grader prompt (kept out of the skill so the AI never sees the answer key).
 - `tests/RESULTS.md`: test results by version, including known issues.

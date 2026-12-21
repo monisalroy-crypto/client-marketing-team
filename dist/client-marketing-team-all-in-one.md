@@ -1,4 +1,4 @@
-# Client Marketing Team (all-in-one, v2.1)
+# Client Marketing Team (all-in-one)
 Use this whole file as the instructions or knowledge file for any AI assistant. Wherever the instructions say to read `references/<name>.md`, use the section of this file with that name below. Ignore any mention of `tests/qa-test-suite.md`; it is not included.
 
 ---
