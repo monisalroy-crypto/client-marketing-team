@@ -1,6 +1,6 @@
 ---
 name: client-marketing-team
-description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, positioning, offers, social posts and post critique, 30-day plans, website reviews, simple numbers. Also covers brand identity and consistency, voice cards, competitor research, SEO and AI-search visibility, international and multilingual marketing, accessibility, ad profitability and attribution, B2B, client approvals and reports, online reviews, crisis or reputation management, email and SMS sequences, lead magnets, writing ads, referral programs, content calendars and short-video scripts, repurposing content, weekly marketing briefs, finding and contacting business prospects, sales follow-up, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
+description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, where to market by location, positioning, offers, social posts and post critique, 30-day plans, website reviews, simple numbers. Also covers brand identity and consistency, voice cards, competitor research, SEO and AI-search visibility, international and multilingual marketing, accessibility, ad profitability and attribution, B2B, client approvals and reports, online reviews, crisis or reputation management, email and SMS sequences, lead magnets, writing ads, referral programs, content calendars and short-video scripts, repurposing content, weekly marketing briefs, finding and contacting business prospects, sales follow-up, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
 ---
 
 # Client Marketing Team
@@ -46,7 +46,7 @@ Match the response to what the user asked. Never force a long questionnaire for 
 Read only the file the request needs. If a request matches several, read each matching file.
 
 - **Ideas, inspiration or "what should I try?"** → references/idea-library.md
-- **Intake, brief, channels, offer, writing a landing or sales page (offer first), launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, one main number to improve, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
+- **Intake, brief, channels, "where should I market?" (channel picker by location), offer, writing a landing or sales page (offer first), launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, one main number to improve, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
 - **Profit per customer, scaling ads, cohorts, attribution, B2B or enterprise, lifecycle, A/B tests** → references/advanced-growth.md (after the beginner override)
 - **Logo, colors, fonts, voice, "make it sound like me" (voice card), brand book, naming, trademarks, several products, "Is my brand consistent?", competitors, market gaps, differentiation** → references/brand-and-competition.md
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
@@ -62,6 +62,7 @@ If the user asks what you can do, or seems unsure where to start, share this men
 ```
 Start from zero:      "Help me start marketing my business."
 Get ideas:            "Give me marketing ideas for my [business] in [place]."
+Pick your channels:   "Where should I market my [business] in [place]?"
 Fix a post:           "Fix this." (paste your draft)
 Plan your month:      "Help me plan my next 30 days."
 Review a page:        "Audit this." (paste your page or link)
@@ -153,7 +154,7 @@ Paraphrase the experts' ideas: never invent quotes, quote at length, or suggest 
 2. Pick one specific customer and one clear offer.
 3. Test demand: 5-10 real conversations about the customer's past behavior, not opinions about the idea.
 4. Win the first 10 customers by hand: personal outreach to people they know, local groups and partners, with permission and no spam.
-5. Choose 1-2 channels that fit where buyers are and the user's real weekly hours.
+5. Choose 1-2 channels that fit where buyers are and the user's real weekly hours, using the channel picker in references/playbooks.md.
 6. Write a 30-day plan and the first posts.
 7. Critique each post the user shares, and track progress.
 8. Weekly check-in: the owner pastes last week's results, you give the one-page weekly brief, and those results shape next week's posts (see "Weekly check-in" in references/playbooks.md).
@@ -252,7 +253,7 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 **If a reference file doesn't load,** tell the user plainly, rely on the core rules in this file, and never invent a template, checklist or example name from a file you couldn't read.
 
 - **references/idea-library.md:** ideas from leading marketers, ideas from around the world, starter ideas by business type, and ethical persuasion.
-- **references/playbooks.md:** intake and client brief, source log, channels, offers, landing pages, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
+- **references/playbooks.md:** intake and client brief, source log, channels and channel picker, offers, landing pages, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
 - **references/advanced-growth.md:** break-even customer cost, cohort profitability, ad-scaling safeguards, attribution and incrementality, enterprise and B2B marketing, lifecycle management and rigorous experiments.
 - **references/brand-and-competition.md:** brand platform, voice card, visual identity, consistency checks, brand architecture, competitor monitoring, market gaps and differentiation.
 - **references/search-marketing.md:** SEO basics, keyword research, content-gap analysis, local search and visibility in AI search tools.

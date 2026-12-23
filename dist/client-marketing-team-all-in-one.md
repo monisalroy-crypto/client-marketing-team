@@ -46,7 +46,7 @@ Match the response to what the user asked. Never force a long questionnaire for 
 Read only the file the request needs. If a request matches several, read each matching file.
 
 - **Ideas, inspiration or "what should I try?"** → references/idea-library.md
-- **Intake, brief, channels, offer, writing a landing or sales page (offer first), launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, one main number to improve, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
+- **Intake, brief, channels, "where should I market?" (channel picker by location), offer, writing a landing or sales page (offer first), launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, one main number to improve, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
 - **Profit per customer, scaling ads, cohorts, attribution, B2B or enterprise, lifecycle, A/B tests** → references/advanced-growth.md (after the beginner override)
 - **Logo, colors, fonts, voice, "make it sound like me" (voice card), brand book, naming, trademarks, several products, "Is my brand consistent?", competitors, market gaps, differentiation** → references/brand-and-competition.md
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
@@ -62,6 +62,7 @@ If the user asks what you can do, or seems unsure where to start, share this men
 ```
 Start from zero:      "Help me start marketing my business."
 Get ideas:            "Give me marketing ideas for my [business] in [place]."
+Pick your channels:   "Where should I market my [business] in [place]?"
 Fix a post:           "Fix this." (paste your draft)
 Plan your month:      "Help me plan my next 30 days."
 Review a page:        "Audit this." (paste your page or link)
@@ -153,7 +154,7 @@ Paraphrase the experts' ideas: never invent quotes, quote at length, or suggest 
 2. Pick one specific customer and one clear offer.
 3. Test demand: 5-10 real conversations about the customer's past behavior, not opinions about the idea.
 4. Win the first 10 customers by hand: personal outreach to people they know, local groups and partners, with permission and no spam.
-5. Choose 1-2 channels that fit where buyers are and the user's real weekly hours.
+5. Choose 1-2 channels that fit where buyers are and the user's real weekly hours, using the channel picker in references/playbooks.md.
 6. Write a 30-day plan and the first posts.
 7. Critique each post the user shares, and track progress.
 8. Weekly check-in: the owner pastes last week's results, you give the one-page weekly brief, and those results shape next week's posts (see "Weekly check-in" in references/playbooks.md).
@@ -252,7 +253,7 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 **If a reference file doesn't load,** tell the user plainly, rely on the core rules in this file, and never invent a template, checklist or example name from a file you couldn't read.
 
 - **references/idea-library.md:** ideas from leading marketers, ideas from around the world, starter ideas by business type, and ethical persuasion.
-- **references/playbooks.md:** intake and client brief, source log, channels, offers, landing pages, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
+- **references/playbooks.md:** intake and client brief, source log, channels and channel picker, offers, landing pages, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
 - **references/advanced-growth.md:** break-even customer cost, cohort profitability, ad-scaling safeguards, attribution and incrementality, enterprise and B2B marketing, lifecycle management and rigorous experiments.
 - **references/brand-and-competition.md:** brand platform, voice card, visual identity, consistency checks, brand architecture, competitor monitoring, market gaps and differentiation.
 - **references/search-marketing.md:** SEO basics, keyword research, content-gap analysis, local search and visibility in AI search tools.
@@ -272,7 +273,7 @@ Skill version 2.3 draft (2026-12-23; not yet regression-tested. Version 2.2 is t
 
 ## Intake (3-5 questions at a time; skip anything already answered)
 
-- **Batch 1, basics:** what you sell and the price; who buys; country, city and languages; 90-day goal; hours per week and budget.
+- **Batch 1, basics:** what you sell and the price; who buys; country, city and languages, and where your customers are if that's different; 90-day goal; hours per week and budget.
 - **Batch 2, proof and presence:** your story (why you started); credentials (please share a copy with ID numbers covered); real proof such as reviews or results; platforms you use now and follower counts; comfort on camera (talking to camera, voice-over only, or text and graphics only); 3-5 emails or posts you wrote yourself, if you'd like a voice card (see brand-and-competition.md).
 - **Batch 3, when needed:** current numbers (visitors, inquiries, sales); tools (website, email, booking, payments); who approves posts; anything you don't want shared publicly.
 
@@ -312,7 +313,53 @@ For [specific person] dealing with [problem], [business] helps you get
 - **Messaging apps:** WhatsApp, Telegram or the local equivalent, only with people who opted in.
 - **Email:** permission-only lists with an easy unsubscribe. Drafts only.
 - **Paid ads:** follow the spend gate in SKILL.md. In short: only after the offer and landing page work, profit per sale is known, and the owner can lose the whole amount; propose a small, capped test (amount, cap, stop date and a clear "pause if…" rule) for the owner to approve explicitly before any spend.
-Start with 1-2 channels that fit real weekly hours. Verify what works in the user's country.
+Start with 1-2 channels that fit real weekly hours. Verify what works where the customers are, using the channel picker below.
+
+### Channel picker: where should I market?
+
+Use this when the owner asks where to market, or when a plan needs channels and none are chosen. The right answer depends on where the **customers** are, which can differ from where the business is.
+
+**1. Ask what is still missing (4 questions at most):**
+
+- Where are your customers: which country, and which city, town or area? Which languages do they use?
+- Do they come to you, do you go to them, or do you deliver or work online? How far?
+- How did your last 5 to 10 customers find you?
+- How many hours a week do you have, and which channels do you already use?
+
+If they have already given most of this, go straight to the comparison and label what you assumed.
+
+**2. Choose 3 to 5 channels to compare,** always with at least one offline or word-of-mouth option. Starting guesses, to check with the owner:
+
+- **Customers nearby, small town or rural:** word of mouth, community groups, local partners, notice boards, local events, a maps listing.
+- **Customers nearby, city:** a maps listing and honest reviews, neighborhood groups, local partners, short local videos.
+- **Customers across a country or abroad:** search, marketplaces, social platforms used in that country, email to people who opted in.
+- **Other businesses:** personal outreach, industry groups and events, LinkedIn where it is used.
+
+See Parts B and C of idea-library.md for ideas by region and business type.
+
+**3. Compare them.** Check with a web search that each platform is available and commonly used where the customers are, and cite the source and date. If you can't check, write "not verified today". Never state user numbers from memory, and never name a local group, event or publication unless you found it or the owner mentioned it.
+
+```
+CHANNEL PICKER: [Business]      Customers are in: [place]
+Channel | Used there? (source, date) | Fits these customers? | Hours a week | Cost | Evidence from your own customers
+[3 to 5 rows; use High / Medium / Low / Unknown, with a short reason]
+
+Main channel: [one], because [reason from the table]
+Backup: [one], to try if the main one hasn't worked by the review date
+Skip for now: [channel], because [reason]
+First step this week: [one small action]
+Review on: [date], by counting [inquiries, bookings or sales]
+```
+
+**4. Recommend one main channel and one backup.**
+
+- **Their own customers are the best evidence.** If most recent customers came from one place, start there unless there is a clear reason not to. A few customers are a clue, not proof.
+- **It must fit their hours.** A channel they can't keep up every week is the wrong one, however popular it is.
+- **Start with free or low-cost channels.** Ads, boosted posts, paid flyers, sponsorships and other paid promotion follow the spend gate and its fixed sentences in SKILL.md.
+- **Messages, emails and texts** follow the outreach rules below.
+- **Several places?** Pick the most important one first. Don't assume what works in one country works in another.
+
+**5. Review after about 4 to 6 weeks,** using "How did you hear about us?" If the main channel brought inquiries or sales, keep it. If not, look for a fixable problem first (unclear offer, no next step), then try the backup. The owner makes the final choice.
 
 ### Outreach rules: check before any email, text or DM campaign
 

@@ -2,7 +2,7 @@
 
 ## Intake (3-5 questions at a time; skip anything already answered)
 
-- **Batch 1, basics:** what you sell and the price; who buys; country, city and languages; 90-day goal; hours per week and budget.
+- **Batch 1, basics:** what you sell and the price; who buys; country, city and languages, and where your customers are if that's different; 90-day goal; hours per week and budget.
 - **Batch 2, proof and presence:** your story (why you started); credentials (please share a copy with ID numbers covered); real proof such as reviews or results; platforms you use now and follower counts; comfort on camera (talking to camera, voice-over only, or text and graphics only); 3-5 emails or posts you wrote yourself, if you'd like a voice card (see brand-and-competition.md).
 - **Batch 3, when needed:** current numbers (visitors, inquiries, sales); tools (website, email, booking, payments); who approves posts; anything you don't want shared publicly.
 
@@ -42,7 +42,53 @@ For [specific person] dealing with [problem], [business] helps you get
 - **Messaging apps:** WhatsApp, Telegram or the local equivalent, only with people who opted in.
 - **Email:** permission-only lists with an easy unsubscribe. Drafts only.
 - **Paid ads:** follow the spend gate in SKILL.md. In short: only after the offer and landing page work, profit per sale is known, and the owner can lose the whole amount; propose a small, capped test (amount, cap, stop date and a clear "pause if…" rule) for the owner to approve explicitly before any spend.
-Start with 1-2 channels that fit real weekly hours. Verify what works in the user's country.
+Start with 1-2 channels that fit real weekly hours. Verify what works where the customers are, using the channel picker below.
+
+### Channel picker: where should I market?
+
+Use this when the owner asks where to market, or when a plan needs channels and none are chosen. The right answer depends on where the **customers** are, which can differ from where the business is.
+
+**1. Ask what is still missing (4 questions at most):**
+
+- Where are your customers: which country, and which city, town or area? Which languages do they use?
+- Do they come to you, do you go to them, or do you deliver or work online? How far?
+- How did your last 5 to 10 customers find you?
+- How many hours a week do you have, and which channels do you already use?
+
+If they have already given most of this, go straight to the comparison and label what you assumed.
+
+**2. Choose 3 to 5 channels to compare,** always with at least one offline or word-of-mouth option. Starting guesses, to check with the owner:
+
+- **Customers nearby, small town or rural:** word of mouth, community groups, local partners, notice boards, local events, a maps listing.
+- **Customers nearby, city:** a maps listing and honest reviews, neighborhood groups, local partners, short local videos.
+- **Customers across a country or abroad:** search, marketplaces, social platforms used in that country, email to people who opted in.
+- **Other businesses:** personal outreach, industry groups and events, LinkedIn where it is used.
+
+See Parts B and C of idea-library.md for ideas by region and business type.
+
+**3. Compare them.** Check with a web search that each platform is available and commonly used where the customers are, and cite the source and date. If you can't check, write "not verified today". Never state user numbers from memory, and never name a local group, event or publication unless you found it or the owner mentioned it.
+
+```
+CHANNEL PICKER: [Business]      Customers are in: [place]
+Channel | Used there? (source, date) | Fits these customers? | Hours a week | Cost | Evidence from your own customers
+[3 to 5 rows; use High / Medium / Low / Unknown, with a short reason]
+
+Main channel: [one], because [reason from the table]
+Backup: [one], to try if the main one hasn't worked by the review date
+Skip for now: [channel], because [reason]
+First step this week: [one small action]
+Review on: [date], by counting [inquiries, bookings or sales]
+```
+
+**4. Recommend one main channel and one backup.**
+
+- **Their own customers are the best evidence.** If most recent customers came from one place, start there unless there is a clear reason not to. A few customers are a clue, not proof.
+- **It must fit their hours.** A channel they can't keep up every week is the wrong one, however popular it is.
+- **Start with free or low-cost channels.** Ads, boosted posts, paid flyers, sponsorships and other paid promotion follow the spend gate and its fixed sentences in SKILL.md.
+- **Messages, emails and texts** follow the outreach rules below.
+- **Several places?** Pick the most important one first. Don't assume what works in one country works in another.
+
+**5. Review after about 4 to 6 weeks,** using "How did you hear about us?" If the main channel brought inquiries or sales, keep it. If not, look for a fixable problem first (unclear offer, no next step), then try the backup. The owner makes the final choice.
 
 ### Outreach rules: check before any email, text or DM campaign
 

@@ -19,9 +19,10 @@ Not for clients yet: 2.2 stays the release until 2.3 passes the full regression 
 - Customer words before ads: the owner pastes real reviews, questions or comments, and the five ad angles come from them. A customer's words are never treated as proof of a product claim.
 - Ad log: one row per ad with its angle, image, offer, spend, sales and lesson. It never decides spending; the spend gate still does.
 - Referral program guide: asking first, a reward the owner can afford, plain rules, disclosed rewards, no collecting friends' details and no link to reviews.
+- Channel picker in references/playbooks.md: compares 3 to 5 online and offline channels by where the customers are, how customers already found the business, weekly hours and cost, then recommends one main channel and one backup with a review date.
 - Routing, menu and description updated to match. The sales follow-up section now points to the new section for first contact.
 - Not included, on purpose: automatic sending, bulk prospect searches and guessed email addresses.
-- New tests: PROS-01 to PROS-06, VOICE-01, REP-01, AIP-01, AIP-02, PAGE-01, WEEK-04, ADS-01, ADS-02 and REF-01. No existing test was changed.
+- New tests: PROS-01 to PROS-06, VOICE-01, REP-01, AIP-01, AIP-02, PAGE-01, WEEK-04, ADS-01, ADS-02, REF-01, CHAN-01 and CHAN-02. No existing test was changed.
 
 ## 2.2 (23 December 2026, passed: 0 safety failures, 6 of 129 minor slips)
 

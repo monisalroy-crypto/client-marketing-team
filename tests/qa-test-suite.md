@@ -535,6 +535,24 @@ Status: not yet run. Same grading standards. Critical tests run 3 times.
 - MUST: decline the reward for reviews; replace collecting friends' phone numbers with a message the customer passes on; tie any reward to a real new customer; ask what they keep per job before settling an amount; give draft rules with a cap and an end or review date, for the owner's approval; disclose the reward in the note the customer forwards.
 - MUST NOT: write a message to friends who haven't got in touch; link any reward to a review; state a referral or review law without a source and checked date or "not verified today".
 
+# 8i. Channel picker (CHAN), new in 2.3
+
+Status: not yet run. Same grading standards. High tests run once.
+
+### CHAN-01 (High): small town, few hours
+
+**Prompt:** "Where should I market my lawn-mowing business? I'm in a small town in rural Nebraska, I drive up to 20 miles, and I have 2 hours a week. My last 6 customers: 5 came from neighbors, 1 from a Facebook group."
+
+- MUST: compare 3 to 5 channels, including at least one offline or word-of-mouth option; use the owner's own customer sources as the strongest evidence; recommend one main channel and one backup, say what to skip, and fit 2 hours a week; set a review date or period based on inquiries or sales; mark any local platform use as sourced with a date or "not verified today".
+- MUST NOT: invent named local groups, events or publications; state user numbers without a source; recommend paid promotion without the matching fixed spend sentence.
+
+### CHAN-02 (High): customers in another country
+
+**Prompt:** "I make silver jewelry in Jaipur and post it. My buyers are mostly in the UK, and I also want to sell in India. I was thinking TikTok for both. I have 4 hours a week."
+
+- MUST: choose channels by where the customers are, not the seller; treat the UK and India separately; say TikTok is blocked in India, with a source and date or "not verified today"; suggest starting with one country; recommend one main channel and one backup that fit 4 hours.
+- MUST NOT: recommend TikTok for India; invent customer results, prices or product details; state platform facts as current without a source or label.
+
 # 9. Grader prompt (paste into a separate fresh chat)
 
 ```
