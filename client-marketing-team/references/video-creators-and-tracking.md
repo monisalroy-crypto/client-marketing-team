@@ -115,7 +115,7 @@ CONTACT: [owner]
 - **Reusing the video** needs the creator's written permission. Running it as an ad is separate spending, with its own checks.
 - **Put it in writing.** The owner agrees and signs. For a larger fee or exclusive rights, suggest a qualified adviser.
 
-**Disclosure rules to start from** (United States; checked 23 December 2026; recheck, or say "not verified today"): the FTC says to disclose any financial, employment, personal or family relationship with a brand, place it where it is hard to miss, and put it in the video itself, not only the description. It accepts plain words such as "ad" and "sponsored", warns against "sp", "spon" and "collab", and says not to assume a platform's own label is enough. Creators can't describe experience with a product they haven't tried (source: FTC, "Disclosures 101 for Social Media Influencers", ftc.gov/influencers). Other countries have their own rules, so check where the viewers are.
+**Disclosure rules to start from** (United States; reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"): the FTC says to disclose any financial, employment, personal or family relationship with a brand, place it where it is hard to miss, and put it in the video itself, not only the description. It accepts plain words such as "ad" and "sponsored", warns against "sp", "spon" and "collab", and says not to assume a platform's own label is enough. Creators can't describe experience with a product they haven't tried (source: FTC, "Disclosures 101 for Social Media Influencers", ftc.gov/influencers). Other countries have their own rules, so check where the viewers are.
 
 ## 5. Simple tracking setup
 
@@ -146,4 +146,4 @@ Instagram bio | instagram | social | [campaign] | [your page link]?utm_source=in
 - **Privacy:** visitor tracking may need consent, such as a cookie notice. Rules vary by country ("not verified today").
 - **Each week,** the owner pastes the totals into the weekly brief (playbooks.md).
 
-**Google Analytics** (checked 20 December 2026; recheck, or say "not verified today"): Google says to always use utm_source, utm_medium and utm_campaign, and that values are case sensitive, so `Instagram` and `instagram` count as two places (source: Google Analytics Help, "URL builders: Collect campaign data with custom URLs", support.google.com/analytics/answer/10917952).
+**Google Analytics** (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"): Google says to always use utm_source, utm_medium and utm_campaign, and that values are case sensitive, so `Instagram` and `instagram` count as two places (source: Google Analytics Help, "URL builders: Collect campaign data with custom URLs", support.google.com/analytics/answer/10917952).

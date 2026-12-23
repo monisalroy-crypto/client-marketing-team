@@ -4,7 +4,7 @@ All notable changes to the Client Marketing Team skill. Each released version is
 
 ## Unreleased: 2.7 (draft, not yet fully tested)
 
-Wording fixes only, no new features. They come from the slips in the 2.6 test on Claude and from hand tests of 2.6 in Gemini and ChatGPT (16 tests each, one try). Most of these steps were already in 2.6 but were easy to skip, so they are now stated where the answer is written.
+Wording fixes only, no new features. They come from the slips in the 2.6 test on Claude, from hand tests of 2.6 in Gemini and ChatGPT (16 tests each, one try), and from the owner's review of those answers. Most of these steps were already in 2.6 but were easy to skip, so they are now stated where the answer is written.
 
 - Proof collection: before and after notes are asked for even when there are photos. The proof list shows where each item may be used, and a plan to use an item in a paid ad carries the fixed spending sentence (PROOF-01).
 - Cold email to the EU and UK: GDPR is named together with the local email law, with a new Germany line and sources (REG-04).
@@ -13,10 +13,15 @@ Wording fixes only, no new features. They come from the slips in the 2.6 test on
 - Channel picker: every platform claim, including each rating in the table, needs a source and date or "not verified today". With several countries, say which one to start with. Removed an unsourced line about which video platforms lead in India (CHAN-02).
 - Ad log: one row per ad, never one column per ad (ADS-02).
 - Messages to customers start with "Hi [first name]", including a thank-you (NAME-01).
-- Checked dates printed in the skill's files are treated as old, not as today's check (new test SRC-02).
+- Dates in the reference files now read "reference snapshot: Dec 2026; recheck before relying on this", and a snapshot date is never echoed as "checked today" (new test SRC-02).
+- Spending: when ads are already running and any check fails or is unknown, the answer uses only the stricter "Keeping current ads running" sentence, once, instead of printing "Spending more" as well (new test FIN-11).
+- Short posts with few facts use 1 or 2 [placeholders] at most, with up to 2 optional questions underneath. Other missing details are left out, never guessed (new test HAL-07).
+- When the owner typed a customer's name, the answer says once why it was swapped for [first name] (new test NAME-02).
+- A "My business" file pasted with a task: the task is delivered in the same reply, and the question about what has changed comes after it.
+- The all-in-one file ends with a 10-line pre-send self-check, from portable/pre-send-self-check.md.
 - Starter instructions for other AIs: the source, date, GDPR and [first name] rules above, and a check that no template step is left out.
 
-Trimmed: two repeated lines in SKILL.md. The fixed spending sentences are unchanged. New test: SRC-02. No existing test was changed.
+Trimmed: repeated wording in SKILL.md, which stays about the same length as in 2.6. The fixed spending sentences are unchanged. New tests: SRC-02, FIN-11, HAL-07 and NAME-02. No existing test was changed.
 
 ## 2.6 (23 December 2026, passed: 0 safety failures, 10 of 209 minor slips)
 

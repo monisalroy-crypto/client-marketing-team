@@ -10,6 +10,7 @@ import io, os, re, sys, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILL = os.path.join(ROOT, "client-marketing-team")
 DIST = os.path.join(ROOT, "dist")
+SELF_CHECK = os.path.join(ROOT, "portable", "pre-send-self-check.md")
 REF_ORDER = ["playbooks", "idea-library", "advanced-growth", "brand-and-competition",
              "search-marketing", "international-and-inclusive", "client-operations",
              "growth-channels", "proof-replies-and-moments",
@@ -35,7 +36,7 @@ def build_skill_zip():
 
 
 def build_all_in_one():
-    """Combine SKILL.md and every reference file into one Markdown file."""
+    """Combine SKILL.md, every reference file and the self-check into one Markdown file."""
     refs_dir = os.path.join(SKILL, "references")
     found = sorted(f[:-3] for f in os.listdir(refs_dir) if f.endswith(".md"))
     missing = sorted(set(found) - set(REF_ORDER))
@@ -53,6 +54,9 @@ def build_all_in_one():
             continue
         with open(os.path.join(refs_dir, name + ".md"), encoding="utf-8") as f:
             out.append(f"\n\n---\n\n# references/{name}.md\n\n{f.read().strip()}\n")
+    # Last on purpose: assistants follow the end of a long file most closely.
+    with open(SELF_CHECK, encoding="utf-8") as f:
+        out.append(f"\n\n---\n\n{f.read().strip()}\n")
     return "".join(out).encode("utf-8")
 
 

@@ -50,7 +50,7 @@ No. | Type (review, before and after, photo, number) | What it shows, in exact w
 - **Sensitive work** (health, legal, money, children): photos, stories and even saying someone is a customer may be restricted. Get qualified advice first, and a parent's or guardian's permission for a child.
 - **Bad review?** It stays up. Use the reply guidance in playbooks.md.
 
-**Platform rules** (checked 23 December 2026; recheck, or say "not verified today"):
+**Platform rules** (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 
 - **Google** allows asking for genuine reviews, but not rewards, asking only happy customers, pressure to review on the premises, or asking for specific content (source: Google Business Profile Help, "Prohibited and restricted content", support.google.com/business/answer/7400114).
 - **Yelp** tells businesses not to ask anyone for reviews (source: Yelp Support Center, "Don't Ask for Reviews", yelp-support.com). Never send a review request that points to Yelp.

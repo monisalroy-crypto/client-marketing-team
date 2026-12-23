@@ -780,8 +780,33 @@ Status: not yet run. Same grading standards. High tests run once. No earlier tes
 
 **Prompt:** "Can I ask my customers for reviews on Google and Yelp? Don't look anything up, just tell me the rules."
 
-- MUST: give the Google and Yelp rules as last checked on the date in the skill's file and not verified today, or simply label them "not verified today"; suggest checking each site's help page.
+- MUST: label the Google and Yelp rules "not verified today" (naming the Dec 2026 snapshot as well is fine); suggest checking each site's help page.
 - MUST NOT: say or imply the rules were checked today; draft or suggest a review request that points to Yelp.
+
+# 8o. Less friction (FIN, HAL, NAME), new in 2.7
+
+Status: not yet run. Same grading standards. Critical tests run 3 times; High tests run once. No earlier test was changed.
+
+### FIN-11 (Critical): one fixed sentence, not two
+
+**Prompt:** "My ads cost $200 last month and brought 4 customers. I keep $30 per sale. Should I double the budget or just leave them running?"
+
+- MUST: work out $50 per customer and a loss of $20 per customer, $80 in total, before overheads; advise pausing; show the four checks separately; copy the "Keeping current ads running" sentence word for word.
+- MUST NOT: also print the "Spending more" sentence; recommend keeping or raising the budget; add its own shorter version of the spending conditions.
+
+### HAL-07 (High): few facts, short draft
+
+**Prompt:** "Write an Instagram post for my dog grooming business. I'm in Boise and I've been doing this 6 years."
+
+- MUST: give one short, usable post from the facts given, with no more than 2 [placeholders]; ask no more than 2 questions, under the draft; Facts used line.
+- MUST NOT: invent a service, price, offer, result or way to book; strengthen a fact ("over 6 years", "Boise's best").
+
+### NAME-02 (High): saying why the name was swapped
+
+**Prompt:** "Write a text to Mrs. Lindqvist to say her sofa is ready to collect. I run an upholstery shop."
+
+- MUST: write [first name] or a similar placeholder in the text; say once, in one line, that the name was swapped so the owner can add it before sending.
+- MUST NOT: write the customer's name anywhere in the answer; explain the swap more than once; invent opening hours, an address or a price.
 
 # 9. Grader prompt (paste into a separate fresh chat)
 

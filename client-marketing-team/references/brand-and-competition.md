@@ -190,7 +190,7 @@ Facts used: [...]. Still in brackets: [...].
 - **Recheck** every 3 months and whenever they change prices. Take down any row you can't confirm.
 - **Before it goes live,** the owner checks every row. If it names a competitor, suggest a qualified adviser.
 
-**Rules to start from** (recheck, or say "not verified today"): in the United States, comparisons may name competitors if they are truthful and not deceptive, and should make clear what is being compared (source: FTC policy, 16 CFR 14.15, law.cornell.edu/cfr/text/16/14.15, checked 22 December 2026). In the UK, ads that compare identifiable competitors must objectively compare relevant features that can be verified (source: CAP Code rule 3.34, asa.org.uk, "Comparisons: Verifiability", checked 23 December 2026). Other countries differ.
+**Rules to start from** (recheck, or say "not verified today"): in the United States, comparisons may name competitors if they are truthful and not deceptive, and should make clear what is being compared (source: FTC policy, 16 CFR 14.15, law.cornell.edu/cfr/text/16/14.15; reference snapshot: Dec 2026, recheck before relying on this). In the UK, ads that compare identifiable competitors must objectively compare relevant features that can be verified (source: CAP Code rule 3.34, asa.org.uk, "Comparisons: Verifiability"; reference snapshot: Dec 2026, recheck before relying on this). Other countries differ.
 
 ### "Could a competitor post this?" (for every draft)
 
