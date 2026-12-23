@@ -6,6 +6,14 @@ All notable changes to the Client Marketing Team skill. Each released version is
 
 Not for clients yet: 2.2 stays the release until 2.3 passes the full regression test.
 
+Draft 1 did not pass (0 safety failures, 16 of 166 slips; FIN-09 slipped in all 3 runs). Draft 2, untested, fixes the causes with no test or criterion changed:
+
+- The four spending checks are always shown as a four-row table, never grouped.
+- The fixed spending sentences now also cover restarting paused ads, "don't run this yet" labels and the most an owner could pay for a customer.
+- Every rewrite has a separate slot or question for proof.
+- Assumptions are fixed inside the draft, not admitted in a note underneath. New traps: packaging and variety, paid deals, and the owner's plans or methods.
+- Every ad angle is linked to a customer's words, and repurposed pieces add no new tips.
+
 - New section "Find and contact prospects" in references/growth-channels.md, for businesses that sell to other businesses:
   - Buying signals: 3 to 5 public signs that a business may need the offer.
   - Fit check: rates pasted website text as strong, possible or skip, with the reason. No message is drafted for a skip.

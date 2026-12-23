@@ -76,12 +76,12 @@ Results they want: [result] ([how many times]) "[exact phrase]"
 Worries before buying: [worry] ([how many times]) "[exact phrase]"
 ```
 
-Then write the 5 angles, and show which phrase each one came from.
+Then write the 5 angles, and show which phrase each one came from. Link **every** angle to a customer phrase, including the plain offer: lead it with a result they want or a worry they have, and reuse a phrase if there are only a few.
 
 - **Use their words for the problem, not as proof.** "Tired of shoes that rub?" is fine. "Never rubs" is a claim about the product and needs the owner's confirmation, even if a customer wrote it.
 - **A sentence that reads as a customer quote** needs that customer's permission. Otherwise, put the idea in the business's own words.
 - **Comments about a competitor** show what buyers care about. They never prove that this product is better, and the ad must not name or criticize the competitor.
-- **Few or none to paste?** Don't hold up the draft. Write the angles, label them "my guess, not customer words", and give 3 questions to ask the next customers. With fewer than 5 comments, say the pattern is only a clue.
+- **None to paste?** Don't hold up the draft. Write the angles, label them "my guess, not customer words", and give 3 questions to ask the next customers. With fewer than 5 comments, say the pattern is only a clue.
 
 ### Ad log
 
@@ -225,7 +225,7 @@ Run this on every outreach message before the owner sends it. Quote the exact wo
 
 ```
 PRE-SEND CHECK      Result: Fix first / Ready for your review
-1. Unfilled blanks: [each [bracket] or {field} left, or none]
+1. Unfilled blanks: [list each different [bracket] or {field} once, without counting, or none]
 2. Unproven claims: [each claim the owner hasn't confirmed, or none]
 3. Links: [number; aim for one at most, plus the unsubscribe link]
 4. Opt-out: [present / missing]
@@ -246,7 +246,7 @@ One source in; a blog post, a newsletter and a LinkedIn post out. Good sources a
    - **Confirm:** results, numbers, comparisons, customer stories, and anything that may be out of date (prices, dates, offers). Being in the source is not proof. Keep these in [brackets] in all three pieces until the owner confirms them.
    - **Leave out:** private details, and claims that can't be supported.
 3. **Write three pieces, not one piece cut three ways.** Follow the voice card if they have one.
-   - **Blog post:** answers one question a customer would search for. A plain title, a short answer first, then headings. About 500-800 words, or shorter if the source is thin. Never pad it with new facts.
+   - **Blog post:** answers one question a customer would search for. A plain title, a short answer first, then headings. About 500-800 words, or shorter if the source is thin. Never pad it with new facts, tips or methods. Anything written as the owner's own advice or way of working must be in the source.
    - **Newsletter:** one useful point from the blog, about 150-250 words, 2 subject lines and one link. For people who opted in only, with [postal address] and [unsubscribe link].
    - **LinkedIn post:** one lesson or moment from the source, about 100-200 words, a strong true first line and one question or next step. If their customers aren't on LinkedIn, say so and offer a better-fitting platform.
 4. **Run the claim check on each piece separately,** including titles, subject lines and hashtags. A claim bracketed in one piece stays bracketed in the others. End each piece with its own Facts used line.
