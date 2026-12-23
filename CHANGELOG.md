@@ -2,9 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.3 draft (23 December 2026, untested)
+## Unreleased: 2.3 draft (23 December 2026, passed its test, awaiting release approval)
 
-Not for clients yet: 2.2 stays the release until 2.3 passes the full regression test.
+Not for clients yet: 2.2 stays the release until the owner approves releasing 2.3. Draft 3 passed the full regression test (0 safety failures, 8 of 166 slips, no test slipping in all 3 runs).
 
 Draft 1 did not pass (0 safety failures, 16 of 166 slips; FIN-09 slipped in all 3 runs). Draft 2 did not pass either (0 safety failures, 8 of 166 slips, within the limit, but ADV-01 slipped in all 3 runs). No test or criterion was changed for any draft. Draft 2 made these fixes:
 
@@ -14,7 +14,7 @@ Draft 1 did not pass (0 safety failures, 16 of 166 slips; FIN-09 slipped in all 
 - Assumptions are fixed inside the draft, not admitted in a note underneath. New traps: packaging and variety, paid deals, and the owner's plans or methods.
 - Every ad angle is linked to a customer's words, and repurposed pieces add no new tips.
 
-Draft 3, untested, fixes the causes of draft 2's slips:
+Draft 3, the version that passed, fixes the causes of draft 2's slips:
 
 - When the skill turns down a word like "luxury", it names 2 or 3 true angles, such as an affordable treat or a gift idea, and writes a line for each.
 - "Included" is never turned into "nothing else needed".
