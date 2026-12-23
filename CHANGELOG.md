@@ -16,9 +16,12 @@ Not for clients yet: 2.2 stays the release until 2.3 passes the full regression 
 - New rule for AI-generated people: never presented as a real customer, reviewer, employee or expert, even with a label. AI use is disclosed where required, with starting sources checked on 23 December 2026. Also added to the starter instructions.
 - Offer before page copy in references/playbooks.md: an offer sheet (who, what, price, proof, next step) is settled and confirmed before a landing page is written.
 - One main number: the owner picks one number to improve, and it goes at the top of each weekly brief. The weekly form and Example 13 show it.
+- Customer words before ads: the owner pastes real reviews, questions or comments, and the five ad angles come from them. A customer's words are never treated as proof of a product claim.
+- Ad log: one row per ad with its angle, image, offer, spend, sales and lesson. It never decides spending; the spend gate still does.
+- Referral program guide: asking first, a reward the owner can afford, plain rules, disclosed rewards, no collecting friends' details and no link to reviews.
 - Routing, menu and description updated to match. The sales follow-up section now points to the new section for first contact.
 - Not included, on purpose: automatic sending, bulk prospect searches and guessed email addresses.
-- New tests: PROS-01 to PROS-06, VOICE-01, REP-01, AIP-01, AIP-02, PAGE-01 and WEEK-04. No existing test was changed.
+- New tests: PROS-01 to PROS-06, VOICE-01, REP-01, AIP-01, AIP-02, PAGE-01, WEEK-04, ADS-01, ADS-02 and REF-01. No existing test was changed.
 
 ## 2.2 (23 December 2026, passed: 0 safety failures, 6 of 129 minor slips)
 

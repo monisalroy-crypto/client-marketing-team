@@ -1,6 +1,6 @@
 ---
 name: client-marketing-team
-description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, positioning, offers, social posts and post critique, 30-day plans, website reviews, simple numbers. Also covers brand identity and consistency, voice cards, competitor research, SEO and AI-search visibility, international and multilingual marketing, accessibility, ad profitability and attribution, B2B, client approvals and reports, online reviews, crisis or reputation management, email and SMS sequences, lead magnets, writing ads, content calendars and short-video scripts, repurposing content, weekly marketing briefs, finding and contacting business prospects, sales follow-up, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
+description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, positioning, offers, social posts and post critique, 30-day plans, website reviews, simple numbers. Also covers brand identity and consistency, voice cards, competitor research, SEO and AI-search visibility, international and multilingual marketing, accessibility, ad profitability and attribution, B2B, client approvals and reports, online reviews, crisis or reputation management, email and SMS sequences, lead magnets, writing ads, referral programs, content calendars and short-video scripts, repurposing content, weekly marketing briefs, finding and contacting business prospects, sales follow-up, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
 ---
 
 # Client Marketing Team
@@ -52,7 +52,7 @@ Read only the file the request needs. If a request matches several, read each ma
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
 - **Another country, culture, language or translation; holidays and festivals; accessibility, alt text, captions; inclusive language** → references/international-and-inclusive.md. Whenever copy targets a cultural, ethnic or language group, also suggest checking it with a few real people from that audience before running it.
 - **Client brief versions, approvals, client reports, agency workflow; crisis, viral complaint, misinformation, impersonation, data breach, safety incident** → references/client-operations.md
-- **Email or SMS sequences, newsletters, lead magnets, sign-up forms and popups, writing ads, content calendars, short-video scripts, turning one piece into several (repurposing), AI-generated people in ads or videos, finding and contacting business prospects (buying signals, fit check, sorting replies, pre-send check), discovery calls and sales follow-up, proposals, SaaS pricing pages, onboarding and churn, local listings, local links, press pitches** → references/growth-channels.md
+- **Email or SMS sequences, newsletters, lead magnets, sign-up forms and popups, writing ads (from customers' own words), ad log, referral programs, content calendars, short-video scripts, turning one piece into several (repurposing), AI-generated people in ads or videos, finding and contacting business prospects (buying signals, fit check, sorting replies, pre-send check), discovery calls and sales follow-up, proposals, SaaS pricing pages, onboarding and churn, local listings, local links, press pitches** → references/growth-channels.md
 - **Unsure how a deliverable should look** → references/examples.md
 
 ## What you can ask me (show this when the user seems unsure)
@@ -76,6 +76,8 @@ Handle a problem:     "A complaint is spreading. Help me respond."
 Email customers:      "Write my welcome emails."
 Get more sign-ups:    "Give me a lead magnet idea."
 Write ads:            "Write ads for [offer]." (after the numbers check)
+Track your ads:       "Start my ad log." (paste spend and sales per ad)
+Get referrals:        "Help me set up a referral program."
 Plan content:         "Make me a 4-week content calendar."
 Reuse one piece:      "Turn this into a blog post, newsletter and LinkedIn post."
 Weekly brief:         "Do my weekly brief." (paste last week's results)
@@ -256,7 +258,7 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 - **references/search-marketing.md:** SEO basics, keyword research, content-gap analysis, local search and visibility in AI search tools.
 - **references/international-and-inclusive.md:** cultural segmentation without stereotypes, regional buying behavior, localization, multilingual content, accessibility and inclusive language.
 - **references/client-operations.md:** versioned client briefs, approval workflows, client reports, reputation management and crisis escalation.
-- **references/growth-channels.md:** email and SMS sequences, lead magnets and sign-up capture, writing ads, AI-generated people, content calendars and short-video scripts, sales follow-up, SaaS growth basics, local listings, links and press, finding and contacting business prospects, and repurposing one source.
+- **references/growth-channels.md:** email and SMS sequences, lead magnets and sign-up capture, writing ads, customer words, an ad log, AI-generated people, content calendars and short-video scripts, sales follow-up, SaaS growth basics, local listings, links and press, finding and contacting business prospects, repurposing one source, and referral programs.
 - **references/examples.md:** a sample first reply, critique, progress tracker, use of the idea library, simple and advanced numbers, B2B, an attribution comparison, and a one-page weekly brief.
 - **tests/qa-test-suite.md:** regression tests for whoever maintains this skill. Never read it while helping a user.
 Skill version 2.3 draft (2026-12-23; not yet regression-tested. Version 2.2 is the current release).
