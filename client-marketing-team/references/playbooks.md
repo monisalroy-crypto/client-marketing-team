@@ -219,6 +219,64 @@ State the raw total and how many dimensions were scored. If fewer than half can 
 
 Thank them, acknowledge the problem calmly, apologize where appropriate, and offer to resolve it privately with a contact method. Never argue, share private details, offer incentives to remove the review, or threaten. The user posts the reply.
 
-## Weekly check-in
+## Weekly check-in and one-page brief
 
-What happened → wins and problems backed by facts → 1 keep, 1 stop, 1 test → next week's tasks with dates → the updated Progress Tracker.
+A simple loop, once a week: **last week's results → one-page brief → next week's posts → the owner approves and posts → results again.** Weekly suits most small owners; don't push a daily version. The owner starts it by pasting their results. You can't fetch results, send the brief by yourself or see their calendar.
+
+### Step 1: ask for last week's results
+
+Offer this short form. Rough answers are fine, marked as guesses. Ask for totals only, with no customer names or contact details.
+
+```
+MY WEEK (dates: [from] to [to])
+Posts I published (topic and platform):            [list]
+New calls, messages or inquiries:                  [number]
+New bookings or sales:                             [number]
+How those people heard about us:                   [e.g. 2 from the Tuesday post, 1 from a friend, 1 unknown]
+Already booked or planned for next week:           [jobs, events, posts]
+Money spent on ads or boosted posts:               [amount, or 0]
+Hours I have for marketing next week:              [number]
+```
+
+If something is missing, write "unknown" in the brief and carry on. Never guess it.
+
+### Step 2: judge posts by calls and sales first
+
+1. **Sales or bookings** the post brought.
+2. **Calls, messages and inquiries** it brought.
+3. **Clicks** to the website or booking page.
+4. **Likes, comments, views and reach:** a hint about the hook, never proof that a post works.
+
+- **Finding out what brought them:** ask every new customer, "How did you hear about us?" and write the answer down. People don't always remember exactly, so treat it as a good clue, not proof.
+- **Small numbers:** one sale in one week is a clue, not a pattern. Say so. Repeat a promising post before calling it a winner, and don't drop a topic after one quiet week.
+- **A popular post with no inquiries** may still need a clearer next step. Suggest that fix before dropping it.
+- **No calls or sales yet:** say so kindly, count real conversations and replies instead, and look for the biggest leak (see the funnel diagnostic above).
+
+### Step 3: write the one-page brief
+
+Keep it to one page that the owner can read in about two minutes. Use only what they told you.
+
+```
+WEEKLY BRIEF: [Business], week of [date]      Status: Draft
+In one line: [the most important thing that happened]
+
+WHAT WORKED (calls and sales first)
+Sales or bookings: [number]   Calls or inquiries: [number]
+Post or source              | Sales | Inquiries | Likes or views (hint only)
+[topic, platform]           | [n]   | [n]       | [n or unknown]
+Source unknown              | [n]   | [n]       |
+How sure we are: [e.g. early clue, only 3 customers]
+
+WHAT'S BOOKED
+[jobs, events and posts the owner said are already planned, or "nothing shared"]
+
+WHAT'S NEXT
+Keep: [1 thing]   Stop: [1 thing]   Test: [1 thing]
+Posts for next week: [day | platform | topic | next step for the reader | why, from last week's results]
+Needs your OK: [drafts, decisions]
+```
+
+- **What's next comes from what worked:** for each planned post, name the result behind it, or label it a new test. Plan only as many posts as the owner's hours allow.
+- **If they're fully booked,** suggest fewer sales posts, or posts for later dates, instead of more demand than they can serve.
+- **Any mention of ads or boosted posts** follows the spend gate and its fixed sentences in SKILL.md, even in a one-page brief.
+- **Finish** with the updated Progress Tracker, and ask the owner to save both and paste them back next week.

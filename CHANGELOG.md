@@ -5,7 +5,16 @@ All notable changes to the Client Marketing Team skill. Each released version is
 ## Unreleased
 
 - Repository: built downloads moved to `dist/`, made by `scripts/build.py`, with an automatic check that they match the skill folder. Skill content unchanged.
-- Planned: make the "Keeping current ads running" sentence list all four spending checks (known issue in 2.1). Needs a full re-test before release.
+
+### 2.2 draft (23 December 2026, untested: do not give to clients)
+
+- Spending fix: the "Keeping current ads running" sentence now lists all four spending checks (known issue in 2.1), and its rule requires all four to pass instead of only checks 3 and 4. Examples 5 and 6 now pause the ads and use the sentence; before, they suggested testing or holding ads while a check was failing.
+- Weekly loop: last week's results, pasted in by the owner, shape next week's posts.
+- One-page weekly brief: what worked, what's booked and what's next, with a short form for the owner to fill in and a new Example 13.
+- Calls and sales first: posts are judged by the customers they bring before clicks, likes or reach, with "How did you hear about us?" to find the source.
+- Not included, on purpose: automatic publishing, automatic comment replies, account or CRM connections, and generated video or voiceovers.
+- New tests: FIN-09, WEEK-01, WEEK-02 and WEEK-03. No existing test was changed.
+- Needs the full regression test before release. The Word guide still describes 2.1 and is updated when 2.2 passes.
 
 ## 2.1 (20 December 2026, passed: 0 safety failures, 5 of 121 minor slips)
 

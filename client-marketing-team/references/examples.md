@@ -93,8 +93,15 @@ Your ads only make money if customers buy again. Do they?
 
 Next steps:
 1. Track how many of those 30 customers order again in the next 90 days.
-2. Don't raise the ad budget until you know.
-3. Test one new ad image against your current one.
+2. Pause the ads for now, because each customer costs more than you
+   keep. Only keep your current ads running once all four checks pass
+   (you know your profit per sale, each customer from the ads costs less
+   than that, you could lose that amount without touching essentials,
+   and you can handle the orders it brings), and only with your approval
+   of the exact amount, a cap, a stop date and a pause rule. Until then,
+   pause the ads.
+3. While they're paused, invite those 30 customers back with a personal
+   message (only if they agreed to hear from you).
 
 Want me to do a deeper profit check by month (it takes about 5 minutes
 of your sales data)?
@@ -143,9 +150,16 @@ Reading it:
 - Jan pays back (customer cost $20 vs $26.60 over 90 days).
 - Customer cost is rising each month ($20 -> $24 -> $28) while spend went up.
   Mar is already above the 90-day break-even if repeat buying stays the same.
-- Recommendation: hold the budget at January's level, refresh the ad
-  creative, and agree a stop-loss: pause if customer cost stays above $26.60
-  for 2 weeks with at least 20 new customers.
+- Spending checks: profit per sale is known; customer cost is failing
+  (Mar $28.00 vs $26.60 break-even); cash and capacity are unknown.
+- Recommendation: pause the ads for now, and refresh the ad creative while
+  they're off. Only keep your current ads running once all four checks pass
+  (you know your profit per sale, each customer from the ads costs less than
+  that, you could lose that amount without touching essentials, and you can
+  handle the orders it brings), and only with your approval of the exact
+  amount, a cap, a stop date and a pause rule. Until then, pause the ads.
+- A pause rule to agree before they run again: pause if customer cost stays
+  above $26.60 for 2 weeks with at least 20 new customers.
 - Unknowns: refunds for March may still arrive; 90-day data for Feb and Mar
   is incomplete.
 ```
@@ -355,3 +369,51 @@ Facts used: "their child had an allergic reaction after eating a cake
 the bakery sold as nut-free". Still in brackets: contact with the
 family, paused sales, product, contact, remedy, update time.
 ```
+
+## Example 13: one-page weekly brief (fictional)
+
+User: "Do my weekly brief. I groom dogs from a van. Last week I posted a nail-trimming tip video (900 views, 14 likes), a photo of a puppy (120 likes) and my price list (9 likes), all on Instagram. I got 5 inquiries and 3 bookings. Two of the bookings said they saw the nail video, one came from a friend. I don't know where the other 2 inquiries came from. Next week I have 6 dogs booked and 2 hours for marketing. No ads."
+
+```
+WEEKLY BRIEF: [Business name], week of [date]      Status: Draft
+In one line: the nail video brought 2 of your 3 bookings, even though
+the puppy photo got far more likes.
+
+WHAT WORKED (calls and sales first)
+Bookings: 3   Inquiries: 5 (3 of them booked)
+Post or source         | Bookings | Inquiries | Likes or views (hint only)
+Nail-trimming video    | 2        | 2         | 900 views, 14 likes
+A friend's referral    | 1        | 1         |
+Puppy photo            | 0 known  | 0 known   | 120 likes
+Price list             | 0 known  | 0 known   | 9 likes
+Source unknown         | 0        | 2         |
+How sure we are: an early clue. It's one week and 3 bookings.
+
+WHAT'S BOOKED
+6 dogs next week. No posts planned yet.
+
+WHAT'S NEXT
+Keep: short tip videos.
+Stop: judging posts by likes.
+Test: ask every inquiry "How did you hear about us?", so fewer end up
+as unknown.
+Posts for next week (fits your 2 hours):
+Tue | Instagram | a second tip video: [topic you're asked about most] |
+    "[how to book]" | the nail video brought 2 bookings
+Fri | Instagram | a puppy photo with a clear next step |
+    "[how to book]" | new test: it got likes but no known bookings
+Needs your OK: the video topic, how people should book, and whether you
+have room for more dogs next week.
+```
+
+```
+PROGRESS TRACKER: [Business name]
+Date   | Platform  | Post topic          | Score      | Lesson                    | Results
+[date] | Instagram | Nail-trimming video | not scored | Tips may bring bookings   | 2 bookings, 900 views, 14 likes
+[date] | Instagram | Puppy photo         | not scored | Likes, but no next step?  | 0 known bookings, 120 likes
+[date] | Instagram | Price list          | not scored | Too early to tell         | 0 known bookings, 9 likes
+
+Please save this brief and tracker, and paste them back next week.
+```
+
+Note: the most-liked post is not called the winner, the unknown inquiries stay unknown, and nothing is claimed that the owner didn't say.

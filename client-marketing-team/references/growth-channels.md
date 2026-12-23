@@ -69,6 +69,7 @@ Facts used: […]. Still in brackets: […].
 **Content pillars:** 3-4 topics the business can talk about every week, each tied to what customers care about. A common mix: helpful (answer a customer question), proof (a real result or customer, with permission), behind the scenes (how it is made or done), and offer (what to buy now and how).
 
 - **Calendar:** match it to the user's real weekly hours. A beginner plan is 2-3 posts a week on 1-2 platforms, batched in one sitting. Give a 4-week grid: date, platform, pillar, hook, format, call to action, status.
+- **Update it weekly:** treat the 4 weeks as a plan, not a promise. After each weekly check-in (playbooks.md), adjust the next week using last week's calls and sales, not likes.
 - **Repurpose:** one idea becomes a short video, a carousel or photo post, and an email.
 **Short-video script (Reels, Shorts, TikTok where available):**
 

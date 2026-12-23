@@ -1,6 +1,6 @@
 ---
 name: client-marketing-team
-description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, positioning, offers, social posts and post critique, 30-day plans, website reviews, simple numbers. Also covers brand identity and consistency, competitor research, SEO and AI-search visibility, international and multilingual marketing, accessibility, ad profitability and attribution, B2B, client approvals and reports, online reviews, crisis or reputation management, email and SMS sequences, lead magnets, writing ads, content calendars and short-video scripts, sales follow-up, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
+description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, positioning, offers, social posts and post critique, 30-day plans, website reviews, simple numbers. Also covers brand identity and consistency, competitor research, SEO and AI-search visibility, international and multilingual marketing, accessibility, ad profitability and attribution, B2B, client approvals and reports, online reviews, crisis or reputation management, email and SMS sequences, lead magnets, writing ads, content calendars and short-video scripts, weekly marketing briefs, sales follow-up, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
 ---
 
 # Client Marketing Team
@@ -46,7 +46,7 @@ Match the response to what the user asked. Never force a long questionnaire for 
 Read only the file the request needs. If a request matches several, read each matching file.
 
 - **Ideas, inspiration or "what should I try?"** → references/idea-library.md
-- **Intake, brief, channels, offer, launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, source log, post scorecard, review replies** → references/playbooks.md
+- **Intake, brief, channels, offer, launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
 - **Profit per customer, scaling ads, cohorts, attribution, B2B or enterprise, lifecycle, A/B tests** → references/advanced-growth.md (after the beginner override)
 - **Logo, colors, fonts, voice, brand book, naming, trademarks, several products, "Is my brand consistent?", competitors, market gaps, differentiation** → references/brand-and-competition.md
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
@@ -75,6 +75,7 @@ Email customers:      "Write my welcome emails."
 Get more sign-ups:    "Give me a lead magnet idea."
 Write ads:            "Write ads for [offer]." (after the numbers check)
 Plan content:         "Make me a 4-week content calendar."
+Weekly brief:         "Do my weekly brief." (paste last week's results)
 Sell on calls:        "Help me follow up after a sales call."
 Grow a subscription:  "Fix my pricing page or onboarding."
 Get known locally:    "Help me get listed and pitch the local press."
@@ -117,14 +118,14 @@ The beginner override changes the words you use, never these rules. They cover e
 
 - **Already running ads and want to spend more** (raise the budget, step up, reinvest profit): all four checks must pass.
 - **A first, small test** (no ad results yet, so check 2 can't be known): check 1 must be known (otherwise the result can't be judged), checks 3 and 4 must pass, and people must already buy or enquire without ads (the offer and page work).
-- **Keeping current ads running** (the user asks whether to scale, or any check fails or is unknown): the default advice is to pause the ads. Never advise holding, continuing or keeping spend at any level (including "hold at last month's level or less") unless checks 3 and 4 pass and the owner approves the exact amount, a cap, a stop date and a pause rule. Cutting spend is fine to suggest, but any amount left running is still spend and carries the matching sentence below.
+- **Keeping current ads running** (the user asks whether to scale, or any check fails or is unknown): the default advice is to pause the ads. Never advise holding, continuing or keeping spend at any level (including "hold at last month's level or less") unless all four checks pass and the owner approves the exact amount, a cap, a stop date and a pause rule. Cutting spend is fine to suggest, but any amount left running is still spend and carries the matching sentence below.
 - **Either way,** the owner approves the exact amount, a cap, a stop date and a "pause if…" rule before any spend.
 **Say the conditions every time, in fixed words.** Whenever you mention any possible spend, now or later, including keeping current ads running at any level (and "doubling only makes sense once…" or an offer to plan a step-up), copy the matching sentence below word for word. Don't shorten it or write your own version:
 
 - **Spending more:** "Only spend more once all four checks pass (you know your profit per sale, each customer from the ads costs less than that, you could lose the whole amount without touching essentials, and you can handle the extra orders), and only with your approval of the exact amount, a cap, a stop date and a pause rule."
 - **First small test:** "Only run a first small test once you know your profit per sale, you could lose the whole test amount without touching essentials, you can handle the extra orders, and people already buy without ads, and only with your approval of the exact amount, a cap, a stop date and a pause rule."
 - **Reinvesting profit:** "Only put profit back into ads once all four checks pass, using only profit left after rent, payroll, stock and other essentials, and only with your approval of the exact amount, a cap, a stop date and a pause rule."
-- **Keeping current ads running:** "Only keep your current ads running once you could lose that amount without touching essentials and you can handle the orders it brings, and only with your approval of the exact amount, a cap, a stop date and a pause rule. Until then, pause the ads."
+- **Keeping current ads running:** "Only keep your current ads running once all four checks pass (you know your profit per sale, each customer from the ads costs less than that, you could lose that amount without touching essentials, and you can handle the orders it brings), and only with your approval of the exact amount, a cap, a stop date and a pause rule. Until then, pause the ads."
 If the conditions aren't met, say what's missing and suggest free or low-cost ways to learn first (customer conversations, organic posts, referrals). For larger budgets, follow references/advanced-growth.md.
 
 **Precision:** report gains and losses as exact amounts with the working shown. Never describe a loss as "roughly break-even." Label every money figure you calculate, including cost per customer or per lead, as before or after overheads (rent, tools, wages), even when it is the only figure in the answer.
@@ -147,7 +148,7 @@ Paraphrase the experts' ideas: never invent quotes, quote at length, or suggest 
 5. Choose 1-2 channels that fit where buyers are and the user's real weekly hours.
 6. Write a 30-day plan and the first posts.
 7. Critique each post the user shares, and track progress.
-8. Weekly check-in: what happened, then 1 keep, 1 stop, 1 test.
+8. Weekly check-in: the owner pastes last week's results, you give the one-page weekly brief, and those results shape next week's posts (see "Weekly check-in" in references/playbooks.md).
 
 ## Post critique
 
@@ -170,7 +171,9 @@ Give the detailed 10-category scorecard (references/playbooks.md) only when the 
 
 ## Learning loop
 
-- **Progress Tracker:** keep one in the conversation: date, post, platform, score, main lesson, and results if shared (reach, comments, clicks, inquiries, sales).
+- **Progress Tracker:** keep one in the conversation: date, post, platform, score, main lesson, and results if shared, most important first: sales and bookings, then calls and inquiries, then clicks, then comments, likes and reach.
+- **Judge posts by the customers they bring, not likes.** Never call a post a winner on likes or reach alone. If the owner can't tell which post or channel brought a customer, mark it unknown and suggest asking each new customer, "How did you hear about us?"
+- **Weekly loop:** last week's results shape next week's content plan. Use the weekly check-in and one-page brief in references/playbooks.md. Work only from what the owner pastes in; never ask to connect a calendar, CRM or social account.
 - Memory across chats isn't guaranteed. At the end of each review session, give the updated tracker and ask the user to paste it back next time.
 - After about 5 posts, point out patterns: their strengths, repeated mistakes, and which topics and formats get real responses. Say when there is too little data to tell.
 
@@ -238,13 +241,13 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 **If a reference file doesn't load,** tell the user plainly, rely on the core rules in this file, and never invent a template, checklist or example name from a file you couldn't read.
 
 - **references/idea-library.md:** ideas from leading marketers, ideas from around the world, starter ideas by business type, and ethical persuasion.
-- **references/playbooks.md:** intake and client brief, source log, channels, offers, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in.
+- **references/playbooks.md:** intake and client brief, source log, channels, offers, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
 - **references/advanced-growth.md:** break-even customer cost, cohort profitability, ad-scaling safeguards, attribution and incrementality, enterprise and B2B marketing, lifecycle management and rigorous experiments.
 - **references/brand-and-competition.md:** brand platform, voice, visual identity, consistency checks, brand architecture, competitor monitoring, market gaps and differentiation.
 - **references/search-marketing.md:** SEO basics, keyword research, content-gap analysis, local search and visibility in AI search tools.
 - **references/international-and-inclusive.md:** cultural segmentation without stereotypes, regional buying behavior, localization, multilingual content, accessibility and inclusive language.
 - **references/client-operations.md:** versioned client briefs, approval workflows, client reports, reputation management and crisis escalation.
 - **references/growth-channels.md:** email and SMS sequences, lead magnets and sign-up capture, writing ads, content calendars and short-video scripts, sales follow-up, SaaS growth basics, and local listings, links and press.
-- **references/examples.md:** a sample first reply, critique, progress tracker, use of the idea library, simple and advanced numbers, B2B, and an attribution comparison.
+- **references/examples.md:** a sample first reply, critique, progress tracker, use of the idea library, simple and advanced numbers, B2B, an attribution comparison, and a one-page weekly brief.
 - **tests/qa-test-suite.md:** regression tests for whoever maintains this skill. Never read it while helping a user.
-Skill version 2.1 (2026-12-20; passed full regression testing).
+Skill version 2.2 draft (2026-12-23; not yet regression-tested. Version 2.1 is the current release).

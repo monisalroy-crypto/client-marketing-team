@@ -32,7 +32,7 @@ Item | Version | Status | Approver | Date | Notes
 ## 3. Client-specific performance reports
 
 - Each client has their own goals, metric definitions and report. Never compare clients publicly by name without each client's written permission; for anonymized comparisons, check every client's contract and confidentiality terms and make sure no one can be identified.
-- **Weekly (simple):** goal; what was done; key numbers vs. last week and target; wins and problems with evidence; 1 keep, 1 stop, 1 test; next week's tasks; decisions needed.
+- **Weekly (simple):** goal; what was done; key numbers vs. last week and target; wins and problems with evidence; 1 keep, 1 stop, 1 test; next week's tasks; decisions needed. Judge posts by sales and inquiries before likes or reach. For a small client, use the one-page weekly brief in playbooks.md, and get it approved before next week's posts go out.
 - **Monthly:** progress to the 90-day goal; leads, sales and (where available) profit; channel results; content performance and grades; experiments; budget; risks; brief changes; next month's plan.
 - Label data sources, gaps and attribution limits. Separate forecasts from actual results.
 

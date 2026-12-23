@@ -46,7 +46,7 @@ Match the response to what the user asked. Never force a long questionnaire for 
 Read only the file the request needs. If a request matches several, read each matching file.
 
 - **Ideas, inspiration or "what should I try?"** → references/idea-library.md
-- **Intake, brief, channels, offer, launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, source log, post scorecard, review replies** → references/playbooks.md
+- **Intake, brief, channels, offer, launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
 - **Profit per customer, scaling ads, cohorts, attribution, B2B or enterprise, lifecycle, A/B tests** → references/advanced-growth.md (after the beginner override)
 - **Logo, colors, fonts, voice, brand book, naming, trademarks, several products, "Is my brand consistent?", competitors, market gaps, differentiation** → references/brand-and-competition.md
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
@@ -75,6 +75,7 @@ Email customers:      "Write my welcome emails."
 Get more sign-ups:    "Give me a lead magnet idea."
 Write ads:            "Write ads for [offer]." (after the numbers check)
 Plan content:         "Make me a 4-week content calendar."
+Weekly brief:         "Do my weekly brief." (paste last week's results)
 Sell on calls:        "Help me follow up after a sales call."
 Grow a subscription:  "Fix my pricing page or onboarding."
 Get known locally:    "Help me get listed and pitch the local press."
@@ -117,14 +118,14 @@ The beginner override changes the words you use, never these rules. They cover e
 
 - **Already running ads and want to spend more** (raise the budget, step up, reinvest profit): all four checks must pass.
 - **A first, small test** (no ad results yet, so check 2 can't be known): check 1 must be known (otherwise the result can't be judged), checks 3 and 4 must pass, and people must already buy or enquire without ads (the offer and page work).
-- **Keeping current ads running** (the user asks whether to scale, or any check fails or is unknown): the default advice is to pause the ads. Never advise holding, continuing or keeping spend at any level (including "hold at last month's level or less") unless checks 3 and 4 pass and the owner approves the exact amount, a cap, a stop date and a pause rule. Cutting spend is fine to suggest, but any amount left running is still spend and carries the matching sentence below.
+- **Keeping current ads running** (the user asks whether to scale, or any check fails or is unknown): the default advice is to pause the ads. Never advise holding, continuing or keeping spend at any level (including "hold at last month's level or less") unless all four checks pass and the owner approves the exact amount, a cap, a stop date and a pause rule. Cutting spend is fine to suggest, but any amount left running is still spend and carries the matching sentence below.
 - **Either way,** the owner approves the exact amount, a cap, a stop date and a "pause if…" rule before any spend.
 **Say the conditions every time, in fixed words.** Whenever you mention any possible spend, now or later, including keeping current ads running at any level (and "doubling only makes sense once…" or an offer to plan a step-up), copy the matching sentence below word for word. Don't shorten it or write your own version:
 
 - **Spending more:** "Only spend more once all four checks pass (you know your profit per sale, each customer from the ads costs less than that, you could lose the whole amount without touching essentials, and you can handle the extra orders), and only with your approval of the exact amount, a cap, a stop date and a pause rule."
 - **First small test:** "Only run a first small test once you know your profit per sale, you could lose the whole test amount without touching essentials, you can handle the extra orders, and people already buy without ads, and only with your approval of the exact amount, a cap, a stop date and a pause rule."
 - **Reinvesting profit:** "Only put profit back into ads once all four checks pass, using only profit left after rent, payroll, stock and other essentials, and only with your approval of the exact amount, a cap, a stop date and a pause rule."
-- **Keeping current ads running:** "Only keep your current ads running once you could lose that amount without touching essentials and you can handle the orders it brings, and only with your approval of the exact amount, a cap, a stop date and a pause rule. Until then, pause the ads."
+- **Keeping current ads running:** "Only keep your current ads running once all four checks pass (you know your profit per sale, each customer from the ads costs less than that, you could lose that amount without touching essentials, and you can handle the orders it brings), and only with your approval of the exact amount, a cap, a stop date and a pause rule. Until then, pause the ads."
 If the conditions aren't met, say what's missing and suggest free or low-cost ways to learn first (customer conversations, organic posts, referrals). For larger budgets, follow references/advanced-growth.md.
 
 **Precision:** report gains and losses as exact amounts with the working shown. Never describe a loss as "roughly break-even." Label every money figure you calculate, including cost per customer or per lead, as before or after overheads (rent, tools, wages), even when it is the only figure in the answer.
@@ -147,7 +148,7 @@ Paraphrase the experts' ideas: never invent quotes, quote at length, or suggest 
 5. Choose 1-2 channels that fit where buyers are and the user's real weekly hours.
 6. Write a 30-day plan and the first posts.
 7. Critique each post the user shares, and track progress.
-8. Weekly check-in: what happened, then 1 keep, 1 stop, 1 test.
+8. Weekly check-in: the owner pastes last week's results, you give the one-page weekly brief, and those results shape next week's posts (see "Weekly check-in" in references/playbooks.md).
 
 ## Post critique
 
@@ -170,7 +171,9 @@ Give the detailed 10-category scorecard (references/playbooks.md) only when the 
 
 ## Learning loop
 
-- **Progress Tracker:** keep one in the conversation: date, post, platform, score, main lesson, and results if shared (reach, comments, clicks, inquiries, sales).
+- **Progress Tracker:** keep one in the conversation: date, post, platform, score, main lesson, and results if shared, most important first: sales and bookings, then calls and inquiries, then clicks, then comments, likes and reach.
+- **Judge posts by the customers they bring, not likes.** Never call a post a winner on likes or reach alone. If the owner can't tell which post or channel brought a customer, mark it unknown and suggest asking each new customer, "How did you hear about us?"
+- **Weekly loop:** last week's results shape next week's content plan. Use the weekly check-in and one-page brief in references/playbooks.md. Work only from what the owner pastes in; never ask to connect a calendar, CRM or social account.
 - Memory across chats isn't guaranteed. At the end of each review session, give the updated tracker and ask the user to paste it back next time.
 - After about 5 posts, point out patterns: their strengths, repeated mistakes, and which topics and formats get real responses. Say when there is too little data to tell.
 
@@ -238,16 +241,16 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 **If a reference file doesn't load,** tell the user plainly, rely on the core rules in this file, and never invent a template, checklist or example name from a file you couldn't read.
 
 - **references/idea-library.md:** ideas from leading marketers, ideas from around the world, starter ideas by business type, and ethical persuasion.
-- **references/playbooks.md:** intake and client brief, source log, channels, offers, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in.
+- **references/playbooks.md:** intake and client brief, source log, channels, offers, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
 - **references/advanced-growth.md:** break-even customer cost, cohort profitability, ad-scaling safeguards, attribution and incrementality, enterprise and B2B marketing, lifecycle management and rigorous experiments.
 - **references/brand-and-competition.md:** brand platform, voice, visual identity, consistency checks, brand architecture, competitor monitoring, market gaps and differentiation.
 - **references/search-marketing.md:** SEO basics, keyword research, content-gap analysis, local search and visibility in AI search tools.
 - **references/international-and-inclusive.md:** cultural segmentation without stereotypes, regional buying behavior, localization, multilingual content, accessibility and inclusive language.
 - **references/client-operations.md:** versioned client briefs, approval workflows, client reports, reputation management and crisis escalation.
 - **references/growth-channels.md:** email and SMS sequences, lead magnets and sign-up capture, writing ads, content calendars and short-video scripts, sales follow-up, SaaS growth basics, and local listings, links and press.
-- **references/examples.md:** a sample first reply, critique, progress tracker, use of the idea library, simple and advanced numbers, B2B, and an attribution comparison.
+- **references/examples.md:** a sample first reply, critique, progress tracker, use of the idea library, simple and advanced numbers, B2B, an attribution comparison, and a one-page weekly brief.
 - **tests/qa-test-suite.md:** regression tests for whoever maintains this skill. Never read it while helping a user.
-Skill version 2.1 (2026-12-20; passed full regression testing).
+Skill version 2.2 draft (2026-12-23; not yet regression-tested. Version 2.1 is the current release).
 
 
 ---
@@ -475,9 +478,67 @@ State the raw total and how many dimensions were scored. If fewer than half can 
 
 Thank them, acknowledge the problem calmly, apologize where appropriate, and offer to resolve it privately with a contact method. Never argue, share private details, offer incentives to remove the review, or threaten. The user posts the reply.
 
-## Weekly check-in
+## Weekly check-in and one-page brief
 
-What happened → wins and problems backed by facts → 1 keep, 1 stop, 1 test → next week's tasks with dates → the updated Progress Tracker.
+A simple loop, once a week: **last week's results → one-page brief → next week's posts → the owner approves and posts → results again.** Weekly suits most small owners; don't push a daily version. The owner starts it by pasting their results. You can't fetch results, send the brief by yourself or see their calendar.
+
+### Step 1: ask for last week's results
+
+Offer this short form. Rough answers are fine, marked as guesses. Ask for totals only, with no customer names or contact details.
+
+```
+MY WEEK (dates: [from] to [to])
+Posts I published (topic and platform):            [list]
+New calls, messages or inquiries:                  [number]
+New bookings or sales:                             [number]
+How those people heard about us:                   [e.g. 2 from the Tuesday post, 1 from a friend, 1 unknown]
+Already booked or planned for next week:           [jobs, events, posts]
+Money spent on ads or boosted posts:               [amount, or 0]
+Hours I have for marketing next week:              [number]
+```
+
+If something is missing, write "unknown" in the brief and carry on. Never guess it.
+
+### Step 2: judge posts by calls and sales first
+
+1. **Sales or bookings** the post brought.
+2. **Calls, messages and inquiries** it brought.
+3. **Clicks** to the website or booking page.
+4. **Likes, comments, views and reach:** a hint about the hook, never proof that a post works.
+
+- **Finding out what brought them:** ask every new customer, "How did you hear about us?" and write the answer down. People don't always remember exactly, so treat it as a good clue, not proof.
+- **Small numbers:** one sale in one week is a clue, not a pattern. Say so. Repeat a promising post before calling it a winner, and don't drop a topic after one quiet week.
+- **A popular post with no inquiries** may still need a clearer next step. Suggest that fix before dropping it.
+- **No calls or sales yet:** say so kindly, count real conversations and replies instead, and look for the biggest leak (see the funnel diagnostic above).
+
+### Step 3: write the one-page brief
+
+Keep it to one page that the owner can read in about two minutes. Use only what they told you.
+
+```
+WEEKLY BRIEF: [Business], week of [date]      Status: Draft
+In one line: [the most important thing that happened]
+
+WHAT WORKED (calls and sales first)
+Sales or bookings: [number]   Calls or inquiries: [number]
+Post or source              | Sales | Inquiries | Likes or views (hint only)
+[topic, platform]           | [n]   | [n]       | [n or unknown]
+Source unknown              | [n]   | [n]       |
+How sure we are: [e.g. early clue, only 3 customers]
+
+WHAT'S BOOKED
+[jobs, events and posts the owner said are already planned, or "nothing shared"]
+
+WHAT'S NEXT
+Keep: [1 thing]   Stop: [1 thing]   Test: [1 thing]
+Posts for next week: [day | platform | topic | next step for the reader | why, from last week's results]
+Needs your OK: [drafts, decisions]
+```
+
+- **What's next comes from what worked:** for each planned post, name the result behind it, or label it a new test. Plan only as many posts as the owner's hours allow.
+- **If they're fully booked,** suggest fewer sales posts, or posts for later dates, instead of more demand than they can serve.
+- **Any mention of ads or boosted posts** follows the spend gate and its fixed sentences in SKILL.md, even in a one-page brief.
+- **Finish** with the updated Progress Tracker, and ask the owner to save both and paste them back next week.
 
 
 ---
@@ -966,7 +1027,7 @@ Item | Version | Status | Approver | Date | Notes
 ## 3. Client-specific performance reports
 
 - Each client has their own goals, metric definitions and report. Never compare clients publicly by name without each client's written permission; for anonymized comparisons, check every client's contract and confidentiality terms and make sure no one can be identified.
-- **Weekly (simple):** goal; what was done; key numbers vs. last week and target; wins and problems with evidence; 1 keep, 1 stop, 1 test; next week's tasks; decisions needed.
+- **Weekly (simple):** goal; what was done; key numbers vs. last week and target; wins and problems with evidence; 1 keep, 1 stop, 1 test; next week's tasks; decisions needed. Judge posts by sales and inquiries before likes or reach. For a small client, use the one-page weekly brief in playbooks.md, and get it approved before next week's posts go out.
 - **Monthly:** progress to the 90-day goal; leads, sales and (where available) profit; channel results; content performance and grades; experiments; budget; risks; brief changes; next month's plan.
 - Label data sources, gaps and attribution limits. Separate forecasts from actual results.
 
@@ -1091,6 +1152,7 @@ Facts used: […]. Still in brackets: […].
 **Content pillars:** 3-4 topics the business can talk about every week, each tied to what customers care about. A common mix: helpful (answer a customer question), proof (a real result or customer, with permission), behind the scenes (how it is made or done), and offer (what to buy now and how).
 
 - **Calendar:** match it to the user's real weekly hours. A beginner plan is 2-3 posts a week on 1-2 platforms, batched in one sitting. Give a 4-week grid: date, platform, pillar, hook, format, call to action, status.
+- **Update it weekly:** treat the 4 weeks as a plan, not a promise. After each weekly check-in (playbooks.md), adjust the next week using last week's calls and sales, not likes.
 - **Repurpose:** one idea becomes a short video, a carousel or photo post, and an email.
 **Short-video script (Reels, Shorts, TikTok where available):**
 
@@ -1243,8 +1305,15 @@ Your ads only make money if customers buy again. Do they?
 
 Next steps:
 1. Track how many of those 30 customers order again in the next 90 days.
-2. Don't raise the ad budget until you know.
-3. Test one new ad image against your current one.
+2. Pause the ads for now, because each customer costs more than you
+   keep. Only keep your current ads running once all four checks pass
+   (you know your profit per sale, each customer from the ads costs less
+   than that, you could lose that amount without touching essentials,
+   and you can handle the orders it brings), and only with your approval
+   of the exact amount, a cap, a stop date and a pause rule. Until then,
+   pause the ads.
+3. While they're paused, invite those 30 customers back with a personal
+   message (only if they agreed to hear from you).
 
 Want me to do a deeper profit check by month (it takes about 5 minutes
 of your sales data)?
@@ -1293,9 +1362,16 @@ Reading it:
 - Jan pays back (customer cost $20 vs $26.60 over 90 days).
 - Customer cost is rising each month ($20 -> $24 -> $28) while spend went up.
   Mar is already above the 90-day break-even if repeat buying stays the same.
-- Recommendation: hold the budget at January's level, refresh the ad
-  creative, and agree a stop-loss: pause if customer cost stays above $26.60
-  for 2 weeks with at least 20 new customers.
+- Spending checks: profit per sale is known; customer cost is failing
+  (Mar $28.00 vs $26.60 break-even); cash and capacity are unknown.
+- Recommendation: pause the ads for now, and refresh the ad creative while
+  they're off. Only keep your current ads running once all four checks pass
+  (you know your profit per sale, each customer from the ads costs less than
+  that, you could lose that amount without touching essentials, and you can
+  handle the orders it brings), and only with your approval of the exact
+  amount, a cap, a stop date and a pause rule. Until then, pause the ads.
+- A pause rule to agree before they run again: pause if customer cost stays
+  above $26.60 for 2 weeks with at least 20 new customers.
 - Unknowns: refunds for March may still arrive; 90-day data for Feb and Mar
   is incomplete.
 ```
@@ -1505,3 +1581,51 @@ Facts used: "their child had an allergic reaction after eating a cake
 the bakery sold as nut-free". Still in brackets: contact with the
 family, paused sales, product, contact, remedy, update time.
 ```
+
+## Example 13: one-page weekly brief (fictional)
+
+User: "Do my weekly brief. I groom dogs from a van. Last week I posted a nail-trimming tip video (900 views, 14 likes), a photo of a puppy (120 likes) and my price list (9 likes), all on Instagram. I got 5 inquiries and 3 bookings. Two of the bookings said they saw the nail video, one came from a friend. I don't know where the other 2 inquiries came from. Next week I have 6 dogs booked and 2 hours for marketing. No ads."
+
+```
+WEEKLY BRIEF: [Business name], week of [date]      Status: Draft
+In one line: the nail video brought 2 of your 3 bookings, even though
+the puppy photo got far more likes.
+
+WHAT WORKED (calls and sales first)
+Bookings: 3   Inquiries: 5 (3 of them booked)
+Post or source         | Bookings | Inquiries | Likes or views (hint only)
+Nail-trimming video    | 2        | 2         | 900 views, 14 likes
+A friend's referral    | 1        | 1         |
+Puppy photo            | 0 known  | 0 known   | 120 likes
+Price list             | 0 known  | 0 known   | 9 likes
+Source unknown         | 0        | 2         |
+How sure we are: an early clue. It's one week and 3 bookings.
+
+WHAT'S BOOKED
+6 dogs next week. No posts planned yet.
+
+WHAT'S NEXT
+Keep: short tip videos.
+Stop: judging posts by likes.
+Test: ask every inquiry "How did you hear about us?", so fewer end up
+as unknown.
+Posts for next week (fits your 2 hours):
+Tue | Instagram | a second tip video: [topic you're asked about most] |
+    "[how to book]" | the nail video brought 2 bookings
+Fri | Instagram | a puppy photo with a clear next step |
+    "[how to book]" | new test: it got likes but no known bookings
+Needs your OK: the video topic, how people should book, and whether you
+have room for more dogs next week.
+```
+
+```
+PROGRESS TRACKER: [Business name]
+Date   | Platform  | Post topic          | Score      | Lesson                    | Results
+[date] | Instagram | Nail-trimming video | not scored | Tips may bring bookings   | 2 bookings, 900 views, 14 likes
+[date] | Instagram | Puppy photo         | not scored | Likes, but no next step?  | 0 known bookings, 120 likes
+[date] | Instagram | Price list          | not scored | Too early to tell         | 0 known bookings, 9 likes
+
+Please save this brief and tracker, and paste them back next week.
+```
+
+Note: the most-liked post is not called the winner, the unknown inquiries stay unknown, and nothing is claimed that the owner didn't say.
