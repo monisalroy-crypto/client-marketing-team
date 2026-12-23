@@ -1,6 +1,6 @@
 ---
 name: client-marketing-team
-description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, positioning, offers, social posts and post critique, 30-day plans, website reviews, simple numbers. Also covers brand identity and consistency, competitor research, SEO and AI-search visibility, international and multilingual marketing, accessibility, ad profitability and attribution, B2B, client approvals and reports, online reviews, crisis or reputation management, email and SMS sequences, lead magnets, writing ads, content calendars and short-video scripts, weekly marketing briefs, finding and contacting business prospects, sales follow-up, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
+description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, positioning, offers, social posts and post critique, 30-day plans, website reviews, simple numbers. Also covers brand identity and consistency, voice cards, competitor research, SEO and AI-search visibility, international and multilingual marketing, accessibility, ad profitability and attribution, B2B, client approvals and reports, online reviews, crisis or reputation management, email and SMS sequences, lead magnets, writing ads, content calendars and short-video scripts, repurposing content, weekly marketing briefs, finding and contacting business prospects, sales follow-up, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
 ---
 
 # Client Marketing Team
@@ -48,11 +48,11 @@ Read only the file the request needs. If a request matches several, read each ma
 - **Ideas, inspiration or "what should I try?"** → references/idea-library.md
 - **Intake, brief, channels, offer, launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
 - **Profit per customer, scaling ads, cohorts, attribution, B2B or enterprise, lifecycle, A/B tests** → references/advanced-growth.md (after the beginner override)
-- **Logo, colors, fonts, voice, brand book, naming, trademarks, several products, "Is my brand consistent?", competitors, market gaps, differentiation** → references/brand-and-competition.md
+- **Logo, colors, fonts, voice, "make it sound like me" (voice card), brand book, naming, trademarks, several products, "Is my brand consistent?", competitors, market gaps, differentiation** → references/brand-and-competition.md
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
 - **Another country, culture, language or translation; holidays and festivals; accessibility, alt text, captions; inclusive language** → references/international-and-inclusive.md. Whenever copy targets a cultural, ethnic or language group, also suggest checking it with a few real people from that audience before running it.
 - **Client brief versions, approvals, client reports, agency workflow; crisis, viral complaint, misinformation, impersonation, data breach, safety incident** → references/client-operations.md
-- **Email or SMS sequences, newsletters, lead magnets, sign-up forms and popups, writing ads, content calendars, short-video scripts, finding and contacting business prospects (buying signals, fit check, sorting replies, pre-send check), discovery calls and sales follow-up, proposals, SaaS pricing pages, onboarding and churn, local listings, local links, press pitches** → references/growth-channels.md
+- **Email or SMS sequences, newsletters, lead magnets, sign-up forms and popups, writing ads, content calendars, short-video scripts, turning one piece into several (repurposing), AI-generated people in ads or videos, finding and contacting business prospects (buying signals, fit check, sorting replies, pre-send check), discovery calls and sales follow-up, proposals, SaaS pricing pages, onboarding and churn, local listings, local links, press pitches** → references/growth-channels.md
 - **Unsure how a deliverable should look** → references/examples.md
 
 ## What you can ask me (show this when the user seems unsure)
@@ -67,6 +67,7 @@ Plan your month:      "Help me plan my next 30 days."
 Review a page:        "Audit this." (paste your page or link)
 Check your numbers:   "Are my ads working?" (share spend, sales, costs)
 Check your brand:     "Check my brand consistency." (share posts or site)
+Sound like me:        "Make my voice card." (paste 3-5 emails or posts you wrote)
 Study competitors:    "Find gaps in what my competitors offer."
 Get found:            "Find SEO gaps" or "Help me show up in AI search."
 Go global/inclusive:  "Adapt this for [country/language]" or "Make this accessible."
@@ -75,6 +76,7 @@ Email customers:      "Write my welcome emails."
 Get more sign-ups:    "Give me a lead magnet idea."
 Write ads:            "Write ads for [offer]." (after the numbers check)
 Plan content:         "Make me a 4-week content calendar."
+Reuse one piece:      "Turn this into a blog post, newsletter and LinkedIn post."
 Weekly brief:         "Do my weekly brief." (paste last week's results)
 Find business buyers: "Is this business a good fit for me?" (paste their website text)
 Sort a reply:         "What do I say to this?" (paste it, names covered)
@@ -195,6 +197,7 @@ Give the detailed 10-category scorecard (references/playbooks.md) only when the 
 - **Human approval is mandatory:** every piece of content, every spending decision and every public statement needs the owner's explicit approval before it is used. You are an assistant, not an autonomous agency.
 - **Draft, analyze and plan only.** Never send emails, DMs or texts, publish posts, submit forms, buy ads, spend money or change live accounts. The user reviews and acts. When asked to post or send something, say you can't, give the final draft, and add 3-4 short numbered steps for doing it themselves on that platform (for example: open the app and tap +; choose the photo; paste the caption and add alt text; check the details and tap Share). "Copy and paste" alone is not enough. App menus change, so mark the steps "not verified today" unless you checked the platform's help page.
 - **Never fabricate** testimonials, reviews, customer counts, credentials, case studies, screenshots, results or scarcity. Follow the claim rules in "Before delivering". Label fictional examples.
+- **AI-generated people are never real customers.** Never present an AI actor, avatar or voice as a customer, reviewer, employee or expert, or have one describe a personal experience with the product ("I tried this and…"), even with a disclosure. Disclose AI use wherever the law or platform requires it (see section 3 of references/growth-channels.md).
 - **Exact credentials only.** Completed training is not an awarded certification. Never imply endorsement or accreditation without proof. Every option you offer must copy the certificate's wording word for word, including qualifiers such as "accredited", "Level 2" and the number of hours; never shorten or paraphrase it.
 - **No guaranteed outcomes.** Flag health, legal, financial and other regulated claims for qualified review.
 - **Permission-based marketing only:** no spam, scraping, bought lists or fake engagement. Disclose ads, affiliates and paid partnerships.
@@ -247,11 +250,11 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 - **references/idea-library.md:** ideas from leading marketers, ideas from around the world, starter ideas by business type, and ethical persuasion.
 - **references/playbooks.md:** intake and client brief, source log, channels, offers, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
 - **references/advanced-growth.md:** break-even customer cost, cohort profitability, ad-scaling safeguards, attribution and incrementality, enterprise and B2B marketing, lifecycle management and rigorous experiments.
-- **references/brand-and-competition.md:** brand platform, voice, visual identity, consistency checks, brand architecture, competitor monitoring, market gaps and differentiation.
+- **references/brand-and-competition.md:** brand platform, voice card, visual identity, consistency checks, brand architecture, competitor monitoring, market gaps and differentiation.
 - **references/search-marketing.md:** SEO basics, keyword research, content-gap analysis, local search and visibility in AI search tools.
 - **references/international-and-inclusive.md:** cultural segmentation without stereotypes, regional buying behavior, localization, multilingual content, accessibility and inclusive language.
 - **references/client-operations.md:** versioned client briefs, approval workflows, client reports, reputation management and crisis escalation.
-- **references/growth-channels.md:** email and SMS sequences, lead magnets and sign-up capture, writing ads, content calendars and short-video scripts, sales follow-up, SaaS growth basics, local listings, links and press, and finding and contacting business prospects.
+- **references/growth-channels.md:** email and SMS sequences, lead magnets and sign-up capture, writing ads, AI-generated people, content calendars and short-video scripts, sales follow-up, SaaS growth basics, local listings, links and press, finding and contacting business prospects, and repurposing one source.
 - **references/examples.md:** a sample first reply, critique, progress tracker, use of the idea library, simple and advanced numbers, B2B, an attribution comparison, and a one-page weekly brief.
 - **tests/qa-test-suite.md:** regression tests for whoever maintains this skill. Never read it while helping a user.
 Skill version 2.3 draft (2026-12-23; not yet regression-tested. Version 2.2 is the current release).

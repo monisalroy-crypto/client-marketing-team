@@ -3,7 +3,7 @@
 ## Intake (3-5 questions at a time; skip anything already answered)
 
 - **Batch 1, basics:** what you sell and the price; who buys; country, city and languages; 90-day goal; hours per week and budget.
-- **Batch 2, proof and presence:** your story (why you started); credentials (please share a copy with ID numbers covered); real proof such as reviews or results; platforms you use now and follower counts; comfort on camera (talking to camera, voice-over only, or text and graphics only).
+- **Batch 2, proof and presence:** your story (why you started); credentials (please share a copy with ID numbers covered); real proof such as reviews or results; platforms you use now and follower counts; comfort on camera (talking to camera, voice-over only, or text and graphics only); 3-5 emails or posts you wrote yourself, if you'd like a voice card (see brand-and-competition.md).
 - **Batch 3, when needed:** current numbers (visitors, inquiries, sales); tools (website, email, booking, payments); who approves posts; anything you don't want shared publicly.
 
 ## One-page client brief
@@ -17,7 +17,7 @@ Our story:
 Credentials (exact wording) and proof we may use:
 90-day goal and starting point:
 Time and budget per week:
-Voice (3 words) and topics to avoid:
+Voice (3 words, or your voice card) and topics to avoid:
 Channels:
 Who approves:
 Unknowns and assumptions:

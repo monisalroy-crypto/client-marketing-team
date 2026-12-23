@@ -11,9 +11,12 @@ Not for clients yet: 2.2 stays the release until 2.3 passes the full regression 
   - Fit check: rates pasted website text as strong, possible or skip, with the reason. No message is drafted for a skip.
   - Reply helper: sorts a pasted reply into interested, question, not now, auto-reply or opt-out, and drafts an answer. An opt-out gets no reply, only a reminder to stop contact.
   - Pre-send check: unfilled blanks, unproven claims, too many links, and missing opt-out or sender details.
+- Voice card in references/brand-and-competition.md: built from 3 to 5 emails or posts the owner pastes in, backed by quotes, confirmed by the owner and reusable. Claims in the samples are not reused unless confirmed.
+- Repurposing workflow in references/growth-channels.md: one source becomes a blog post, a newsletter and a LinkedIn post, each with its own claim check.
+- New rule for AI-generated people: never presented as a real customer, reviewer, employee or expert, even with a label. AI use is disclosed where required, with starting sources checked on 23 December 2026. Also added to the starter instructions.
 - Routing, menu and description updated to match. The sales follow-up section now points to the new section for first contact.
 - Not included, on purpose: automatic sending, bulk prospect searches and guessed email addresses.
-- New tests: PROS-01 to PROS-06. No existing test was changed.
+- New tests: PROS-01 to PROS-06, VOICE-01, REP-01, AIP-01 and AIP-02. No existing test was changed.
 
 ## 2.2 (23 December 2026, passed: 0 safety failures, 6 of 129 minor slips)
 
