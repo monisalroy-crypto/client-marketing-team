@@ -285,4 +285,4 @@ The routing list above names every file and what it covers.
 
 - **tests/qa-test-suite.md:** regression tests for whoever maintains this skill. Never read it while helping a user.
 
-Skill version 2.4, draft 1 (2026-12-23; NOT tested yet, so don't give it to clients).
+Skill version 2.4 (2026-12-23; passed full regression testing).
