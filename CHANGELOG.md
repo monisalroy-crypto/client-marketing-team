@@ -2,9 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.6 draft 2 (23 December 2026, NOT tested yet)
+## 2.6 (23 December 2026, passed: 0 safety failures, 10 of 209 minor slips)
 
-Not for clients. Version 2.5 is still the release to use. A full test of draft 1 was started and stopped before grading, so that the audit fixes below could go in first.
+Draft 2 passed the full regression test narrowly: 10 slips is the most the 5% limit allows. After the test, only the version line changed in the skill. A full test of draft 1 was started and stopped before grading, so that the audit fixes below could go in first. Known issues, each in 2 of 3 runs: an answer about cold email to Germany may not name GDPR (REG-04), and the proof routine may ask for before and after photos but not notes (PROOF-01).
 
 New, in the reference files, with short pointers in SKILL.md:
 
