@@ -2,6 +2,32 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## Unreleased: 2.6 draft 1 (23 December 2026, NOT tested yet)
+
+Not for clients. Version 2.5 is still the release to use.
+
+New, in the reference files, with short pointers in SKILL.md:
+
+- New file references/video-creators-and-tracking.md:
+  - "Film what you already do" plan: 2 or 3 moments from the owner's normal week, with a shot list, permission and what to keep out of frame.
+  - Best-moments finder: 3 or 4 parts of a pasted transcript that stand alone, with the exact words to find.
+  - Carousel template.
+  - Creator brief: one moment to show, product on screen in the first 15 seconds, buyers over views, a minimum number of views in writing, and disclosure every time. Paying a creator goes through the spend gate.
+  - Simple tracking setup: UTM links, one naming pattern and a link table.
+- "Will my emails arrive?" checklist and a sales call review in references/growth-channels.md.
+- "Does this sound like AI?" check and an honest comparison page in references/brand-and-competition.md.
+- A "Real example" line in the short-video script.
+
+Fixes for the slips in the 2.5 test:
+
+- Customers' names never appear in an answer: [first name] or [customer] in every draft, list and Facts used line. Also added to the starter instructions.
+- In a crisis statement, what the business knows or doesn't know is also bracketed until confirmed.
+- Prices keep the owner's wording, a condition in an email also goes in its subject line, and the ad log gives both the loss per sale and the total loss.
+
+Trimmed: repeated wording in SKILL.md, which is no longer than in 2.5. The fixed spending sentences are unchanged.
+
+New tests: NAME-01, CREA-01, TRACK-01, MAIL-01, VOICE-02, CALL-01, CAR-01, COMP-01, FILM-01 and CLIP-01. No existing test was changed.
+
 ## 2.5 (23 December 2026, passed: 0 safety failures, 6 of 188 minor slips)
 
 The first draft passed the full regression test. After the test, only the version line changed in the skill. Known issue: a photo permission message may use the customer's real name instead of [first name] (PROOF-01, 2 of 3 runs).

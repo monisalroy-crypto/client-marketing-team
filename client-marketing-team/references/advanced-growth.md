@@ -70,7 +70,7 @@ Attribution assigns credit for a sale to the marketing touchpoints a customer sa
 
 ### How to use them
 
-1. Start with consistent UTM tags, a tracked conversion event and the self-reported question.
+1. Start with consistent UTM tags (simple setup in video-creators-and-tracking.md), a tracked conversion event and the self-reported question.
 2. Compare first-touch, last-touch and self-reported results side by side; disagreements show where credit is uncertain.
 3. Before big budget decisions, run an incrementality test on the biggest channel.
 4. Report attribution as a range with its limitations, never as exact truth. Respect consent rules for tracking (cookie banners, opt-outs).

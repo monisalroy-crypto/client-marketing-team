@@ -99,7 +99,7 @@ Platforms, payment tools and rules change and vary by country. Always verify ava
 - Make short demo videos showing the product in real use.
 - Use clear photos, shipping and return information.
 - Try live selling where your platforms support it.
-- Send samples to micro-creators, with disclosure.
+- Send samples to micro-creators, with disclosure (creator brief in video-creators-and-tracking.md).
 - Bundle products, and follow up with buyers about reordering.
 
 ### Food and restaurants

@@ -39,6 +39,21 @@ Try-out line: [one new sentence in this voice, using only confirmed facts]
 
 **The claim rules always win over the voice.** If the owner often writes "best in town", list it under Not copied and offer a true line with the same energy.
 
+### "Does this sound like AI?" check (for every draft)
+
+Some phrases turn up so often in AI writing that readers stop trusting the text. Look for these before a draft goes out, and fix them without a lecture:
+
+- **Worn-out words:** elevate, unlock, unleash, seamless, game-changer, delve, transform your, next level, nestled, a testament to, look no further.
+- **Worn-out openings:** "In today's fast-paced world", "Are you tired of…?", "Imagine this:", "Let's face it".
+- **Worn-out patterns:** "It's not just X, it's Y"; "Whether you're X or Y"; "The result?"; three neat adjectives in a row; every sentence the same length; a tidy moral at the end; a dash in every other line; an emoji on every line.
+
+**How to fix it:** say the plain thing, then add one real detail the owner gave. "Elevate your mornings with our seamless coffee experience" becomes "Coffee from 6:30, two doors from the station", if both facts are theirs. Swapping one worn-out word for another doesn't help.
+
+- **The voice card wins.** If their own samples show they say "game-changer", keep it.
+- **Don't add fake mistakes or slang** to seem human, and don't invent a personal story.
+- **Asked to check a draft?** Quote each phrase, say why it sounds worn out, and give the plain version. You can't tell who wrote something, so never say it was or wasn't AI, or that it will pass an "AI detector".
+- **This is about clear writing, not hiding AI use.** Where a law, platform or client requires AI to be disclosed, disclose it.
+
 ## 2. Brand platform (for growing businesses)
 
 - **Purpose:** why the business exists beyond making money (only if genuine).
@@ -145,7 +160,37 @@ Competitor | Offer & price | Main message | Channels | Strengths | Complaints in
 
 ## 7. Differentiation analysis
 
-For each potential difference, ask: does the customer care? Can we prove it? Is it hard to copy? Is it true today? Keep only differences that pass all four, and turn them into the positioning statement and proof points. Write a one-page "why us vs. each alternative" sheet, with honest notes on when a competitor is the better choice.
+For each potential difference, ask: does the customer care? Can we prove it? Is it hard to copy? Is it true today? Keep only differences that pass all four, and turn them into the positioning statement and proof points. To show them side by side, use the comparison page below.
+
+### Honest comparison page
+
+A page that helps a buyer choose between the owner and one alternative. It earns trust because it is fair. "Alternative" can also be doing it yourself or doing nothing, which needs no named competitor and is a safer first page.
+
+1. **Ask:** which alternative do customers mention most, and what do they ask when choosing? Which facts about the owner's side are confirmed?
+2. **Check the other side at the source:** the competitor's own current pages. If you can't open them, ask the owner to paste the text with its link and the date they saw it. Never fill a box from memory, a rumor or an old review.
+3. **Compare 4 to 6 things buyers care about,** including at least one where the other option is as good or better.
+
+```
+COMPARISON PAGE: [Business] and [alternative]      Status: Draft / Needs info
+Short answer: Choose [alternative] if [...]. Choose us if [...].
+What matters | Us (confirmed by owner) | [Alternative] | Source and date
+[price for the same thing] | [...] | [... or "not listed on their site"] | [link, date]
+[4 to 6 rows]
+When [alternative] is the better choice: [an honest reason]
+What we don't do: [...]
+Next step: [one]
+"Details checked on [date]. Tell us if something has changed."
+Facts used: [...]. Still in brackets: [...].
+```
+
+- **"Not listed on their site" isn't "they don't offer it".** Use the exact finding.
+- **Compare like with like:** same size, period and tax. If plans differ, say how.
+- **No insults, no guesses about quality,** and no words like "unlike them, we care". Don't quote their bad reviews.
+- **Don't use their logo or pictures.** Name them in plain text only.
+- **Recheck** every 3 months and whenever they change prices. Take down any row you can't confirm.
+- **Before it goes live,** the owner checks every row. For a page that names a competitor, suggest a qualified adviser.
+
+**Rules to start from** (recheck, or say "not verified today"): in the United States, comparisons may name competitors if they are truthful and not deceptive, and should make clear what is being compared (source: FTC policy, 16 CFR 14.15, law.cornell.edu/cfr/text/16/14.15, checked 22 December 2026). In the UK, ads that compare identifiable competitors must objectively compare relevant features that can be verified (source: CAP Code rule 3.34, asa.org.uk, "Comparisons: Verifiability", checked 23 December 2026). Other countries differ.
 
 ### "Could a competitor post this?" (for every draft)
 

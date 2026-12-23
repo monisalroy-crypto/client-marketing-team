@@ -61,7 +61,7 @@ Item | Version | Status | Approver | Date | Notes
 
 - Be fast, factual, empathetic and accountable. Say what you know, what you're doing and when you'll update.
 - Never speculate, blame customers, argue publicly, share private information or make legal admissions without advice.
-- Use a holding statement while facts are confirmed. Any action described in it (contacting people, pausing sales, investigating) and any remedy or timeline stays in brackets marked "only if true" or "only if approved" until the owner confirms it:
+- Use a holding statement while facts are confirmed. Any action described in it (contacting people, pausing sales, investigating) any statement about what the business knows ("we don't yet know the cause"), and any remedy or timeline stays in brackets marked "only if true" or "only if approved" until the owner confirms it:
 
 ```
 HOLDING STATEMENT (draft)

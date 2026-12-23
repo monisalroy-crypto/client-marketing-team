@@ -38,6 +38,8 @@ PROOF LIST: [Business]      Updated: [date]
 No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (yes, no, asked) | May be used on | Name shown as
 ```
 
+**Names stay out of drafts.** Even if the owner typed the customer's name, write [first name] in the message, a number in the list, and "a photo of [customer]'s living room" in the Facts used line. The owner adds the name when sending.
+
 - **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet.
 - **Never improve proof.** Keep the exact words. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
 - **One result is one result.** "One customer told us…" is fine; "customers get…" isn't.
@@ -137,4 +139,4 @@ Check first: [permission, or a fact to confirm, or nothing]
 - **A customer in the story** isn't named or recognizable without permission. Changing the name may not be enough in a small town.
 - **A problem or complaint** becomes a post only if the owner wants to share it, it is settled, and it blames no one.
 - **"Nothing happened"?** Ask what they were asked most this month, then look at the map.
-- **Pick 1 or 2 ideas that fit their hours,** then offer to write the first one. Use section 4 of growth-channels.md for a video script or calendar.
+- **Pick 1 or 2 ideas that fit their hours,** then offer to write the first one. Use section 4 of growth-channels.md for a video script or calendar. If they have no time to make content, use "Film what you already do" in video-creators-and-tracking.md.

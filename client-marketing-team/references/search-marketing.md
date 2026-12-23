@@ -28,7 +28,7 @@ Topic cluster | Main query | Related questions | Intent | Page (new/existing) | 
 
 - **Competitor gap:** topics and questions competitors answer that you don't (check their pages, or use an SEO tool's gap report if available).
 - **Customer gap:** questions customers ask in sales and support that no page answers well.
-- **Funnel gap:** missing pages for a stage (for example no comparison page or pricing explanation).
+- **Funnel gap:** missing pages for a stage (for example no pricing explanation, or no comparison page; template in section 7 of brand-and-competition.md).
 - **Freshness gap:** pages with outdated information, prices or screenshots.
 Turn each gap into a brief: target question, intent, outline, the proof or examples to include, internal links and the call to action.
 
