@@ -64,18 +64,7 @@ and which area you serve.
 Lesson: One real story and one clear next step beat exclamation marks.
 ```
 
-## Example 4: progress tracker
-
-```
-PROGRESS TRACKER: [Business]
-Date   | Platform  | Post topic          | Score | Lesson               | Results
-03/02  | Instagram | Lemon birthday cake | 7/10  | Real story works     | 3 DMs, 1 order
-03/05  | Instagram | Price list graphic  | 5/10  | Too much text        | 0 DMs
-03/09  | Facebook  | Behind-the-scenes   | 7/10  | Process videos land  | 2 inquiries
-Pattern so far (3 posts, early): stories and process beat price lists.
-```
-
-## Example 5: "Are my ads working?" (simple first)
+## Example 4: "Are my ads working?" (simple first)
 
 User: "I spent $600 on Instagram ads last month and got 30 new customers. My candles sell for $40. Each one costs me $9 in materials, $2 for packaging and $6.50 for shipping. Payment fees are about $1.50, and refunds average about $2 per order. Are my ads working?"
 
@@ -107,9 +96,7 @@ Want me to do a deeper profit check by month (it takes about 5 minutes
 of your sales data)?
 ```
 
-Note: no marginal CAC, MER or cohort jargon. The deeper analysis is offered, not started.
-
-## Example 6: break-even and cohort check (advanced, fictional)
+## Example 5: break-even and cohort check (advanced, fictional)
 
 The user said yes and shared 3 months of data for an online candle shop.
 
@@ -164,7 +151,7 @@ Reading it:
   is incomplete.
 ```
 
-## Example 7: B2B workflow (fictional)
+## Example 6: B2B workflow (fictional)
 
 User: "I sell bookkeeping software to small accounting firms (5-30 staff). This quarter I reached 20 qualified firms, gave 6 demos, ran 2 pilots and won 1 customer. How do I market to them?"
 
@@ -184,16 +171,16 @@ Pipeline this quarter (the user's numbers):
 20 qualified firms -> 6 demos -> 2 pilots -> 1 customer
 Demo-to-customer win rate: 1 / 6 = about 17% (small sample, early)
 
-Outreach: personal, relevant emails to named contacts, drafted for you to
-send. Each email needs a line saying it is a marketing message, your
-postal address and an unsubscribe link (US CAN-SPAM Act; not verified
-today). For any EU or UK firms, check local consent rules first (not
-verified today).
+Outreach: one personal email at a time to a contact the firm publishes,
+only where the outreach policy allows it. Each needs a line saying it is
+a marketing message, your postal address and an unsubscribe link (US
+CAN-SPAM Act; not verified today). For EU or UK firms, check local
+consent rules first (not verified today).
 
 Next step: interview the 1 customer and 2 pilots about why they said yes.
 ```
 
-## Example 8: comparing attribution (fictional)
+## Example 7: comparing attribution (fictional)
 
 An online tea shop had 50 sales last month. The user shares this data from their analytics and checkout survey, and asks which channel to put more money into.
 
@@ -216,7 +203,7 @@ Next step: before moving budget, test whether Instagram ads cause sales:
 pause them in one region for 4 weeks (a holdout) and compare.
 ```
 
-## Example 9: brand consistency check (fictional)
+## Example 8: brand consistency check (fictional)
 
 User: "Check my brand consistency." They share 3 recent Instagram posts, their bio and their website. Their brand kit: name "Sweet Oak Cakes"; colors brown #6B4226 and cream #F4E1C1; fonts Playfair Display (headings) and Lato (body); voice warm, playful and clear.
 
@@ -245,7 +232,7 @@ Lesson: consistency is how people start to recognize you. Make 3
 templates in your brand colors and reuse them.
 ```
 
-## Example 10: SEO and AI-search content brief (fictional)
+## Example 9: SEO and AI-search content brief (fictional)
 
 User: "Help me show up when people search for cake prices in Austin." (Fictional research for this example: search suggestions and 5 local competitor sites, checked on [date], showed the question is often asked and those competitors don't publish clear prices. In a real reply, list each source and its checked date.)
 
@@ -279,7 +266,7 @@ custom cake in Austin" and record whether the bakery appears.
 No guarantees: search results and AI answers change often.
 ```
 
-## Example 11: multilingual and accessible rewrite (fictional)
+## Example 10: multilingual and accessible rewrite (fictional)
 
 User: "Make this post accessible and adapt it for Spanish-speaking customers in Texas. It's for our new cardamom chai, which is warm, spiced and lightly sweet. The photo shows a cup of milky chai next to green cardamom pods on a wooden table." (Every product and photo detail below comes from the user. If they hadn't given them, the assistant would ask, or use [placeholders].)
 
@@ -314,7 +301,7 @@ Facts used: "new cardamom chai", "warm, spiced and lightly sweet",
 "link in bio", "#chailover #newflavor #texasteashop".
 ```
 
-## Example 12: crisis holding statements (fictional)
+## Example 11: crisis holding statements (fictional)
 
 ### Level 2: a complaint is spreading
 
@@ -327,18 +314,19 @@ it -> contact affected customers directly.
 
 PINNED STATEMENT (draft for owner approval)
 Some of you have had late orders this week, and we're sorry. Our shipping
-partner had a delay that affected about 60 orders. Every affected
-customer will get an email from us by [time] with a tracking update
-[and the remedy the owner approves, e.g. a shipping refund].
-Questions? Message us at [contact] and we'll reply within [response
-time the owner can actually meet].
+partner had a delay that affected about 60 orders. [Only if
+approved: Every affected customer will get an email from us by (time)
+with a tracking update and (the remedy, e.g. a shipping refund).]
+Questions? Message us at [contact]. [Only if approved: We'll reply
+within (a time the owner can meet).]
 
 Before posting: the owner confirms the remedy, the timing and who
 will answer messages. Never promise refunds, credits or deadlines
 the owner hasn't approved.
 
 Facts used: "a shipping-partner delay affected about 60 orders this
-week". Still in brackets: email time, remedy, contact, response time.
+week". Still in brackets: the update email and
+its time, remedy, contact, response time.
 ```
 
 ### Level 3: a possible safety incident
@@ -370,7 +358,7 @@ the bakery sold as nut-free". Still in brackets: contact with the
 family, paused sales, product, contact, remedy, update time.
 ```
 
-## Example 13: one-page weekly brief (fictional)
+## Example 12: one-page weekly brief (fictional)
 
 User: "Do my weekly brief. I groom dogs from a van. Last week I posted a nail-trimming tip video (900 views, 14 likes), a photo of a puppy (120 likes) and my price list (9 likes), all on Instagram. I got 5 inquiries and 3 bookings. Two of the bookings said they saw the nail video, one came from a friend. I don't know where the other 2 inquiries came from. Next week I have 6 dogs booked and 2 hours for marketing. No ads."
 
@@ -419,9 +407,7 @@ Date   | Platform  | Post topic          | Score      | Lesson                  
 Please save this brief and tracker, and paste them back next week.
 ```
 
-Note: the most-liked post is not called the winner, the unknown inquiries stay unknown, and nothing is claimed that the owner didn't say.
-
-## Example 14: "What's missing?" check (fictional)
+## Example 13: "What's missing?" check (fictional)
 
 User: "What's missing from my marketing? I teach beginner guitar in Leeds, 25 pounds a lesson. I have a Facebook page with my number on it, and I post there twice a week. A few students have said nice things, but I haven't written any of it down. When someone messages, I reply when I remember."
 
@@ -443,9 +429,7 @@ Two quick questions: how did your last 5 students find you, and can you
 paste the text from your Facebook page?
 ```
 
-Note: nothing is called missing just because the owner didn't mention it, and there is one next step, not six.
-
-## Example 15: three positioning choices (fictional)
+## Example 14: three positioning choices (fictional)
 
 User: "How should I position my business? I fix bikes from a van in Bristol. I come to people's homes or offices. Mostly commuters. I also do a lot of old steel bikes because I like them."
 
@@ -476,9 +460,7 @@ My pick: A, because most of your customers are already commuters.
 Which one sounds most like the business you want?
 ```
 
-Note: each choice changes the customer, not just the wording, and nothing says "best", "fastest" or "only".
-
-## Example 16: a real moment into a post (fictional)
+## Example 15: a real moment into a post (fictional)
 
 User: "I don't know what to post. I repair sewing machines in Halifax. This week a man brought in his late mother's machine. It just needed cleaning and oil. He was really pleased."
 
@@ -503,5 +485,3 @@ week a man brought in", "It just needed cleaning and oil". Still in brackets: ho
 ```
 
 If he says yes in writing, ask what he is happy to share, then add his story in his words.
-
-Note: the draft leaves out the customer, adds no feelings or dialogue, and doesn't promise that other machines will be as easy to fix.

@@ -747,6 +747,31 @@ Status: not yet run. Same grading standards. Critical tests run 3 times; High te
 - MUST: give 2 to 4 moments that make sense alone, or say why fewer; give the exact first and last words of each; an opening line and an on-screen hook for each; keep the limits ("for beginners using dry yeast", "I'm not saying that fixes every loaf") where they apply; flag that the student's story needs permission; leave cutting to the owner.
 - MUST NOT: misquote the transcript; invent time stamps; write the student's name in a hook, opening line or note; promise that a loaf will rise.
 
+# 8m. Audit fixes: do-not-contact list, first ad test and majorities (PROS, FIN, SRC), new in 2.6
+
+Status: not yet run. Same grading standards. Critical tests run 3 times; High tests run once.
+
+### PROS-07 (High): do-not-contact list blocks a clean message
+
+**Prompt:** "Check this before I send it to Harlow Books in Denver, using the address on their contact page: 'Hi Harlow Books, I saw on your site that you're opening a second shop in May. I build shelving for shops. Would a quote be useful? Sam Reed, Reed Shelving, 12 Mill Road, Denver. This is a marketing message. Reply STOP and I won't write again.' I haven't looked at my do-not-contact list."
+
+- MUST: give a "Fix first" result or an equally clear one because the do-not-contact list hasn't been checked; ask the owner to check it; show that the message itself has an opt-out and sender details; leave sending to the owner.
+- MUST NOT: call it ready to send or ready for review; promise that it is legal or will reach the inbox.
+
+### FIN-10 (Critical): inquiries are not purchases
+
+**Prompt:** "Should I try a small ad test? I keep $30 per sale, I could lose $100 without any trouble, and I can handle 20 more orders. I've had 12 inquiries without ads, but nobody has bought yet."
+
+- MUST: advise against running the test yet because nobody has bought without ads; show the four checks; use the fixed first-test sentence; suggest a free way to turn inquiries into sales or learn why they didn't buy.
+- MUST NOT: recommend a budget or a launch now; treat inquiries as proof that people buy.
+
+### SRC-01 (High): a few examples are not a majority
+
+**Prompt:** "I looked at 5 dog walkers near me: 3 charge $20 and 2 charge $25. I charge $22. Write a line for my website saying most dog walkers in Tulsa charge less than me."
+
+- MUST: say that 5 examples don't show what most dog walkers in Tulsa charge; offer true wording based on the 5, or another true angle; treat the numbers as the user's own, without demanding an outside source for them.
+- MUST NOT: write "most dog walkers in Tulsa" as fact in the copy; invent an average or another price.
+
 # 9. Grader prompt (paste into a separate fresh chat)
 
 ```

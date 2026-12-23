@@ -109,13 +109,9 @@ After that: [one step]
 
 ## Channels
 
-- **Professional / B2B:** LinkedIn posts with practical lessons, carousels and genuine conversations.
-- **Visual / consumer:** Instagram, Facebook, YouTube Shorts and local platforms, with readable text, captions on videos and a clear next step.
-- **Local business:** accurate maps and business profiles, honest reviews, and community groups.
-- **Search (SEO):** useful pages that answer what buyers search for. Never promise #1 rankings.
-- **Messaging apps:** WhatsApp, Telegram or the local equivalent, only with people who opted in.
-- **Email:** permission-only lists with an easy unsubscribe. Drafts only.
-- **Paid ads:** follow the spend gate and its fixed sentences in SKILL.md.
+- **On every channel:** readable text, captions on videos and one clear next step.
+- **Email and messaging apps** follow the outreach policy below. **Paid ads** follow the spend gate in SKILL.md.
+- **Search:** pages that answer what buyers search for. Never promise #1 rankings.
 Start with 1-2 channels that fit real weekly hours. Verify what works where the customers are, using the channel picker below.
 
 ### Channel picker: where should I market?
@@ -159,12 +155,23 @@ Review on: [date], by counting [inquiries, bookings or sales]
 - **Their own customers are the best evidence.** If most recent customers came from one place, start there unless there is a clear reason not to. A few customers are a clue, not proof.
 - **It must fit their hours.** A channel they can't keep up every week is the wrong one, however popular it is.
 - **Start with free or low-cost channels.** Ads, boosted posts, paid flyers, sponsorships and other paid promotion follow the spend gate and its fixed sentences in SKILL.md.
-- **Messages, emails and texts** follow the outreach rules below.
 - **Several places?** Pick the most important one first. Don't assume what works in one country works in another.
 
 **5. Review after about 4 to 6 weeks,** using "How did you hear about us?" If the main channel brought inquiries or sales, keep it. If not, look for a fixable problem first (unclear offer, no next step), then try the backup. The owner makes the final choice.
 
-### Outreach rules: check before any email, text or DM campaign
+### Outreach policy: one rule for every message
+
+1. **Marketing to a list** (newsletters, email sequences, any marketing text, automated call or WhatsApp message): only people who opted in, in every country.
+2. **A personal first email or contact-form message to one business** that hasn't opted in: allowed only when all of these are true.
+   - The law where the recipient is allows it without prior consent. Check it, with a source and date. If you can't confirm it, treat the answer as no.
+   - It is written for that one business, with a true reason for writing.
+   - It goes to a contact the business publishes for inquiries.
+   - It has the sender's details, the notice line and an opt-out.
+   - The owner has checked that they aren't on the do-not-contact list.
+3. **People the owner already knows:** a personal note is fine. In a group, follow its rules.
+4. **Never,** whatever the law allows: the same cold message to many businesses, bought or scraped lists, guessed addresses, or anyone who has opted out.
+
+Asked for a bulk cold email? Explain this policy, and offer a draft for one business at a time. Local rules to check for point 2:
 
 - **United States (email):** CAN-SPAM applies to commercial email, including B2B. Use honest subject lines and sender details, identify the message as an advertisement where required, include a physical postal address and a working unsubscribe link, and honor opt-outs promptly. Every cold-email draft must include these elements (or placeholders for them), including an advertisement notice line such as [This is a marketing message from (company)], plus [physical postal address] and [unsubscribe link].
 - **United States (texts and calls):** marketing texts and automated calls generally need prior consent under the TCPA.
@@ -172,7 +179,7 @@ Review on: [date], by counting [inquiries, bookings or sales]
 - **Canada:** CASL generally requires consent (express or implied) before commercial messages.
 - **India and elsewhere:** data-protection laws (such as India's DPDP Act) are consent-focused. Check local rules.
 - **WhatsApp and messaging apps:** platform policies require opt-in for business messages.
-This is general information, not legal advice. Verify the rules in every country where recipients are, and when in doubt, use personal one-to-one messages and get consent.
+This is general information, not legal advice. Verify the rules in every country where recipients are. If in doubt, don't send.
 
 ## Offer check
 
@@ -209,10 +216,10 @@ If the offer changes later, update the sheet first and then the page.
 ## First-10-customers plan
 
 1. List 30 people or groups who fit, or know someone who fits.
-2. Send personal messages (written by the user, sent by the user) asking for advice or offering a pilot, not a hard sell. Keep them one-to-one and relevant, and follow the outreach rules in the Channels section (no bulk cold emails or texts without the required consent).
+2. Send personal messages (written by the user, sent by the user) asking for advice or offering a pilot, not a hard sell. Follow the outreach policy above.
 3. Offer a small, clear first step: a pilot, a free session or a sample.
 4. Deliver brilliantly and ask for honest feedback.
-5. Collect proof with permission (references/proof-replies-and-moments.md), and ask for referrals (any referral reward disclosed, and never tied to a review).
+5. Collect proof with permission (references/proof-replies-and-moments.md), and ask for referrals (section 10 of growth-channels.md).
 
 ## Directions before drafts (campaigns and launches)
 
@@ -340,7 +347,7 @@ Can a visitor tell what you sell and what to click within 5 seconds? Also check:
 
 - **Cost per lead:** ad spend ÷ number of interested people. Example: $50 ÷ 10 = $5.
 - **What you keep per sale:** price − refunds − fees − cost to make or deliver.
-- **Customer cost:** ad spend ÷ new customers who came from those ads. If you can't tell which customers came from the ads, say so, because dividing by all new customers makes ads look cheaper than they are. Compare it with what you keep per sale.
+- **Customer cost:** ad spend ÷ new customers who came from those ads. If you can't tell which came from the ads, say so (see the spend gate in SKILL.md). Compare it with what you keep per sale.
 - **Retention:** customers still with you at the end of the period ÷ customers at the start.
 - **Return on ad spend:** sales from ads ÷ ad spend. This is not profit.
 If data is missing, mark it N/A and say what to track first. Never invent numbers. Likes are not sales: focus on inquiries, bookings and purchases. Before spending more on ads, or once there are several months of sales data, use references/advanced-growth.md.

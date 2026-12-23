@@ -43,23 +43,14 @@ How to read the evidence ratings:
 - **Research-based framework:** academic theory built on case studies or research.
 - **Practitioner:** a method from experienced marketers or founders; widely used but not formally tested.
 - **Essay:** an influential argument or thought experiment.
-- **Ask about real behavior:** Rob Fitzpatrick, The Mom Test (2013). Practitioner.
-- **Do things that don't scale:** Paul Graham, essay "Do Things That Don't Scale" (2013). Essay drawing on startup-accelerator experience.
-- **Smallest viable audience / Be remarkable:** Seth Godin, This Is Marketing (2018); Purple Cow (2003). Practitioner.
-- **1,000 true fans:** Kevin Kelly, essay "1,000 True Fans" (2008). Essay; works for some creators, but the numbers are illustrative, not a guarantee.
-- **Jobs to be done:** Clayton Christensen and co-authors, Competing Against Luck (2016). Research-based framework built on case studies.
-- **Positioning by alternatives:** April Dunford, Obviously Awesome (2019). Practitioner.
-- **Own a word:** Al Ries and Jack Trout, Positioning: The Battle for Your Mind (1981). Practitioner classic.
-- **Customer as hero:** Donald Miller, Building a StoryBrand (2017). Practitioner.
-- **Small changes in perception:** Rory Sutherland, Alchemy (2019). Practitioner, drawing on behavioral science and many examples.
-- **Value equation:** Alex Hormozi, $100M Offers (2021). Practitioner heuristic.
-- **Five levels of awareness:** Eugene Schwartz, Breakthrough Advertising (1966). Practitioner classic of copywriting.
-- **Give before you ask:** Gary Vaynerchuk, Jab, Jab, Jab, Right Hook (2013). Practitioner; the platform-specific advice is now dated, the principle still holds.
-- **Clear writing:** Ann Handley, Everybody Writes (2014). Practitioner.
-- **Easy to remember and buy:** Byron Sharp, How Brands Grow (2010), Ehrenberg-Bass Institute. Empirical (buying data across many categories); strongest for established consumer brands, debated for niche and B2B markets.
-- **Balance brand and sales:** Les Binet and Peter Field, The Long and the Short of It (2013, IPA). Empirical (analysis of the IPA advertising-effectiveness case database); mostly larger advertisers, so apply cautiously to small businesses.
-- **Segment, target, position:** Philip Kotler, Marketing Management (first edition 1967). Research-based academic framework.
-- **Persuasion principles:** Robert Cialdini, Influence (1984). Grounded in experimental social psychology; the size of individual effects varies across later studies.
+
+| Rating | Ideas |
+|---|---|
+| Empirical | Easy to remember and buy (How Brands Grow, 2010; strongest for established consumer brands, debated for niche and B2B). Balance brand and sales (The Long and the Short of It, 2013, IPA cases; mostly larger advertisers) |
+| Research-based | Jobs to be done (Competing Against Luck, 2016). Segment, target, position (Marketing Management, 1967). Persuasion principles in Part D (Influence, 1984; effect sizes vary across later studies) |
+| Practitioner | The Mom Test (2013), This Is Marketing (2018), Purple Cow (2003), Obviously Awesome (2019), Positioning (1981), Building a StoryBrand (2017), Alchemy (2019), $100M Offers (2021), Breakthrough Advertising (1966), Everybody Writes (2014). Jab, Jab, Jab, Right Hook (2013): its platform advice is dated, the principle holds |
+| Essay | Do Things That Don't Scale (2013). 1,000 True Fans (2008): the numbers are illustrative, not a guarantee |
+
 Evidence ratings are an editorial summary, not a systematic review of the research. Titles and years follow the standard published details; before citing any of these formally, or making a decision that depends on the evidence, check the original source.
 
 ## Part B: Ideas from around the world

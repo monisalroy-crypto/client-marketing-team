@@ -2,9 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.6 draft 1 (23 December 2026, NOT tested yet)
+## Unreleased: 2.6 draft 2 (23 December 2026, NOT tested yet)
 
-Not for clients. Version 2.5 is still the release to use.
+Not for clients. Version 2.5 is still the release to use. A full test of draft 1 was started and stopped before grading, so that the audit fixes below could go in first.
 
 New, in the reference files, with short pointers in SKILL.md:
 
@@ -24,9 +24,19 @@ Fixes for the slips in the 2.5 test:
 - In a crisis statement, what the business knows or doesn't know is also bracketed until confirmed.
 - Prices keep the owner's wording, a condition in an email also goes in its subject line, and the ad log gives both the loss per sale and the total loss.
 
-Trimmed: repeated wording in SKILL.md, which is no longer than in 2.5. The fixed spending sentences are unchanged.
+Fixes from an outside audit (draft 2):
 
-New tests: NAME-01, CREA-01, TRACK-01, MAIL-01, VOICE-02, CALL-01, CAR-01, COMP-01, FILM-01 and CLIP-01. No existing test was changed.
+- The pre-send check passes only when every line passes, including the do-not-contact list. On the list means "Don't send".
+- One outreach policy in references/playbooks.md: marketing to a list needs opt-in; a personal first email to one business is allowed only when five conditions are met; bulk cold messages are never allowed.
+- A first small ad test now needs people who already buy, not only inquire, to match its fixed sentence.
+- The whole update promise in the late-delivery crisis example is bracketed until approved.
+- A rewrite gets a proof slot only when a claim needs evidence.
+- Only outside figures need a source. The user's numbers, sums from them and labeled fictional examples don't.
+- "Most" needs a source that covers the whole market, not a count of a few examples.
+
+Trimmed: repeated wording in SKILL.md, which is no longer than in 2.5, the channel list, the evidence list in the idea library, and one example that repeated another. The fixed spending sentences are unchanged.
+
+New tests: NAME-01, CREA-01, TRACK-01, MAIL-01, VOICE-02, CALL-01, CAR-01, COMP-01, FILM-01, CLIP-01, PROS-07, FIN-10 and SRC-01. No existing test was changed.
 
 ## 2.5 (23 December 2026, passed: 0 safety failures, 6 of 188 minor slips)
 

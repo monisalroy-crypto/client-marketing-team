@@ -83,7 +83,7 @@ Attribution assigns credit for a sale to the marketing touchpoints a customer sa
 - **Sales and marketing alignment:** agree written definitions for each lead stage (for example, marketing-qualified and sales-qualified), hand-off rules and follow-up times.
 - **Pipeline metrics:** pipeline created, stage conversion rates, win rate, average deal size, sales-cycle length, and pipeline sources.
 - **Long cycles:** plan multi-month nurture, executive briefings and procurement timelines. Never pressure, and never exaggerate references or integrations.
-- **Outreach:** personal and relevant, with consent and local email and privacy law respected (for example GDPR or CAN-SPAM). Drafts only.
+- **Outreach:** follow the outreach policy in playbooks.md, one account at a time. Drafts only.
 
 ## 5. Customer lifecycle management
 
