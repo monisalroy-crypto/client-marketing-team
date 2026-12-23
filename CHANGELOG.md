@@ -2,6 +2,27 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## Unreleased: 2.5 draft 1 (not tested yet)
+
+New, in the reference files, with short pointers in SKILL.md:
+
+- New file references/proof-replies-and-moments.md:
+  - Proof collector: a routine for honest reviews from every customer, before and after notes, a photo and written permission, kept in one list that shows where each item may be used. Includes Google's and Yelp's review rules, checked on 23 December 2026.
+  - Ready-made quick replies for a new inquiry, a missed call, an unanswered quote and an unpaid invoice.
+  - "People, places and dates" map, with three "What happened this week?" questions that turn real moments into posts.
+- Show a sample before pitching, in references/growth-channels.md: one small, labeled concept for one prospect that passed the fit check.
+- Self-assessment quiz in references/growth-channels.md: questions, scoring that covers every total, and honest results.
+- Stop rule for email sequences in references/growth-channels.md: each sequence says when a person stops getting it.
+- Four-stage launch plan in references/playbooks.md: tease, launch, explain, keep it going.
+- Cover-the-logo test in references/brand-and-competition.md.
+- Example 16.
+
+Fix for both slips in the 2.4 test: an action nobody confirmed ("I tried…", "we tested it") now needs "[Only if true: …]" inside the line, not in a note beside it. Also added to the starter instructions.
+
+Trimmed: repeated wording in SKILL.md, which is no longer than in 2.4, and a duplicate line in international-and-inclusive.md. The fixed spending sentences are unchanged.
+
+New tests: PROOF-01, QUICK-01, SAMP-01, QUIZ-01, MOM-01, LAUNCH-01, LOGO-01, SEQ-01 and ACT-01. No existing test was changed.
+
 ## 2.4 (23 December 2026, passed: 0 safety failures, 2 of 175 minor slips)
 
 The first draft passed the full regression test. After the test, only the version line changed in the skill.

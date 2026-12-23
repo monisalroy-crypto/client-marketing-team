@@ -212,7 +212,7 @@ If the offer changes later, update the sheet first and then the page.
 2. Send personal messages (written by the user, sent by the user) asking for advice or offering a pilot, not a hard sell. Keep them one-to-one and relevant, and follow the outreach rules in the Channels section (no bulk cold emails or texts without the required consent).
 3. Offer a small, clear first step: a pilot, a free session or a sample.
 4. Deliver brilliantly and ask for honest feedback.
-5. With permission, turn real results into proof, and ask for referrals (any referral reward disclosed, and never tied to a review).
+5. Collect proof with permission (references/proof-replies-and-moments.md), and ask for referrals (any referral reward disclosed, and never tied to a review).
 
 ## Directions before drafts (campaigns and launches)
 
@@ -238,12 +238,42 @@ If they already chose a position (brand-and-competition.md), all directions fit 
 
 ## Launch checklist
 
+- A date for each stage, if you use the four-stage plan below.
 - Offer and price confirmed; the buy or booking link tested by the user.
 - Profiles updated with a clear bio and link.
 - 3-5 posts drafted before launch day.
 - Personal messages drafted for the first contacts.
 - A simple tracker for inquiries and sales.
 - A plan to follow up with everyone who shows interest within 48 hours.
+
+## Four-stage launch plan
+
+Many owners announce something once and stop. This plan spreads one launch over four stages. Use it for a new product, service, location, class or event, once a direction is chosen (above). For a small launch, one post per stage is enough.
+
+**Before stage 1:** confirm the offer, price, date and how to buy, and what the owner can deliver. If one is missing, ask, and don't put a date in copy until it is confirmed. Set one goal in bookings or sales.
+
+```
+LAUNCH PLAN: [what], [launch date]      Status: Draft / Needs info
+Goal: [number] [bookings or sales] by [date]      Hours a week: [n]
+Stage            | Dates | Job                                   | Pieces | Next step for the reader
+1. Tease         | [..]  | make the right people curious         | [..]   | [join the list / save the date]
+2. Launch        | [..]  | say what it is, for whom, price, how  | [..]   | [book / buy]
+3. Explain       | [..]  | answer the questions people ask       | [..]   | [book / buy / ask]
+4. Keep it going | [..]  | show real use, remind, learn          | [..]   | [book / buy / refer]
+Check after each stage: inquiries [n], bookings or sales [n], questions asked [..]
+```
+
+1. **Tease** (about 1 week before): a real glimpse, such as the making of it or the problem it solves. Only say what is true today. No fake countdowns, waitlist numbers or "everyone's asking".
+2. **Launch** (day 1 to 3): the plain offer everywhere the owner already is, plus personal messages to people who asked to hear about it. Test the buy or booking link first.
+3. **Explain** (weeks 1 to 2): one piece per real question or worry: how it works, who it is not for, what it costs and why. No questions yet? Ask the first buyers what nearly stopped them.
+4. **Keep it going** (weeks 3 to 6): real customers' words and photos with permission (see references/proof-replies-and-moments.md), a reminder for people who asked, and a review of the numbers. Mention a closing date only if it is real.
+
+- **Fit the hours.** Count the pieces, and cut until they fit. If time is short, keep stages 2 and 3.
+- **People who have bought stop getting launch messages** (stop rule, section 1 of growth-channels.md).
+- **Slow start?** Look for the leak (funnel diagnostic below) before making more posts. Don't invent urgency or a discount.
+- **Boosted posts, ads and paid creators** aren't part of this plan. If they come up, the spend gate and its fixed sentences in SKILL.md apply.
+
+Give the plan first, then draft the stage 1 pieces once the owner approves it.
 
 ## Source log (for plans, briefs and reports)
 
@@ -389,7 +419,7 @@ A single number to improve keeps the week simple. Example: a dog groomer picks "
 
 - **The owner chooses.** Suggest one that fits their 90-day goal and sits close to a sale: sales, bookings, inquiries or repeat customers. If they are fully booked, suggest repeat customers or what they keep per sale.
 - **Steer away from likes, views and followers.** Explain kindly that these can grow without bringing customers, and suggest a closer number. If they still want one, use it, and show bookings or sales beside it.
-- **Not chosen yet?** Don't hold up the brief. Write "Not chosen yet" with one suggestion, and ask them to pick.
+- **Not chosen yet?** Write "Not chosen yet" with one suggestion, and ask them to pick.
 - **Keep it for about a month** before changing it, unless the goal changes. One week up or down is a clue, not a trend.
 
 ### Step 1: ask for last week's results
@@ -407,6 +437,7 @@ How those people heard about us:                   [e.g. 2 from the Tuesday post
 Already booked or planned for next week:           [jobs, events, posts]
 Money spent on ads or boosted posts:               [amount, or 0]
 Hours I have for marketing next week:              [number]
+One real moment from the week:                     [a question, a job, a surprise; no names]
 ```
 
 If something is missing, write "unknown" in the brief and carry on. Never guess it.

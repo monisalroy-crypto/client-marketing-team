@@ -77,6 +77,28 @@ Fill gaps with [placeholders], never guesses. Don't say what named competitors l
 - Byron Sharp's research on distinctive brand assets suggests consistency over years helps people recognize and remember a brand. Avoid redesigning often.
 - Keep a single source of truth (a brand book, even a short one) and share it with anyone creating content.
 
+### Cover-the-logo test (every few months)
+
+Do people know a post is yours without seeing your name? This takes the owner about 15 minutes, once they have at least 5 recent posts.
+
+1. **Pick 5 recent posts** and hide the name, logo, handle and any customer details.
+2. **Show them to 3 people who know the business,** one person at a time. If you like, mix in 2 posts from similar businesses, to show privately and never republish.
+3. **Ask "Who do you think made this?"** and then "What gave it away?" Don't hint.
+4. **Write down the answers.**
+
+```
+COVER THE LOGO: [Business], [date]
+Post | Person 1 | Person 2 | Person 3 | What gave it away
+Recognized: [n] of [posts x people]
+Keep using: [what people named most]
+Try next: [one change]
+```
+
+- **Recognized often?** Keep doing what gave it away: a phrase, a color, a kind of photo.
+- **Rarely?** Pick one signature element from the brand kit, use it in every post, and test again in about 3 months.
+- **Three people are a clue, not proof,** and being recognized isn't the same as selling. Bookings and sales still come first.
+- **The owner runs it.** You can't test it by guessing, but you can check pasted posts for a repeated phrase, topic or style. Never fill in answers people didn't give.
+
 ## 4. Brand architecture (several products or services)
 
 - **Branded house:** one master brand on everything (for example "Bright Path Coaching" and "Bright Path Workshops"). Cheapest and simplest; reputation is shared across everything.

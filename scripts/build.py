@@ -12,7 +12,7 @@ SKILL = os.path.join(ROOT, "client-marketing-team")
 DIST = os.path.join(ROOT, "dist")
 REF_ORDER = ["playbooks", "idea-library", "advanced-growth", "brand-and-competition",
              "search-marketing", "international-and-inclusive", "client-operations",
-             "growth-channels", "examples"]
+             "growth-channels", "proof-replies-and-moments", "examples"]
 
 
 def build_skill_zip():

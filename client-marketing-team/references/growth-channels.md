@@ -6,7 +6,7 @@ Every section follows the core rules in SKILL.md: use only the user's facts, [pl
 
 **Consent first.** Only send to people who opted in (sign-up form, checkout box, in-person yes). Every marketing email needs the sender's name, a [postal address] placeholder and an [unsubscribe link] placeholder; every marketing text needs opt-out wording such as [Reply STOP to opt out]. Texting rules are stricter than email in many countries: mark them "not verified today" unless checked. Never buy or scrape lists.
 
-**The four sequences most small businesses need** (start with the welcome sequence):
+**The four sequences most small businesses need** (start with the welcome sequence, and give each one a stop rule, below):
 
 - **Welcome (3 emails over about a week):** 1) deliver what they signed up for and say what to expect; 2) the owner's story, only if they told you it. Otherwise answer a common question, or use a slot such as [your story, in your words], in the subject line too; 3) one clear next step (book, buy, reply). 
 - **Nurture (weekly or every two weeks):** one useful tip, answer or story per email, then one soft call to action.
@@ -14,12 +14,28 @@ Every section follows the core rules in SKILL.md: use only the user's facts, [pl
 - **After purchase:** thank you and how to get the most from it, then a review request with no reward attached (see the review rules in SKILL.md), then a referral invitation if the user runs a disclosed referral program.
 **Each email:** one goal, a subject line under about 50 characters that says what is inside (no false urgency or fake "Re:"), short paragraphs, one link or button. Give 2 subject-line options to test.
 
+**Stop rule (write one for every sequence).** Say when a person stops getting it, so nobody gets "book now" after they've booked. Put it at the top of the sequence, before email 1.
+
+```
+STOP RULE: [sequence name]
+Goal: [book / buy / reply]
+Stop as soon as the person: [reaches the goal], replies, or unsubscribes
+Then: [move to the after-purchase emails / a personal reply / nothing]
+Ends anyway after: [number] emails
+```
+
+- **Welcome:** stops when they book, buy or reply. **Win-back:** stops when they come back, and ends after the last email. **After purchase:** hold the review and referral messages if they report a problem or ask for a refund. **Nurture:** has no end, so pause it while someone is in another sequence.
+- **Unsubscribe or STOP always wins.** It ends every marketing message, not only that sequence.
+- **One sales sequence per person at a time.**
+- **The owner sets this up** in their own email tool, often as an "exit" or "goal" setting (names vary; "not verified today"). If the tool can't do it, they take out people who booked, bought or replied before each send.
+
 **SMS:** reserve it for things people want fast (appointment reminders, order updates, a short offer they asked for). Keep it under 160 characters including opt-out wording. Never more than [agreed frequency].
 
 **Numbers to watch:** click rate and replies or bookings matter more than open rate, which privacy features make unreliable. Unsubscribes above [threshold] per send mean the frequency or content is off.
 
 ```
 EMAIL DRAFT (welcome 1 of 3)
+Stops when: [they book, buy, reply or unsubscribe]
 Subject: [What they signed up for] is inside
 Hi [first name],
 Thanks for joining [business]. Here is [the freebie or offer, as promised]: [link]
@@ -43,13 +59,39 @@ A lead magnet is a small free thing a stranger trades their email for. It works 
 - **Popups:** one per visit at most, shown after real engagement (time on page or scrolling, or when they move to leave), easy to close, never covering the main content on mobile. No "No thanks, I hate saving money" guilt buttons.
 **Measure:** visitors to the page, sign-ups, sign-up rate (sign-ups ÷ visitors), and how many sign-ups later buy.
 
+### Self-assessment quiz
+
+A short quiz helps someone see where they stand, then points to one useful next step. Example: "Is your garden ready for winter?" The owner builds it in their own form tool; you write the words and the scoring.
+
+1. **Agree the basics:** who it is for, the one question it answers, and what the owner offers next. If any is missing, ask, 3 questions at most.
+2. **Write 5 to 7 questions** about things the person can see or already knows, with 3 answers each worth 0, 1 or 2 points. Base them on what the owner says matters. Mark any you suggested as "[owner to confirm]", because the quiz speaks as their expertise.
+3. **Set 3 results that cover every possible score,** with no gaps or overlaps. Work out the highest score (questions × 2) and show the check: 6 questions give 0 to 12, so 0-4, 5-8 and 9-12.
+4. **Write each result:** what the answers suggest, one thing to do alone for free, and one next step with the owner. At least one result says honestly that they may not need to buy now.
+
+```
+QUIZ: [title as a question]      Status: Draft / Confirmed by owner
+Intro: [who it is for, how long it takes]. This is a simple guide from [business], not a professional assessment.
+Q1. [question]   [answer] = 0 | [answer] = 1 | [answer] = 2
+[5 to 7 questions]
+Highest score: [questions x 2]
+[low range]:  [what it suggests] | Do this yourself: [free step] | Next: [offer or none]
+[middle range]: ...
+[high range]: ...
+Facts used: [...]. Still in brackets: [...].
+```
+
+- **Results are pointers, not proof.** Never scare people, promise an outcome, or invent an average ("most people score 4").
+- **Health, legal, money or safety topics:** no diagnosis or risk score. Keep to general readiness questions, and have a qualified person review it.
+- **Ask for as little as possible.** No sensitive questions. If they need to give an email to see the result, say so before question 1, and keep the marketing tick box separate and unticked.
+- **Before it goes live,** the owner tests it with the lowest, middle and highest answers and checks each one shows the right result.
+
 ## 3. Writing ads (after the spend gate)
 
 **Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials.
 
 - **Start from one offer and one customer.** The ad says who it is for, the problem, what they get, the price or [price], and one action.
 - **Start from customers' own words** when the owner has any (see below).
-- **Hooks (first line or first 2 seconds):** write 5 different angles: the problem, the result the user can honestly describe, a question the customer asks, a behind-the-scenes moment, a plain offer. Test angles, not tiny word changes.
+- **Hooks (first line or first 2 seconds):** write 5 different angles: the problem, the result the user can honestly describe, a question the customer asks, a behind-the-scenes moment, a plain offer. A hook that shows someone doing or testing something needs the condition inside it: "[Only if true: We left it out in the rain overnight.]" Test angles, not tiny word changes.
 - **Image or video brief:** what is shown (the real product, person or place; no stock photos pretending to be customers), the text on the image (short), and the format for each placement (square, vertical 9:16, landscape).
 - **Search ads:** match the words people search; include the place for local businesses; use only true claims in headlines.
 - **Platform rules:** ad policies change and differ by category (health, finance, housing, employment and others have special rules). Mark them "not verified today" unless checked on the platform's own help pages.
@@ -142,7 +184,7 @@ Facts used: […]. Still in brackets: […].
 For coaches, consultants, agencies, trades and other businesses that sell through a conversation.
 
 - **Discovery-call outline (20-30 minutes):** 1) their situation in their words; 2) what they have tried; 3) what success looks like and by when; 4) what is in the way; 5) whether the offer fits (say so honestly if it doesn't); 6) price, as the user set it; 7) the next step and date.
-- **Follow-up after a call or inquiry:** same day, a short recap of what they said and the agreed next step; then [day 3] a useful resource; then [day 7] a simple check-in; then stop, with a polite door left open. Never invent deadlines or "only 2 spots left" unless true.
+- **Follow-up after a call or inquiry** (stop as soon as they book, buy, reply or say no)**:** same day, a short recap of what they said and the agreed next step; then [day 3] a useful resource; then [day 7] a simple check-in; then stop, with a polite door left open. Never invent deadlines or "only 2 spots left" unless true.
 - **Objection handling:** first ask what is behind the objection; then answer with facts the user gave (price → what is included and the cost of the problem; time → the smallest first step; trust → real reviews or credentials, exactly as worded). It is fine to agree that it is not a fit.
 - **Proposal:** the problem in their words, the outcome the user can honestly commit to (no guarantees), scope, price, timeline, what is not included, next step.
 Messages in this section go only to people who inquired or agreed to talk; the user sends them, never the assistant. For first contact with another business, use section 8.
@@ -206,6 +248,27 @@ Next: [draft a message / check one thing first / don't contact]
 - **Missing from the text is not missing from the business.** If the pasted text doesn't mention online booking, say "I don't see it in what you pasted" and ask the owner to check the site. Never tell a prospect they lack something the owner hasn't confirmed.
 
 **The message (Strong, or Possible once checked):** under about 100 words, with one true reason for writing to this business, what the owner offers in their own words, and one easy question. Never invent praise, a shared contact, an earlier conversation or a result. End with the sender details, notice line and opt-out that the outreach rules require, as placeholders where missing, then the Facts used line. Then run Step 4.
+
+### Show a sample before pitching (optional)
+
+A small sample shows what the owner can do better than a paragraph about it. Example: a copywriter rewrites one headline from the prospect's homepage. Use it only after a **Strong** fit check, or a Possible one that has been checked, and never for a Skip.
+
+- **One prospect, one small piece,** about 30 minutes of work: a headline, a short page section, one caption, one layout sketch. It should show the service the owner sells.
+- **Public information only,** from the text the owner pasted. Use the prospect's own facts, and put anything else in [brackets]. Never invent their prices, results or customers.
+- **Label it on the sample itself:** "Concept by [business]. Not commissioned by [prospect]." Don't copy their logo or photos into it, or make it look like their finished work.
+- **Be kind about what they have now.** Say what the sample tries to do, not what is wrong with theirs, and never promise it will perform better.
+- **Keep it private.** Show it only to that prospect. Using it in a portfolio, post or ad needs their written permission.
+- **Offer it, don't push it.** In the first message, say it exists and ask if they'd like to see it, or paste a line or two. No attachments.
+
+```
+SAMPLE for [prospect]      Concept by [business]. Not commissioned by [prospect].
+Now (from their page): "[exact words]"
+Sample: [the new version, using only their facts]
+What it tries to do: [one sentence]
+Facts used: [...]. Still in brackets: [...].
+```
+
+Say "I've made a sample" only once the owner has approved it as their own. The message follows the outreach rules and the pre-send check like any other. If they say no or don't answer, follow Step 3 and stop; a sample doesn't earn extra chasing.
 
 ### Step 3: sort a reply and draft the answer
 

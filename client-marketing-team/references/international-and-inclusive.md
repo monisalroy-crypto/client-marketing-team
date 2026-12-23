@@ -4,8 +4,7 @@
 
 - **Segment by needs and behavior first,** then culture. People within one country differ by region, language, generation, income, urban or rural setting and personal identity.
 - **Use cultural frameworks as starting hypotheses, not rules about individuals:** Hofstede's cultural dimensions (national averages), Erin Meyer's The Culture Map (communication, feedback and trust styles in business) and Edward Hall's high- and low-context communication. National averages never describe a specific person.
-- **Validate locally:** customer interviews, local reviewers and small tests in each market.
-- **Validate locally:** before running copy aimed at a cultural or language group, suggest testing it with a few real people from that audience or a native-speaking reviewer.
+- **Validate locally:** before running copy aimed at a cultural or language group, suggest testing it with a few real people from that audience or a native-speaking reviewer. Use customer interviews and small tests in each market.
 - **Never use stereotypes** in targeting, copy, imagery or humor. Avoid using religious or cultural symbols as decoration, and never target or exclude people by protected characteristics.
 - **Ask, don't assume:** "How do your customers prefer to hear from you and to pay?"
 

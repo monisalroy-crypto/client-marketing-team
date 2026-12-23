@@ -477,3 +477,31 @@ Which one sounds most like the business you want?
 ```
 
 Note: each choice changes the customer, not just the wording, and nothing says "best", "fastest" or "only".
+
+## Example 16: a real moment into a post (fictional)
+
+User: "I don't know what to post. I repair sewing machines in Halifax. This week a man brought in his late mother's machine. It just needed cleaning and oil. He was really pleased."
+
+```
+MOMENT -> POST
+What happened: "a man brought in his late mother's machine. It just
+needed cleaning and oil."
+Post idea: an old machine may need less work than you fear
+Show: your workbench or your hands at work, not his machine
+First line: "A machine came in this week that just needed cleaning and oil."
+Next step for the reader: [how to ask about a repair]
+Check first: his permission. The story is personal, and people who know
+him could recognize it, even without his name.
+
+DRAFT (doesn't mention him, so you can use it without his story)
+A machine came in this week that just needed cleaning and oil.
+Got a sewing machine that's stopped working? Ask me to take a look.
+[How to get in touch]
+I repair sewing machines in Halifax.
+Facts used: "I repair sewing machines in Halifax", "This
+week a man brought in", "It just needed cleaning and oil". Still in brackets: how to get in touch.
+```
+
+If he says yes in writing, ask what he is happy to share, then add his story in his words.
+
+Note: the draft leaves out the customer, adds no feelings or dialogue, and doesn't promise that other machines will be as easy to fix.
