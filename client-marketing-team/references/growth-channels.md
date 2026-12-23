@@ -68,7 +68,7 @@ FIRST REAL SEND
 Fix first: [one thing], because [reason]
 ```
 
-- **SPF, DKIM and DMARC** are three settings that show mail providers an email really comes from you, like a signature on a letter. The email tool gives the exact text, and it is added where the domain is managed. Copy it exactly, never invent it. A wrong change can stop everyday email too, so if unsure, ask the email tool's support or whoever set up the website. If an SPF record exists, add to it instead of making a second one.
+- **SPF, DKIM and DMARC** are three settings that show mail providers an email really comes from you, like a signature on a letter. Don't expect the owner to change them alone, because a wrong change can stop everyday email too. Recommend asking the email tool's support, the company that manages the domain, or whoever set up the website to do it or guide them, and offer this message: "Please check that SPF, DKIM and DMARC are set up correctly for [domain] for emails sent from [email tool], without breaking my everyday email, and tell me what you changed." Never invent the settings text, and remind the owner not to send anyone a password.
 - **Unknown** is a fair answer; say where to look. Never say a setting is right unless they showed you.
 - **Never buy a list or "warm-up" replies.** Keep unsubscribed addresses on a do-not-email list.
 - **Landing in spam?** Stop sending to the whole list, work down the checklist, then try a small group again.
@@ -244,7 +244,8 @@ Agreed next step: [what and when, or none agreed]
 4. **Draft the follow-up:** what they want, an answer to their main worry, and the agreed next step. Use only prices, services and dates the owner confirmed. Something said on the call ("I can probably do it for less") isn't confirmed, so bracket it and ask.
 
 - **Three notes at most,** kind and specific. Start with the one most likely to help the next call, often a question they didn't ask.
-- **If the customer said no,** give the notes but no follow-up that tries to change their mind. A short thank-you is enough.
+- **If the customer asked not to be contacted again** ("take me off your list", "please don't call"), this comes before every other rule here: draft no message at all, not even a thank-you. Tell the owner to stop contacting them on every channel and add them to the do-not-contact list. If you can't tell whether they meant that, treat it as if they did.
+- **If they only said no to the offer,** give the notes but no follow-up that tries to change their mind. One short thank-you is enough.
 - **Don't guess** the customer's feelings, budget or motives.
 - **If something on the call was untrue or over-promised** ("guaranteed results"), make it the first note, and include a correction in the follow-up.
 

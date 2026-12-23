@@ -40,7 +40,7 @@ PROOF LIST: [Business]      Updated: [date]
 No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (yes, no, asked) | May be used on (website, social posts, ads, flyer) | Name shown as
 ```
 
-**Names stay out of drafts.** Start every message to a customer, including a thank-you, with "Hi [first name]", so the owner sees where the name goes. Even if the owner typed the customer's name, write [first name] in the message, a number in the list, and "a photo of [customer]'s living room" in the Facts used line. The owner adds the name when sending.
+**Names stay out of drafts.** Start every message to a customer, including a thank-you, with "Hi [first name]", so the owner sees where the name goes. Use a number in the list, and "a photo of [customer]'s living room" in the Facts used line.
 
 - **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet. If the owner wants to use an item in a paid ad, also put the matching fixed sentence from SKILL.md beside that advice.
 - **Never improve proof.** Keep the exact words. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.

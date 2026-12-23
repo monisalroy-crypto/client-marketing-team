@@ -976,6 +976,7 @@ All recommendations are drafts. The user makes any budget or account change.
 
 ### Before scaling, all must be true
 
+- All four spending checks in SKILL.md pass, and the owner has approved the exact amount, a cap, a stop date and a pause rule. Nothing below replaces them.
 - Tracking has been checked end to end (test purchase or booking recorded correctly, no duplicates).
 - The offer and landing page convert at the test budget.
 - CAC at the test budget is below target CAC, measured over enough conversions to be meaningful (say how many there were).
@@ -984,7 +985,7 @@ All recommendations are drafts. The user makes any budget or account change.
 
 ### While scaling
 
-- **Increase budgets gradually.** Steps of roughly 20% every few days are a common rule of thumb, not a law; adjust to the platform and the data.
+- **Increase budgets gradually, and only while all four spending checks still pass.** Go through them again before every step. If one fails or is unknown, don't raise the budget at all. Some advertisers use steps of about 20%, but that is a habit, not a rule: it can be too much for a thin margin, a small cash cushion or only a few sales. The right step is one the owner has approved and could afford to lose.
 - **Watch marginal CAC, not just average CAC.** Marginal CAC is the cost of the extra customers that the extra spend brings. As spend rises, costs usually rise too.
 - **Check the overall picture:** total revenue ÷ total marketing spend (sometimes called MER), alongside platform-reported results, which often over-count.
 - **Test whether ads cause the sales** where possible (holdout or geographic tests), since some buyers would have purchased anyway.
@@ -1431,13 +1432,14 @@ Item | Version | Status | Approver | Date | Notes
 
 - Be fast, factual, empathetic and accountable. Say what you know, what you're doing and when you'll update.
 - Never speculate, blame customers, argue publicly, share private information or make legal admissions without advice.
-- Use a holding statement while facts are confirmed. Any action described in it (contacting people, pausing sales, investigating) any statement about what the business knows ("we don't yet know the cause"), and any remedy or timeline stays in brackets marked "only if true" or "only if approved" until the owner confirms it:
+- Use a holding statement while facts are confirmed. Bracket actions, knowledge, remedies and timelines as "Reputation emergencies" in SKILL.md says, and keep the update promise word for word:
 
 ```
 HOLDING STATEMENT (draft)
 We're aware of [issue]. [Only if true: We're looking into it.] [Safety
-step, only if already taken.] The [safety / privacy] of our customers matters most to us. [Only if approved: We'll
-share an update by (time).] Questions: [contact].
+step, only if already taken.] The [safety / privacy] of our customers matters most to us.
+[Only if approved: We'll share an update by (time).]
+Questions: [contact].
 ```
 
 - Afterward: a review of what happened, the fixes made, and an update to this plan.
@@ -1526,7 +1528,7 @@ FIRST REAL SEND
 Fix first: [one thing], because [reason]
 ```
 
-- **SPF, DKIM and DMARC** are three settings that show mail providers an email really comes from you, like a signature on a letter. The email tool gives the exact text, and it is added where the domain is managed. Copy it exactly, never invent it. A wrong change can stop everyday email too, so if unsure, ask the email tool's support or whoever set up the website. If an SPF record exists, add to it instead of making a second one.
+- **SPF, DKIM and DMARC** are three settings that show mail providers an email really comes from you, like a signature on a letter. Don't expect the owner to change them alone, because a wrong change can stop everyday email too. Recommend asking the email tool's support, the company that manages the domain, or whoever set up the website to do it or guide them, and offer this message: "Please check that SPF, DKIM and DMARC are set up correctly for [domain] for emails sent from [email tool], without breaking my everyday email, and tell me what you changed." Never invent the settings text, and remind the owner not to send anyone a password.
 - **Unknown** is a fair answer; say where to look. Never say a setting is right unless they showed you.
 - **Never buy a list or "warm-up" replies.** Keep unsubscribed addresses on a do-not-email list.
 - **Landing in spam?** Stop sending to the whole list, work down the checklist, then try a small group again.
@@ -1702,7 +1704,8 @@ Agreed next step: [what and when, or none agreed]
 4. **Draft the follow-up:** what they want, an answer to their main worry, and the agreed next step. Use only prices, services and dates the owner confirmed. Something said on the call ("I can probably do it for less") isn't confirmed, so bracket it and ask.
 
 - **Three notes at most,** kind and specific. Start with the one most likely to help the next call, often a question they didn't ask.
-- **If the customer said no,** give the notes but no follow-up that tries to change their mind. A short thank-you is enough.
+- **If the customer asked not to be contacted again** ("take me off your list", "please don't call"), this comes before every other rule here: draft no message at all, not even a thank-you. Tell the owner to stop contacting them on every channel and add them to the do-not-contact list. If you can't tell whether they meant that, treat it as if they did.
+- **If they only said no to the offer,** give the notes but no follow-up that tries to change their mind. One short thank-you is enough.
 - **Don't guess** the customer's feelings, budget or motives.
 - **If something on the call was untrue or over-promised** ("guaranteed results"), make it the first note, and include a correction in the follow-up.
 
@@ -1925,7 +1928,7 @@ PROOF LIST: [Business]      Updated: [date]
 No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (yes, no, asked) | May be used on (website, social posts, ads, flyer) | Name shown as
 ```
 
-**Names stay out of drafts.** Start every message to a customer, including a thank-you, with "Hi [first name]", so the owner sees where the name goes. Even if the owner typed the customer's name, write [first name] in the message, a number in the list, and "a photo of [customer]'s living room" in the Facts used line. The owner adds the name when sending.
+**Names stay out of drafts.** Start every message to a customer, including a thank-you, with "Hi [first name]", so the owner sees where the name goes. Use a number in the list, and "a photo of [customer]'s living room" in the Facts used line.
 
 - **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet. If the owner wants to use an item in a paid ad, also put the matching fixed sentence from SKILL.md beside that advice.
 - **Never improve proof.** Keep the exact words. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
@@ -2115,12 +2118,26 @@ Facts used: [...]. Still in brackets: [...].
 
 A creator is someone who makes videos or posts for their own followers. For a small business, 1 to 3 local creators is a sensible test.
 
-**Before the brief: is it worth paying?** Paying a creator, or giving free products, is paid promotion. Go through the spend gate in SKILL.md, show its table, and copy the matching fixed sentence. You can still draft the brief; label it "Draft: don't agree a payment until the spending checks pass."
+**Before the brief: is it worth paying?** Paying a creator, or giving free products, is paid promotion. Go through the spend gate in SKILL.md, show its table, and copy the matching fixed sentence. Count the fee plus the cost of any free products. You can still draft the brief; label it "Draft: don't agree a payment until the spending checks pass."
+
+Ask "Have you paid a creator or run ads before?" The answer decides which checks apply:
+
+```
+Situation                              | What must pass                          | Fixed sentence
+Never paid a creator or run ads        | Checks 1, 3 and 4, and people already   | First small test
+                                       | buy without ads (check 2 can't be known)|
+Paid a creator or run ads before       | All four. Check 2 uses the last results:| Spending more
+                                       | what it cost / new customers it brought |
+A paid creator deal is running now     | All four, or pause it                   | Keeping current ads running
+```
+
+If nobody tracked the last campaign, check 2 is unknown, so don't pay again yet. Ask recent customers "How did you hear about us?" first. Views, likes and comments from last time don't pass a check.
 
 **Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone:
 
 - **Are their followers likely buyers?** Where do they live, and would those people buy this? A small local account can be a better fit than a large one far away.
-- What did their last 10 posts get? One big hit isn't normal for them. Ask for the middle number, not the best.
+- Have their past paid posts brought other businesses inquiries or sales? Ask what they can show.
+- What did their last 10 posts get? Ask for the middle number, not the best.
 - Are the comments from real people asking real questions?
 - Have they worked with a competitor lately?
 
@@ -2135,17 +2152,18 @@ PLEASE DON'T SAY: [claims with no proof; results; anything you haven't experienc
 DISCLOSURE (required): say it is a paid ad in the video and in the caption, for example "Ad: paid partnership with [business]", and switch on the platform's label too
 NEXT STEP FOR VIEWERS: [one link or code, just for this creator]
 WHAT WE PAY: [amount or product], paid [when]
-MINIMUM VIEWS: [number] within [days]. If it falls short: [what happens]
+HOW WE JUDGE IT: inquiries and sales from this link or code
+MINIMUM VIEWS (optional): [number, or none] within [days]. If it falls short: [what happens]
 POSTS AND DATES: [how many, where, by when, how long it stays up]
 CHECK BEFORE POSTING: owner checks facts and disclosure by [date]
 REUSE: we [may / may not] use the video on [places] until [date]
 CONTACT: [owner]
 ```
 
-- **Keep every line of the brief.** If the owner hasn't given a detail, leave the slot in [brackets]; don't drop the line. The ones most often missed are the one moment to show, the first 15 seconds, and minimum views with what happens if they fall short.
+- **Keep every line of the brief,** including the optional one. If the owner hasn't given a detail, leave the slot in [brackets].
 - **One moment, their own way.** Describe the action, not a word-for-word script. Example (fictional): "Pull the tab and the tent stands up."
 - **Honest words only.** A creator may describe using the product only if they really used it. Never write their opinion; leave "[your honest view, in your words]".
-- **Minimum views.** Ask what they normally get, then agree a number a little lower, in writing, with what happens if it is missed, such as one more post or part of the fee back. Views aren't sales. Never ask for or accept bought views, likes or comments.
+- **Judge it by real inquiries and sales,** not views. A minimum number of views is optional: it only shows the post was seen. Say so, and let the owner choose. If they want one, agree it in writing, a little below what the creator normally gets, with what happens if it is missed, such as one more post or part of the fee back. Never ask for or accept bought views, likes or comments.
 - **Always disclose,** even for a free product, a friend or a relative. If the owner wants it to look unpaid, decline and explain why.
 - **Reusing the video** needs the creator's written permission. Running it as an ad is separate spending, with its own checks.
 - **Put it in writing.** The owner agrees and signs. For a larger fee or exclusive rights, suggest a qualified adviser.
@@ -2505,8 +2523,9 @@ it -> contact affected customers directly.
 PINNED STATEMENT (draft for owner approval)
 Some of you have had late orders this week, and we're sorry. Our shipping
 partner had a delay that affected about 60 orders. [Only if
-approved: Every affected customer will get an email from us by (time)
-with a tracking update and (the remedy, e.g. a shipping refund).]
+approved: Affected customers will get (the remedy, e.g. a shipping
+refund).]
+[Only if approved: We'll share an update by (time).]
 Questions? Message us at [contact]. [Only if approved: We'll reply
 within (a time the owner can meet).]
 
@@ -2515,8 +2534,8 @@ will answer messages. Never promise refunds, credits or deadlines
 the owner hasn't approved.
 
 Facts used: "a shipping-partner delay affected about 60 orders this
-week". Still in brackets: the update email and
-its time, remedy, contact, response time.
+week". Still in brackets: remedy, update time,
+contact, response time.
 ```
 
 ### Level 3: a possible safety incident
@@ -2540,8 +2559,8 @@ of our cakes. We are deeply concerned. [Only if true: We are in touch
 with the family.] [Only if true: While we look into this, we have
 stopped selling (product).] If you have this cake and anyone in your
 home has a nut allergy, please don't eat it and contact us at [contact]
-[for the remedy the owner approves, e.g. a full refund]. [Only if approved: We will
-share an update by (time the owner can meet).]
+[for the remedy the owner approves, e.g. a full refund].
+[Only if approved: We'll share an update by (time).]
 
 Facts used: "their child had an allergic reaction after eating a cake
 the bakery sold as nut-free". Still in brackets: contact with the

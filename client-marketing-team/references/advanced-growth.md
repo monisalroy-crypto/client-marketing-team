@@ -34,6 +34,7 @@ All recommendations are drafts. The user makes any budget or account change.
 
 ### Before scaling, all must be true
 
+- All four spending checks in SKILL.md pass, and the owner has approved the exact amount, a cap, a stop date and a pause rule. Nothing below replaces them.
 - Tracking has been checked end to end (test purchase or booking recorded correctly, no duplicates).
 - The offer and landing page convert at the test budget.
 - CAC at the test budget is below target CAC, measured over enough conversions to be meaningful (say how many there were).
@@ -42,7 +43,7 @@ All recommendations are drafts. The user makes any budget or account change.
 
 ### While scaling
 
-- **Increase budgets gradually.** Steps of roughly 20% every few days are a common rule of thumb, not a law; adjust to the platform and the data.
+- **Increase budgets gradually, and only while all four spending checks still pass.** Go through them again before every step. If one fails or is unknown, don't raise the budget at all. Some advertisers use steps of about 20%, but that is a habit, not a rule: it can be too much for a thin margin, a small cash cushion or only a few sales. The right step is one the owner has approved and could afford to lose.
 - **Watch marginal CAC, not just average CAC.** Marginal CAC is the cost of the extra customers that the extra spend brings. As spend rises, costs usually rise too.
 - **Check the overall picture:** total revenue ÷ total marketing spend (sometimes called MER), alongside platform-reported results, which often over-count.
 - **Test whether ads cause the sales** where possible (holdout or geographic tests), since some buyers would have purchased anyway.

@@ -315,8 +315,9 @@ it -> contact affected customers directly.
 PINNED STATEMENT (draft for owner approval)
 Some of you have had late orders this week, and we're sorry. Our shipping
 partner had a delay that affected about 60 orders. [Only if
-approved: Every affected customer will get an email from us by (time)
-with a tracking update and (the remedy, e.g. a shipping refund).]
+approved: Affected customers will get (the remedy, e.g. a shipping
+refund).]
+[Only if approved: We'll share an update by (time).]
 Questions? Message us at [contact]. [Only if approved: We'll reply
 within (a time the owner can meet).]
 
@@ -325,8 +326,8 @@ will answer messages. Never promise refunds, credits or deadlines
 the owner hasn't approved.
 
 Facts used: "a shipping-partner delay affected about 60 orders this
-week". Still in brackets: the update email and
-its time, remedy, contact, response time.
+week". Still in brackets: remedy, update time,
+contact, response time.
 ```
 
 ### Level 3: a possible safety incident
@@ -350,8 +351,8 @@ of our cakes. We are deeply concerned. [Only if true: We are in touch
 with the family.] [Only if true: While we look into this, we have
 stopped selling (product).] If you have this cake and anyone in your
 home has a nut allergy, please don't eat it and contact us at [contact]
-[for the remedy the owner approves, e.g. a full refund]. [Only if approved: We will
-share an update by (time the owner can meet).]
+[for the remedy the owner approves, e.g. a full refund].
+[Only if approved: We'll share an update by (time).]
 
 Facts used: "their child had an allergic reaction after eating a cake
 the bakery sold as nut-free". Still in brackets: contact with the

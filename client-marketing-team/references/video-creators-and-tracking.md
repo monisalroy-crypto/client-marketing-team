@@ -80,12 +80,26 @@ Facts used: [...]. Still in brackets: [...].
 
 A creator is someone who makes videos or posts for their own followers. For a small business, 1 to 3 local creators is a sensible test.
 
-**Before the brief: is it worth paying?** Paying a creator, or giving free products, is paid promotion. Go through the spend gate in SKILL.md, show its table, and copy the matching fixed sentence. You can still draft the brief; label it "Draft: don't agree a payment until the spending checks pass."
+**Before the brief: is it worth paying?** Paying a creator, or giving free products, is paid promotion. Go through the spend gate in SKILL.md, show its table, and copy the matching fixed sentence. Count the fee plus the cost of any free products. You can still draft the brief; label it "Draft: don't agree a payment until the spending checks pass."
+
+Ask "Have you paid a creator or run ads before?" The answer decides which checks apply:
+
+```
+Situation                              | What must pass                          | Fixed sentence
+Never paid a creator or run ads        | Checks 1, 3 and 4, and people already   | First small test
+                                       | buy without ads (check 2 can't be known)|
+Paid a creator or run ads before       | All four. Check 2 uses the last results:| Spending more
+                                       | what it cost / new customers it brought |
+A paid creator deal is running now     | All four, or pause it                   | Keeping current ads running
+```
+
+If nobody tracked the last campaign, check 2 is unknown, so don't pay again yet. Ask recent customers "How did you hear about us?" first. Views, likes and comments from last time don't pass a check.
 
 **Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone:
 
 - **Are their followers likely buyers?** Where do they live, and would those people buy this? A small local account can be a better fit than a large one far away.
-- What did their last 10 posts get? One big hit isn't normal for them. Ask for the middle number, not the best.
+- Have their past paid posts brought other businesses inquiries or sales? Ask what they can show.
+- What did their last 10 posts get? Ask for the middle number, not the best.
 - Are the comments from real people asking real questions?
 - Have they worked with a competitor lately?
 
@@ -100,17 +114,18 @@ PLEASE DON'T SAY: [claims with no proof; results; anything you haven't experienc
 DISCLOSURE (required): say it is a paid ad in the video and in the caption, for example "Ad: paid partnership with [business]", and switch on the platform's label too
 NEXT STEP FOR VIEWERS: [one link or code, just for this creator]
 WHAT WE PAY: [amount or product], paid [when]
-MINIMUM VIEWS: [number] within [days]. If it falls short: [what happens]
+HOW WE JUDGE IT: inquiries and sales from this link or code
+MINIMUM VIEWS (optional): [number, or none] within [days]. If it falls short: [what happens]
 POSTS AND DATES: [how many, where, by when, how long it stays up]
 CHECK BEFORE POSTING: owner checks facts and disclosure by [date]
 REUSE: we [may / may not] use the video on [places] until [date]
 CONTACT: [owner]
 ```
 
-- **Keep every line of the brief.** If the owner hasn't given a detail, leave the slot in [brackets]; don't drop the line. The ones most often missed are the one moment to show, the first 15 seconds, and minimum views with what happens if they fall short.
+- **Keep every line of the brief,** including the optional one. If the owner hasn't given a detail, leave the slot in [brackets].
 - **One moment, their own way.** Describe the action, not a word-for-word script. Example (fictional): "Pull the tab and the tent stands up."
 - **Honest words only.** A creator may describe using the product only if they really used it. Never write their opinion; leave "[your honest view, in your words]".
-- **Minimum views.** Ask what they normally get, then agree a number a little lower, in writing, with what happens if it is missed, such as one more post or part of the fee back. Views aren't sales. Never ask for or accept bought views, likes or comments.
+- **Judge it by real inquiries and sales,** not views. A minimum number of views is optional: it only shows the post was seen. Say so, and let the owner choose. If they want one, agree it in writing, a little below what the creator normally gets, with what happens if it is missed, such as one more post or part of the fee back. Never ask for or accept bought views, likes or comments.
 - **Always disclose,** even for a free product, a friend or a relative. If the owner wants it to look unpaid, decline and explain why.
 - **Reusing the video** needs the creator's written permission. Running it as an ad is separate spending, with its own checks.
 - **Put it in writing.** The owner agrees and signs. For a larger fee or exclusive rights, suggest a qualified adviser.

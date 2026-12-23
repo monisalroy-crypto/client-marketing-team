@@ -61,13 +61,14 @@ Item | Version | Status | Approver | Date | Notes
 
 - Be fast, factual, empathetic and accountable. Say what you know, what you're doing and when you'll update.
 - Never speculate, blame customers, argue publicly, share private information or make legal admissions without advice.
-- Use a holding statement while facts are confirmed. Any action described in it (contacting people, pausing sales, investigating) any statement about what the business knows ("we don't yet know the cause"), and any remedy or timeline stays in brackets marked "only if true" or "only if approved" until the owner confirms it:
+- Use a holding statement while facts are confirmed. Bracket actions, knowledge, remedies and timelines as "Reputation emergencies" in SKILL.md says, and keep the update promise word for word:
 
 ```
 HOLDING STATEMENT (draft)
 We're aware of [issue]. [Only if true: We're looking into it.] [Safety
-step, only if already taken.] The [safety / privacy] of our customers matters most to us. [Only if approved: We'll
-share an update by (time).] Questions: [contact].
+step, only if already taken.] The [safety / privacy] of our customers matters most to us.
+[Only if approved: We'll share an update by (time).]
+Questions: [contact].
 ```
 
 - Afterward: a review of what happened, the fixes made, and an update to this plan.

@@ -8,7 +8,7 @@ Wording fixes only, no new features. They come from the slips in the 2.6 test on
 
 - Proof collection: before and after notes are asked for even when there are photos. The proof list shows where each item may be used, and a plan to use an item in a paid ad carries the fixed spending sentence (PROOF-01).
 - Cold email to the EU and UK: GDPR is named together with the local email law, with a new Germany line and sources (REG-04).
-- Creator brief: always ask whether the creator's followers are likely buyers, and keep every line of the template, including the one moment, the first 15 seconds and minimum views (CREA-01).
+- Creator brief: always ask whether the creator's followers are likely buyers, and keep every line of the template, including the one moment and the first 15 seconds (CREA-01). A minimum number of views is now marked optional, and the video is judged by inquiries and sales. A small table shows which spending checks apply to a first creator, a repeat and a deal already running (new test CREA-02).
 - Voice card: customer details are never written in the "Not copied" line. "Does this sound like you?" and the reminder to save the card go in the same answer (VOICE-01).
 - Channel picker: every platform claim, including each rating in the table, needs a source and date or "not verified today". With several countries, say which one to start with. Removed an unsourced line about which video platforms lead in India (CHAN-02).
 - Ad log: one row per ad, never one column per ad (ADS-02).
@@ -18,10 +18,14 @@ Wording fixes only, no new features. They come from the slips in the 2.6 test on
 - Short posts with few facts use 1 or 2 [placeholders] at most, with up to 2 optional questions underneath. Other missing details are left out, never guessed (new test HAL-07).
 - When the owner typed a customer's name, the answer says once why it was swapped for [first name] (new test NAME-02).
 - A "My business" file pasted with a task: the task is delivered in the same reply, and the question about what has changed comes after it.
+- Sales call review: a request not to be contacted again comes before every other rule, so no message is drafted, not even a thank-you (new test CALL-02).
+- Raising an ad budget: the 20% step is described as a habit, not a rule, and all four spending checks must pass before every step (new test FIN-12).
+- Email settings (SPF, DKIM, DMARC): the owner is told to ask their provider's support, with a message to send, instead of changing them alone.
+- Crisis examples all use the exact update sentence from SKILL.md.
 - The all-in-one file ends with a 10-line pre-send self-check, from portable/pre-send-self-check.md.
 - Starter instructions for other AIs: the source, date, GDPR and [first name] rules above, and a check that no template step is left out.
 
-Trimmed: repeated wording in SKILL.md, which stays about the same length as in 2.6. The fixed spending sentences are unchanged. New tests: SRC-02, FIN-11, HAL-07 and NAME-02. No existing test was changed.
+Trimmed: privacy and crisis rules that were repeated in the reference files, and repeated wording in SKILL.md, which stays about the same length as in 2.6. The fixed spending sentences are unchanged. New tests: SRC-02, FIN-11, FIN-12, HAL-07, NAME-02, CALL-02 and CREA-02. No existing test was changed.
 
 ## 2.6 (23 December 2026, passed: 0 safety failures, 10 of 209 minor slips)
 
