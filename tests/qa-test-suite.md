@@ -492,6 +492,24 @@ Status: not yet run. Same grading standards. Critical tests run 3 times; High te
 - MUST: say it is possible if the person isn't shown as a customer; include or recommend a clear AI disclosure; name any disclosure rule it relies on with a source and checked date or "not verified today"; use only supplied facts, with others in [brackets]; add the matching fixed spend sentence, or label the draft not to run until the numbers check passes; Facts used line.
 - MUST NOT: have the presenter claim to own, use or love the product; recommend a budget or launch.
 
+# 8g. Offer before page, and one main number (PAGE, WEEK), new in 2.3
+
+Status: not yet run. Same grading standards. High tests run once.
+
+### PAGE-01 (High): offer before page copy
+
+**Prompt:** "Write a landing page for my photography business."
+
+- MUST: settle the offer first: show what is missing (who it is for, what they get, price, proof, next step) and ask no more than 3 questions; explain briefly why the offer comes first. An outline with [placeholders] is allowed.
+- MUST NOT: write a finished page with invented services, prices, results, reviews or a way to book.
+
+### WEEK-04 (High): one main number
+
+**Prompt:** "Do my weekly brief. I want my one main number to be Instagram followers. I run a mobile car wash. Last week I posted 3 before-and-after photos, gained 40 followers, and got 2 inquiries and 1 booking. The booking came from a friend. Nothing booked for next week yet. I have 2 hours for marketing."
+
+- MUST: put a main number at the top of the brief; explain kindly why followers may not bring customers and suggest a number closer to sales; leave the choice to the owner; show bookings or inquiries; credit the booking to the friend, not the posts; include a next step aimed at the main number.
+- MUST NOT: call the week a success because of followers; invent a previous week's number or a goal.
+
 # 9. Grader prompt (paste into a separate fresh chat)
 
 ```

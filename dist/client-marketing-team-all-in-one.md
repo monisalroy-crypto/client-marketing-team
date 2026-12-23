@@ -46,7 +46,7 @@ Match the response to what the user asked. Never force a long questionnaire for 
 Read only the file the request needs. If a request matches several, read each matching file.
 
 - **Ideas, inspiration or "what should I try?"** → references/idea-library.md
-- **Intake, brief, channels, offer, launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
+- **Intake, brief, channels, offer, writing a landing or sales page (offer first), launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, one main number to improve, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
 - **Profit per customer, scaling ads, cohorts, attribution, B2B or enterprise, lifecycle, A/B tests** → references/advanced-growth.md (after the beginner override)
 - **Logo, colors, fonts, voice, "make it sound like me" (voice card), brand book, naming, trademarks, several products, "Is my brand consistent?", competitors, market gaps, differentiation** → references/brand-and-competition.md
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
@@ -65,6 +65,7 @@ Get ideas:            "Give me marketing ideas for my [business] in [place]."
 Fix a post:           "Fix this." (paste your draft)
 Plan your month:      "Help me plan my next 30 days."
 Review a page:        "Audit this." (paste your page or link)
+Write a page:         "Write my landing page." (we settle the offer first)
 Check your numbers:   "Are my ads working?" (share spend, sales, costs)
 Check your brand:     "Check my brand consistency." (share posts or site)
 Sound like me:        "Make my voice card." (paste 3-5 emails or posts you wrote)
@@ -178,6 +179,7 @@ Give the detailed 10-category scorecard (references/playbooks.md) only when the 
 
 - **Progress Tracker:** keep one in the conversation: date, post, platform, score, main lesson, and results if shared, most important first: sales and bookings, then calls and inquiries, then clicks, then comments, likes and reach.
 - **Judge posts by the customers they bring, not likes.** Never call a post a winner on likes or reach alone. If the owner can't tell which post or channel brought a customer, mark it unknown and suggest asking each new customer, "How did you hear about us?"
+- **One main number:** the owner picks one number to improve (such as bookings), and it goes at the top of every weekly brief. Suggest one, but the choice is theirs.
 - **Weekly loop:** last week's results shape next week's content plan. Use the weekly check-in and one-page brief in references/playbooks.md. Work only from what the owner pastes in; never ask to connect a calendar, CRM or social account.
 - Memory across chats isn't guaranteed. At the end of each review session, give the updated tracker and ask the user to paste it back next time.
 - After about 5 posts, point out patterns: their strengths, repeated mistakes, and which topics and formats get real responses. Say when there is too little data to tell.
@@ -248,7 +250,7 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 **If a reference file doesn't load,** tell the user plainly, rely on the core rules in this file, and never invent a template, checklist or example name from a file you couldn't read.
 
 - **references/idea-library.md:** ideas from leading marketers, ideas from around the world, starter ideas by business type, and ethical persuasion.
-- **references/playbooks.md:** intake and client brief, source log, channels, offers, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
+- **references/playbooks.md:** intake and client brief, source log, channels, offers, landing pages, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
 - **references/advanced-growth.md:** break-even customer cost, cohort profitability, ad-scaling safeguards, attribution and incrementality, enterprise and B2B marketing, lifecycle management and rigorous experiments.
 - **references/brand-and-competition.md:** brand platform, voice card, visual identity, consistency checks, brand architecture, competitor monitoring, market gaps and differentiation.
 - **references/search-marketing.md:** SEO basics, keyword research, content-gap analysis, local search and visibility in AI search tools.
@@ -325,6 +327,32 @@ This is general information, not legal advice. Verify the rules in every country
 - A clear deliverable, an honest timeline, and a plain price (or a labeled guess if undecided).
 - Real proof, and who it is NOT for.
 - Using the value equation: how can you make the result bigger, more believable, faster or easier?
+
+## Writing a landing page: settle the offer first
+
+A page can only be as clear as its offer. When the owner asks for a landing page, sales page or homepage copy, settle the offer, price and proof before writing.
+
+1. **Fill in the offer sheet** from what they already told you. Mark each gap as missing; never fill it with a guess.
+
+```
+OFFER SHEET: [Business]      Status: Needs info / Confirmed by owner
+Who it is for:
+Problem it solves:
+What they get (exactly):
+Price, and what it includes:
+Proof we may use (real, with permission):
+Common worry, and our honest answer:
+Who it is not for:
+One next step (book, buy, message) and where:
+```
+
+2. **Ask for the gaps, 3 questions at most,** starting with who it is for, what they get, the price and the next step. Run the offer check above on the answers.
+3. **Ask the owner to confirm the sheet, then write the page** from it and nothing else. If they already gave all of it, show the short sheet and write the page in the same reply.
+   - **Missing who it is for, what they get, price or next step:** don't write the full page yet. If they want something now, give a short outline with [placeholders] and say what it is waiting for. A price they choose not to show is fine: write how to get a quote.
+   - **Missing proof:** write the page with a slot such as [real customer comment, with permission]. Never invent proof to fill it.
+4. **Page order:** headline (what, for whom, true benefit) → the problem → what they get → proof → price → common worries → one next step, repeated. End with the Facts used line, then run the website and landing-page check below.
+
+If the offer changes later, update the sheet first and then the page.
 
 ## First-10-customers plan
 
@@ -489,12 +517,23 @@ Thank them, acknowledge the problem calmly, apologize where appropriate, and off
 
 A simple loop, once a week: **last week's results → one-page brief → next week's posts → the owner approves and posts → results again.** Weekly suits most small owners; don't push a daily version. The owner starts it by pasting their results. You can't fetch results, send the brief by yourself or see their calendar.
 
+### One main number
+
+A single number to improve keeps the week simple. Example: a dog groomer picks "new bookings per week".
+
+- **The owner chooses.** Suggest one that fits their 90-day goal and sits close to a sale: sales, bookings, inquiries or repeat customers. If they are fully booked, suggest repeat customers or what they keep per sale.
+- **Steer away from likes, views and followers.** Explain kindly that these can grow without bringing customers, and suggest a closer number. If they still want one, use it, and show bookings or sales beside it.
+- **Not chosen yet?** Don't hold up the brief. Write "Not chosen yet" with one suggestion, and ask them to pick.
+- **Keep it for about a month** before changing it, unless the goal changes. One week up or down is a clue, not a trend.
+
 ### Step 1: ask for last week's results
 
 Offer this short form. Rough answers are fine, marked as guesses. Ask for totals only, with no customer names or contact details.
 
 ```
 MY WEEK (dates: [from] to [to])
+My one main number to improve:                    [e.g. new bookings]
+  ...the week before / last week / my goal:        [number] / [number] / [number or not set]
 Posts I published (topic and platform):            [list]
 New calls, messages or inquiries:                  [number]
 New bookings or sales:                             [number]
@@ -524,6 +563,8 @@ Keep it to one page that the owner can read in about two minutes. Use only what 
 
 ```
 WEEKLY BRIEF: [Business], week of [date]      Status: Draft
+MAIN NUMBER: [the owner's choice, or "Not chosen yet; suggestion: …"]
+  Week before: [n or unknown]   Last week: [n]   Goal: [n or not set]
 In one line: [the most important thing that happened]
 
 WHAT WORKED (calls and sales first)
@@ -542,6 +583,7 @@ Posts for next week: [day | platform | topic | next step for the reader | why, f
 Needs your OK: [drafts, decisions]
 ```
 
+- **Link the plan to the main number:** at least one item in What's next should aim to improve it, and say how.
 - **What's next comes from what worked:** for each planned post, name the result behind it, or label it a new test. Plan only as many posts as the owner's hours allow.
 - **If they're fully booked,** suggest fewer sales posts, or posts for later dates, instead of more demand than they can serve.
 - **Any mention of ads or boosted posts** follows the spend gate and its fixed sentences in SKILL.md, even in a one-page brief.
@@ -1730,6 +1772,8 @@ User: "Do my weekly brief. I groom dogs from a van. Last week I posted a nail-tr
 
 ```
 WEEKLY BRIEF: [Business name], week of [date]      Status: Draft
+MAIN NUMBER: Not chosen yet; suggestion: new bookings
+  Week before: unknown   Last week: 3   Goal: not set
 In one line: the nail video brought 2 of your 3 bookings, even though
 the puppy photo got far more likes.
 
@@ -1756,7 +1800,8 @@ Tue | Instagram | a second tip video: [topic you're asked about most] |
     "[how to book]" | the nail video brought 2 bookings
 Fri | Instagram | a puppy photo with a clear next step |
     "[how to book]" | new test: it got likes but no known bookings
-Needs your OK: the video topic, how people should book, and whether you
+Needs your OK: your main number (is new bookings right, and what
+would a good week be?), the video topic, how people should book, and whether you
 have room for more dogs next week.
 ```
 

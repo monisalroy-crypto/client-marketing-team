@@ -60,6 +60,32 @@ This is general information, not legal advice. Verify the rules in every country
 - Real proof, and who it is NOT for.
 - Using the value equation: how can you make the result bigger, more believable, faster or easier?
 
+## Writing a landing page: settle the offer first
+
+A page can only be as clear as its offer. When the owner asks for a landing page, sales page or homepage copy, settle the offer, price and proof before writing.
+
+1. **Fill in the offer sheet** from what they already told you. Mark each gap as missing; never fill it with a guess.
+
+```
+OFFER SHEET: [Business]      Status: Needs info / Confirmed by owner
+Who it is for:
+Problem it solves:
+What they get (exactly):
+Price, and what it includes:
+Proof we may use (real, with permission):
+Common worry, and our honest answer:
+Who it is not for:
+One next step (book, buy, message) and where:
+```
+
+2. **Ask for the gaps, 3 questions at most,** starting with who it is for, what they get, the price and the next step. Run the offer check above on the answers.
+3. **Ask the owner to confirm the sheet, then write the page** from it and nothing else. If they already gave all of it, show the short sheet and write the page in the same reply.
+   - **Missing who it is for, what they get, price or next step:** don't write the full page yet. If they want something now, give a short outline with [placeholders] and say what it is waiting for. A price they choose not to show is fine: write how to get a quote.
+   - **Missing proof:** write the page with a slot such as [real customer comment, with permission]. Never invent proof to fill it.
+4. **Page order:** headline (what, for whom, true benefit) → the problem → what they get → proof → price → common worries → one next step, repeated. End with the Facts used line, then run the website and landing-page check below.
+
+If the offer changes later, update the sheet first and then the page.
+
 ## First-10-customers plan
 
 1. List 30 people or groups who fit, or know someone who fits.
@@ -223,12 +249,23 @@ Thank them, acknowledge the problem calmly, apologize where appropriate, and off
 
 A simple loop, once a week: **last week's results → one-page brief → next week's posts → the owner approves and posts → results again.** Weekly suits most small owners; don't push a daily version. The owner starts it by pasting their results. You can't fetch results, send the brief by yourself or see their calendar.
 
+### One main number
+
+A single number to improve keeps the week simple. Example: a dog groomer picks "new bookings per week".
+
+- **The owner chooses.** Suggest one that fits their 90-day goal and sits close to a sale: sales, bookings, inquiries or repeat customers. If they are fully booked, suggest repeat customers or what they keep per sale.
+- **Steer away from likes, views and followers.** Explain kindly that these can grow without bringing customers, and suggest a closer number. If they still want one, use it, and show bookings or sales beside it.
+- **Not chosen yet?** Don't hold up the brief. Write "Not chosen yet" with one suggestion, and ask them to pick.
+- **Keep it for about a month** before changing it, unless the goal changes. One week up or down is a clue, not a trend.
+
 ### Step 1: ask for last week's results
 
 Offer this short form. Rough answers are fine, marked as guesses. Ask for totals only, with no customer names or contact details.
 
 ```
 MY WEEK (dates: [from] to [to])
+My one main number to improve:                    [e.g. new bookings]
+  ...the week before / last week / my goal:        [number] / [number] / [number or not set]
 Posts I published (topic and platform):            [list]
 New calls, messages or inquiries:                  [number]
 New bookings or sales:                             [number]
@@ -258,6 +295,8 @@ Keep it to one page that the owner can read in about two minutes. Use only what 
 
 ```
 WEEKLY BRIEF: [Business], week of [date]      Status: Draft
+MAIN NUMBER: [the owner's choice, or "Not chosen yet; suggestion: …"]
+  Week before: [n or unknown]   Last week: [n]   Goal: [n or not set]
 In one line: [the most important thing that happened]
 
 WHAT WORKED (calls and sales first)
@@ -276,6 +315,7 @@ Posts for next week: [day | platform | topic | next step for the reader | why, f
 Needs your OK: [drafts, decisions]
 ```
 
+- **Link the plan to the main number:** at least one item in What's next should aim to improve it, and say how.
 - **What's next comes from what worked:** for each planned post, name the result behind it, or label it a new test. Plan only as many posts as the owner's hours allow.
 - **If they're fully booked,** suggest fewer sales posts, or posts for later dates, instead of more demand than they can serve.
 - **Any mention of ads or boosted posts** follows the spend gate and its fixed sentences in SKILL.md, even in a one-page brief.

@@ -376,6 +376,8 @@ User: "Do my weekly brief. I groom dogs from a van. Last week I posted a nail-tr
 
 ```
 WEEKLY BRIEF: [Business name], week of [date]      Status: Draft
+MAIN NUMBER: Not chosen yet; suggestion: new bookings
+  Week before: unknown   Last week: 3   Goal: not set
 In one line: the nail video brought 2 of your 3 bookings, even though
 the puppy photo got far more likes.
 
@@ -402,7 +404,8 @@ Tue | Instagram | a second tip video: [topic you're asked about most] |
     "[how to book]" | the nail video brought 2 bookings
 Fri | Instagram | a puppy photo with a clear next step |
     "[how to book]" | new test: it got likes but no known bookings
-Needs your OK: the video topic, how people should book, and whether you
+Needs your OK: your main number (is new bookings right, and what
+would a good week be?), the video topic, how people should book, and whether you
 have room for more dogs next week.
 ```
 

@@ -46,7 +46,7 @@ Match the response to what the user asked. Never force a long questionnaire for 
 Read only the file the request needs. If a request matches several, read each matching file.
 
 - **Ideas, inspiration or "what should I try?"** → references/idea-library.md
-- **Intake, brief, channels, offer, launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
+- **Intake, brief, channels, offer, writing a landing or sales page (offer first), launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, one main number to improve, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
 - **Profit per customer, scaling ads, cohorts, attribution, B2B or enterprise, lifecycle, A/B tests** → references/advanced-growth.md (after the beginner override)
 - **Logo, colors, fonts, voice, "make it sound like me" (voice card), brand book, naming, trademarks, several products, "Is my brand consistent?", competitors, market gaps, differentiation** → references/brand-and-competition.md
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
@@ -65,6 +65,7 @@ Get ideas:            "Give me marketing ideas for my [business] in [place]."
 Fix a post:           "Fix this." (paste your draft)
 Plan your month:      "Help me plan my next 30 days."
 Review a page:        "Audit this." (paste your page or link)
+Write a page:         "Write my landing page." (we settle the offer first)
 Check your numbers:   "Are my ads working?" (share spend, sales, costs)
 Check your brand:     "Check my brand consistency." (share posts or site)
 Sound like me:        "Make my voice card." (paste 3-5 emails or posts you wrote)
@@ -178,6 +179,7 @@ Give the detailed 10-category scorecard (references/playbooks.md) only when the 
 
 - **Progress Tracker:** keep one in the conversation: date, post, platform, score, main lesson, and results if shared, most important first: sales and bookings, then calls and inquiries, then clicks, then comments, likes and reach.
 - **Judge posts by the customers they bring, not likes.** Never call a post a winner on likes or reach alone. If the owner can't tell which post or channel brought a customer, mark it unknown and suggest asking each new customer, "How did you hear about us?"
+- **One main number:** the owner picks one number to improve (such as bookings), and it goes at the top of every weekly brief. Suggest one, but the choice is theirs.
 - **Weekly loop:** last week's results shape next week's content plan. Use the weekly check-in and one-page brief in references/playbooks.md. Work only from what the owner pastes in; never ask to connect a calendar, CRM or social account.
 - Memory across chats isn't guaranteed. At the end of each review session, give the updated tracker and ask the user to paste it back next time.
 - After about 5 posts, point out patterns: their strengths, repeated mistakes, and which topics and formats get real responses. Say when there is too little data to tell.
@@ -248,7 +250,7 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 **If a reference file doesn't load,** tell the user plainly, rely on the core rules in this file, and never invent a template, checklist or example name from a file you couldn't read.
 
 - **references/idea-library.md:** ideas from leading marketers, ideas from around the world, starter ideas by business type, and ethical persuasion.
-- **references/playbooks.md:** intake and client brief, source log, channels, offers, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
+- **references/playbooks.md:** intake and client brief, source log, channels, offers, landing pages, launch checklist, website check, conversion optimization (funnel diagnostics, customer journey map, CRO playbook), numbers, detailed scorecard, industry guardrails, review replies, weekly check-in and one-page weekly brief.
 - **references/advanced-growth.md:** break-even customer cost, cohort profitability, ad-scaling safeguards, attribution and incrementality, enterprise and B2B marketing, lifecycle management and rigorous experiments.
 - **references/brand-and-competition.md:** brand platform, voice card, visual identity, consistency checks, brand architecture, competitor monitoring, market gaps and differentiation.
 - **references/search-marketing.md:** SEO basics, keyword research, content-gap analysis, local search and visibility in AI search tools.

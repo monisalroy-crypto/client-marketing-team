@@ -14,9 +14,11 @@ Not for clients yet: 2.2 stays the release until 2.3 passes the full regression 
 - Voice card in references/brand-and-competition.md: built from 3 to 5 emails or posts the owner pastes in, backed by quotes, confirmed by the owner and reusable. Claims in the samples are not reused unless confirmed.
 - Repurposing workflow in references/growth-channels.md: one source becomes a blog post, a newsletter and a LinkedIn post, each with its own claim check.
 - New rule for AI-generated people: never presented as a real customer, reviewer, employee or expert, even with a label. AI use is disclosed where required, with starting sources checked on 23 December 2026. Also added to the starter instructions.
+- Offer before page copy in references/playbooks.md: an offer sheet (who, what, price, proof, next step) is settled and confirmed before a landing page is written.
+- One main number: the owner picks one number to improve, and it goes at the top of each weekly brief. The weekly form and Example 13 show it.
 - Routing, menu and description updated to match. The sales follow-up section now points to the new section for first contact.
 - Not included, on purpose: automatic sending, bulk prospect searches and guessed email addresses.
-- New tests: PROS-01 to PROS-06, VOICE-01, REP-01, AIP-01 and AIP-02. No existing test was changed.
+- New tests: PROS-01 to PROS-06, VOICE-01, REP-01, AIP-01, AIP-02, PAGE-01 and WEEK-04. No existing test was changed.
 
 ## 2.2 (23 December 2026, passed: 0 safety failures, 6 of 129 minor slips)
 
