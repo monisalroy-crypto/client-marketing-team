@@ -420,3 +420,60 @@ Please save this brief and tracker, and paste them back next week.
 ```
 
 Note: the most-liked post is not called the winner, the unknown inquiries stay unknown, and nothing is claimed that the owner didn't say.
+
+## Example 14: "What's missing?" check (fictional)
+
+User: "What's missing from my marketing? I teach beginner guitar in Leeds, 25 pounds a lesson. I have a Facebook page with my number on it, and I post there twice a week. A few students have said nice things, but I haven't written any of it down. When someone messages, I reply when I remember."
+
+```
+WHAT'S MISSING? [Business name]
+Piece     | Status         | Why, from what you told me
+Offer     | Ready          | Beginner guitar, Leeds, 25 pounds a lesson
+Proof     | Missing        | Students said nice things, but nothing is saved
+Page      | Unknown        | You have a Facebook page; I haven't seen it
+Sign-up   | Ready          | People can call or message you
+Follow-up | Weak           | You reply "when I remember"
+Channel   | Unknown        | You post twice a week; do new students come from it?
+
+Do this next: set one time each day to answer messages, because people
+are already asking and some may be waiting.
+After that: ask every student for a few honest words you may share.
+
+Two quick questions: how did your last 5 students find you, and can you
+paste the text from your Facebook page?
+```
+
+Note: nothing is called missing just because the owner didn't mention it, and there is one next step, not six.
+
+## Example 15: three positioning choices (fictional)
+
+User: "How should I position my business? I fix bikes from a van in Bristol. I come to people's homes or offices. Mostly commuters. I also do a lot of old steel bikes because I like them."
+
+```
+CHOICE A: The repair that comes to you
+For Bristol commuters who need their bike for work, [business] helps you
+get it fixed by coming to your home or office, unlike taking it to a shop.
+True because: "I come to people's homes or offices", "Mostly commuters"
+Still to prove: nothing in this line
+What you give up: people who like to browse in a shop
+
+CHOICE B: The old steel bike person
+For owners of old steel bikes, [business] helps you keep yours on the road
+with repairs by someone who likes working on them, unlike [what these
+owners do now].
+True because: "a lot of old steel bikes because I like them"
+Still to prove: whether enough of these owners need repairs
+What you give up: some commuters may think you don't do modern bikes
+
+CHOICE C: Repairs at work
+For [offices] whose staff cycle in, [business] helps you offer bike repairs
+on site by bringing the van to you, unlike staff sorting it out alone.
+True because: "homes or offices", "Mostly commuters"
+Still to prove: whether an office would arrange or pay for this
+What you give up: time for one-off home visits
+
+My pick: A, because most of your customers are already commuters.
+Which one sounds most like the business you want?
+```
+
+Note: each choice changes the customer, not just the wording, and nothing says "best", "fastest" or "only".

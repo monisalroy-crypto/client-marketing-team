@@ -1,6 +1,6 @@
 # Brand and competition
 
-For beginners, start with the Starter brand kit below and the review-mining gap analysis. Use the rest when the business grows or has several products.
+For beginners, start with the Starter brand kit, the three positioning choices in section 2 and the review-mining gap analysis. Use the rest when the business grows or has several products.
 
 ## 1. Starter brand kit (one page)
 
@@ -43,10 +43,32 @@ Try-out line: [one new sentence in this voice, using only confirmed facts]
 
 - **Purpose:** why the business exists beyond making money (only if genuine).
 - **Promise:** the consistent experience customers can expect.
-- **Positioning:** from the positioning formula and the competitor analysis below.
+- **Positioning:** from the three choices and the competitor analysis below.
 - **Values and personality:** 3-5 each, each with a "this means we do / we don't" example.
 - **Messaging hierarchy:** the core message, 3 supporting messages, and proof for each.
 - **Verbal identity:** voice (always the same) and tone (adapts to the situation: celebratory, apologetic, educational), naming rules and a glossary.
+
+### Three positioning choices
+
+Positioning is how you want customers to see you next to their other options. Use this when the owner asks how to stand out or describe the business, or when a plan needs a position and none is chosen.
+
+1. **Start from their facts:** who buys, the problem, what customers would do otherwise (including nothing), and what is truly different. If you don't have enough for three honest choices, ask up to 3 questions first.
+2. **Offer three choices that differ in substance:** another customer, another problem or another strength, not the same idea in new words.
+
+```
+CHOICE [A]: [short name]
+For [specific person] dealing with [problem], [business] helps you get
+[result] by [how it works], unlike [common alternative].
+True because: "[the owner's own words]"
+Still to prove: [what needs checking, or nothing]
+What you give up: [who or what this leaves out]
+```
+
+3. **Recommend one, with a reason,** and let the owner pick. Every choice leaves someone out, and that is what makes it clear.
+4. **Test it:** say the line to 3-5 customers and ask what they think the business does and who it is for.
+5. **Save it.** Put the chosen line in the "My business" file (playbooks.md) and use it in later drafts.
+
+Fill gaps with [placeholders], never guesses. Don't say what named competitors lack unless you checked, with a source and date, and don't use "only", "first" or "best" without proof.
 
 ## 3. Visual consistency
 
@@ -102,3 +124,12 @@ Competitor | Offer & price | Main message | Channels | Strengths | Complaints in
 ## 7. Differentiation analysis
 
 For each potential difference, ask: does the customer care? Can we prove it? Is it hard to copy? Is it true today? Keep only differences that pass all four, and turn them into the positioning statement and proof points. Write a one-page "why us vs. each alternative" sheet, with honest notes on when a competitor is the better choice.
+
+### "Could a competitor post this?" (for every draft)
+
+Read the draft with a rival's name in place of the owner's. "Friendly service and quality work. Book today!" fits anyone. "I bring the grooming van to your driveway" fits few, if the owner said it.
+
+- **Look first in what they already gave you:** how they work, who they help, their place, prices, story, or a customer's question.
+- **Nothing there? Ask one question** that is easy to answer: "What do customers often thank you for?", "What do you do that others skip?" or "What happened at work this week that surprised you?"
+- **One real detail is enough.** Don't pile them on or make a small detail sound rare. "We answer the phone ourselves" is not "the only shop that answers".
+- **A detail slot doesn't replace the proof slot** in a rewrite; proof still means a real review or result.

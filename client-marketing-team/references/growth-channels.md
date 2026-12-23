@@ -1,6 +1,6 @@
 # Growth channels: email, lead capture, ads, content, sales, SaaS, local authority, prospects, repurposing and referrals
 
-New in version 2.0. Added in 2.3: sections 8 to 10, and customer words, the ad log and AI-generated people in section 3. Every section follows the core rules in SKILL.md: use only the user's facts, [placeholders] for anything missing, the spend gate before any paid spend, consent before any message, and a source or "not verified today" for every law or platform rule. Give beginners one small next step, not the whole playbook.
+Every section follows the core rules in SKILL.md: use only the user's facts, [placeholders] for anything missing, the spend gate before any paid spend, consent before any message, and a source or "not verified today" for every law or platform rule. Give beginners one small next step, not the whole playbook.
 
 ## 1. Email and SMS sequences
 
@@ -8,7 +8,7 @@ New in version 2.0. Added in 2.3: sections 8 to 10, and customer words, the ad l
 
 **The four sequences most small businesses need** (start with the welcome sequence):
 
-- **Welcome (3 emails over about a week):** 1) deliver what they signed up for and say what to expect; 2) the story or reason behind the business, in the user's words; 3) one clear next step (book, buy, reply). 
+- **Welcome (3 emails over about a week):** 1) deliver what they signed up for and say what to expect; 2) the owner's story, only if they told you it. Otherwise answer a common question, or use a slot such as [your story, in your words], in the subject line too; 3) one clear next step (book, buy, reply). 
 - **Nurture (weekly or every two weeks):** one useful tip, answer or story per email, then one soft call to action.
 - **Win-back (for people who have not bought or opened in [period]):** a check-in, a reason to return the user actually offers, then a final "should we keep emailing you?" that removes non-responders.
 - **After purchase:** thank you and how to get the most from it, then a review request with no reward attached (see the review rules in SKILL.md), then a referral invitation if the user runs a disclosed referral program.
@@ -24,7 +24,7 @@ Subject: [What they signed up for] is inside
 Hi [first name],
 Thanks for joining [business]. Here is [the freebie or offer, as promised]: [link]
 What to expect: [how often you'll email] about [topics].
-[One sentence in the owner's voice about why they started.]
+[Only if the owner told you: one sentence of their story, in their words.]
 [Owner name]
 [Postal address] | [Unsubscribe link]
 Facts used: [quote the user's facts]. Still in brackets: [list].
@@ -246,11 +246,12 @@ One source in; a blog post, a newsletter and a LinkedIn post out. Good sources a
    - **Confirm:** results, numbers, comparisons, customer stories, and anything that may be out of date (prices, dates, offers). Being in the source is not proof. Keep these in [brackets] in all three pieces until the owner confirms them.
    - **Leave out:** private details, and claims that can't be supported.
 3. **Write three pieces, not one piece cut three ways.** Follow the voice card if they have one.
-   - **Blog post:** answers one question a customer would search for. A plain title, a short answer first, then headings. About 500-800 words, or shorter if the source is thin. Never pad it with new facts, tips or methods. Anything written as the owner's own advice, opinion or way of working must be in the source, and so must anything clients are said to have told them, including in headings ("What clients tell me").
+   - **Blog post:** answers one question a customer would search for. A plain title, a short answer first, then headings. As long as the source supports, up to about 800 words; a short source makes a short post (150-300 words is fine). Never pad it with new facts, tips, reasons or methods. Anything written as the owner's own advice, reason, opinion or way of working must be in the source, and so must anything clients are said to have told them, including in headings ("What clients tell me").
    - **Newsletter:** one useful point from the blog, about 150-250 words, 2 subject lines and one link. For people who opted in only, with [postal address] and [unsubscribe link].
    - **LinkedIn post:** one lesson or moment from the source, about 100-200 words, a strong true first line and one question or next step. If their customers aren't on LinkedIn, say so and offer a better-fitting platform.
-4. **Run the claim check on each piece separately,** including titles, subject lines and hashtags. A claim bracketed in one piece stays bracketed in the others. End each piece with its own Facts used line.
-5. **Finish with one list for the owner:** what to confirm, and a simple order (blog first, so the other two can link to it). The owner approves, posts and sends everything.
+4. **Check every sentence against the source** before the claim check. Point to the words it came from. If you can't, cut it. The usual slips are an extra reason ("it also saves money"), a tip or question telling readers what to do, and a tidy closing lesson. If a piece feels thin, add a slot such as [your own tip on this], and tell the owner.
+5. **Run the claim check on each piece separately,** including titles, subject lines and hashtags. A claim bracketed in one piece stays bracketed in the others. End each piece with its own Facts used line.
+6. **Finish with one list for the owner:** what to confirm, and a simple order (blog first, so the other two can link to it). The owner approves, posts and sends everything.
 
 ```
 REPURPOSING PACK: [main idea]      Status: Draft / Needs info

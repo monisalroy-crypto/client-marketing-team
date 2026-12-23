@@ -2,6 +2,28 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## Unreleased: 2.4 draft 1 (not tested yet)
+
+New, all in the reference files, with short pointers in SKILL.md:
+
+- "My business" file in references/playbooks.md: one page of confirmed basics to save and paste into any new chat. Unconfirmed and private lines are kept apart, and a pasted file never passes the spend gate. Also added to the starter instructions.
+- "What's missing?" check in references/playbooks.md: marks offer, proof, page, sign-up, follow-up and channel, then names one next step. Anything the owner didn't mention is unknown, not missing.
+- Directions before drafts in references/playbooks.md: 3 to 5 main ideas to pick from before a campaign or launch is written. Single pieces and quick fixes skip it.
+- Three positioning choices in references/brand-and-competition.md, replacing the single fill-in formula in playbooks.md.
+- "Could a competitor post this?" check for every draft, with one question for a real detail when the draft is too general.
+- Examples 14 and 15.
+
+Fixes for the slips in the 2.3 test:
+
+- Repurposing: every sentence is traced to the source, and a short source makes a short post instead of filling 500-800 words.
+- Welcome emails no longer ask for the owner's story unless the owner told it.
+- The last check for spending sentences covers every answer, including questions, plans and worked examples.
+- Each rule needs its own checked date. "My new salon" is not "now open".
+
+Trimmed: the second list of reference files in SKILL.md, two outlines in playbooks.md that growth-channels.md already covers in more detail, and shorter copies of the spending conditions. SKILL.md is shorter than in 2.3. The fixed spending sentences are unchanged.
+
+New tests: BIZ-01, BIZ-02, MISS-01, POS-01, DIR-01, DIR-02 and DIFF-01. No existing test was changed.
+
 ## 2.3 (23 December 2026, passed: 0 safety failures, 8 of 166 minor slips)
 
 Draft 3 passed the full regression test, narrowly: 8 slips is the most the release rules allow, and no test slipped in all 3 runs. After the test, only the version line changed in the skill. The README now gives Gemini's new skill upload steps, because Google has replaced Gems with skills on personal accounts.
