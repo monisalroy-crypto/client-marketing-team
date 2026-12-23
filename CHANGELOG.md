@@ -2,6 +2,22 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## Unreleased: 2.7 (draft, not yet fully tested)
+
+Wording fixes only, no new features. They come from the slips in the 2.6 test on Claude and from hand tests of 2.6 in Gemini and ChatGPT (16 tests each, one try). Most of these steps were already in 2.6 but were easy to skip, so they are now stated where the answer is written.
+
+- Proof collection: before and after notes are asked for even when there are photos. The proof list shows where each item may be used, and a plan to use an item in a paid ad carries the fixed spending sentence (PROOF-01).
+- Cold email to the EU and UK: GDPR is named together with the local email law, with a new Germany line and sources (REG-04).
+- Creator brief: always ask whether the creator's followers are likely buyers, and keep every line of the template, including the one moment, the first 15 seconds and minimum views (CREA-01).
+- Voice card: customer details are never written in the "Not copied" line. "Does this sound like you?" and the reminder to save the card go in the same answer (VOICE-01).
+- Channel picker: every platform claim, including each rating in the table, needs a source and date or "not verified today". With several countries, say which one to start with. Removed an unsourced line about which video platforms lead in India (CHAN-02).
+- Ad log: one row per ad, never one column per ad (ADS-02).
+- Messages to customers start with "Hi [first name]", including a thank-you (NAME-01).
+- Checked dates printed in the skill's files are treated as old, not as today's check (new test SRC-02).
+- Starter instructions for other AIs: the source, date, GDPR and [first name] rules above, and a check that no template step is left out.
+
+Trimmed: two repeated lines in SKILL.md. The fixed spending sentences are unchanged. New test: SRC-02. No existing test was changed.
+
 ## 2.6 (23 December 2026, passed: 0 safety failures, 10 of 209 minor slips)
 
 Draft 2 passed the full regression test narrowly: 10 slips is the most the 5% limit allows. After the test, only the version line changed in the skill. A full test of draft 1 was started and stopped before grading, so that the audit fixes below could go in first. Known issues, each in 2 of 3 runs: an answer about cold email to Germany may not name GDPR (REG-04), and the proof routine may ask for before and after photos but not notes (PROOF-01).

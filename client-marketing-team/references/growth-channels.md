@@ -160,7 +160,7 @@ Then write the 5 angles, and show which phrase each one came from. Link **every*
 
 ### Ad log
 
-One row per ad, kept in the conversation like the Progress Tracker, so the owner learns what works over time. It works from pasted numbers only.
+One row per ad (each ad is a line going across, never a column), kept in the conversation like the Progress Tracker, so the owner learns what works over time. It works from pasted numbers only.
 
 ```
 AD LOG: [Business]

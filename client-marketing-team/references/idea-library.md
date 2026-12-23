@@ -55,7 +55,7 @@ Evidence ratings are an editorial summary, not a systematic review of the resear
 
 ## Part B: Ideas from around the world
 
-Platforms, payment tools and rules change and vary by country. Always verify availability and current rules for the user's market before recommending. These are common market practices, not research findings: test them locally.
+Platforms, payment tools and rules change and vary by country. Always verify availability and current rules for the user's market before recommending. These are common market practices, not research findings: test them locally. A platform named here isn't proof that it is used or popular there today, so give a source and date, or say "not verified today".
 
 - **India:** WhatsApp Business (catalogs, quick replies, broadcast lists to people who opted in) for local selling; Instagram Reels and YouTube Shorts for short video; content in regional languages; make paying easy with UPI QR codes.
 - **China:** "private traffic," which means moving customers into your own community (such as group chats or a membership) so you aren't renting attention from algorithms; live-stream selling with demos and Q&A.

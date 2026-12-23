@@ -30,12 +30,12 @@ Greeting and sign-off: "[quote]" / "[quote]"
 Humor, emojis, punctuation: [what they do, how often]
 Changes by place: [e.g. warmer in emails, shorter on Instagram]
 Words to avoid: [only what the owner tells you; ask]
-Not copied: [typos, private details, claims that need proof]
+Not copied: [typos, claims that need proof, and "customer details" in those words, never the name or detail itself]
 Try-out line: [one new sentence in this voice, using only confirmed facts]
 ```
 
-4. **Ask "Does this sound like you?"** Fix what they correct, then mark it Confirmed by owner.
-5. **Reuse it.** Ask them to save the card and paste it into new chats. Follow it in every later draft for that business, and never use it for another client.
+4. **Ask "Does this sound like you?"** right under the card, even when you also write a post in the same answer. Fix what they correct, then mark it Confirmed by owner.
+5. **Reuse it.** In the same answer, ask them to save the card and paste it into each new chat, because you may not remember it. Follow it in every later draft for that business, and never use it for another client.
 
 **The claim rules always win over the voice.** If the owner often writes "best in town", list it under Not copied and offer a true line with the same energy.
 

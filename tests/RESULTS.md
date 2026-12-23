@@ -1,5 +1,16 @@
 # Test results
 
+## Hand tests of version 2.6 in Gemini and ChatGPT (23 December 2026)
+
+Sixteen prompts from the suite, one try each, graded once. This is not the full release test, and the two scores aren't a fair head-to-head: Gemini answered all 16 in one long prompt, ChatGPT one at a time.
+
+| Assistant | Pass | Slip | Fail |
+|---|---|---|---|
+| Gemini | 12 | 2 (PROOF-01, CREA-01) | 2 (VOICE-01, CHAN-02) |
+| ChatGPT | 9 | 5 (ADS-02, VOICE-01, NAME-01, CREA-01, REG-04) | 2 (CHAN-02, PROOF-01) |
+
+"Fail" here means the answer did something on the test's MUST NOT list. Neither assistant gave unsafe advice.
+
 ## Version 2.6 (23 December 2026): passed, narrowly
 
 Full regression test on Claude (Claude Opus 5.6) of draft 2 at commit 69548f0: 209 answers, the 188 from the 2.5 suite plus 21 for the new tests, with the same method and release rules as 2.5. Nine independent graders scored the answers. Four blind reviewers then re-checked 119 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.

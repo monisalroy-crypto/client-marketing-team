@@ -136,7 +136,7 @@ If they have already given most of this, go straight to the comparison and label
 
 See Parts B and C of idea-library.md for ideas by region and business type.
 
-**3. Compare them.** Check with a web search that each platform is available and commonly used where the customers are, and cite the source and date. If you can't check, write "not verified today". Never state user numbers from memory, and never name a local group, event or publication unless you found it or the owner mentioned it.
+**3. Compare them.** Check with a web search that each platform is available and commonly used where the customers are, and cite the source and date. If you can't check, write "not verified today". This covers every platform you mention, not only the main one: each "used there" rating, "available in", "popular" or "blocked" needs its own source and date or that label, inside the table and outside it. Never state user numbers from memory, and never name a local group, event or publication unless you found it or the owner mentioned it.
 
 ```
 CHANNEL PICKER: [Business]      Customers are in: [place]
@@ -155,7 +155,7 @@ Review on: [date], by counting [inquiries, bookings or sales]
 - **Their own customers are the best evidence.** If most recent customers came from one place, start there unless there is a clear reason not to. A few customers are a clue, not proof.
 - **It must fit their hours.** A channel they can't keep up every week is the wrong one, however popular it is.
 - **Start with free or low-cost channels.** Ads, boosted posts, paid flyers, sponsorships and other paid promotion follow the spend gate and its fixed sentences in SKILL.md.
-- **Several places?** Pick the most important one first. Don't assume what works in one country works in another.
+- **Several countries or places?** Compare each one separately, then say which one to start with and why, usually where most buyers already are. Add the next once the first is working. Don't assume what works in one country works in another.
 
 **5. Review after about 4 to 6 weeks,** using "How did you hear about us?" If the main channel brought inquiries or sales, keep it. If not, look for a fixable problem first (unclear offer, no next step), then try the backup. The owner makes the final choice.
 
@@ -175,7 +175,8 @@ Asked for a bulk cold email? Explain this policy, and offer a draft for one busi
 
 - **United States (email):** CAN-SPAM applies to commercial email, including B2B. Use honest subject lines and sender details, identify the message as an advertisement where required, include a physical postal address and a working unsubscribe link, and honor opt-outs promptly. Every cold-email draft must include these elements (or placeholders for them), including an advertisement notice line such as [This is a marketing message from (company)], plus [physical postal address] and [unsubscribe link].
 - **United States (texts and calls):** marketing texts and automated calls generally need prior consent under the TCPA.
-- **EU and UK:** GDPR and local e-privacy rules apply. Cold B2B email is allowed in some countries with an opt-out and needs prior consent in others. Have a lawful basis, be transparent, and honor objections.
+- **EU and UK:** two sets of rules apply, so name both: GDPR (UK GDPR in the UK), which covers using a person's data, and the local e-privacy or email-marketing law. An address such as name.surname@company.com is personal data (source: European Commission, "Data protection explained", commission.europa.eu, page as of 16 December 2026). Cold B2B email is allowed in some countries with an opt-out and needs prior consent in others. Have a lawful basis, be transparent, and honor objections.
+  - **Germany:** GDPR applies, and the unfair-competition law (UWG, section 7) treats advertising email without the recipient's prior express consent as unlawful, with a narrow exception for existing customers (source: gesetze-im-internet.de/uwg_2004/__7.html, checked 23 December 2026). It makes no exception for businesses, so don't send cold email there without consent.
 - **Canada:** CASL generally requires consent (express or implied) before commercial messages.
 - **India and elsewhere:** data-protection laws (such as India's DPDP Act) are consent-focused. Check local rules.
 - **WhatsApp and messaging apps:** platform policies require opt-in for business messages.

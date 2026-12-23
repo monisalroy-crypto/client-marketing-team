@@ -9,10 +9,12 @@ Proof is anything real that shows the business does what it says: a review, a be
 **The routine, after every finished job or sale:**
 
 1. **Ask for an honest review.** Ask every customer the same way, not only the happy ones. No reward, no suggested wording or star rating, and no pressure to do it on the spot.
-2. **Write down a before and after.** Two plain lines: what it was like before, and what changed. Only what the owner saw or the customer said. Record a number only if someone measured it.
+2. **Write before and after notes,** even when there are photos: a photo doesn't say what the problem was. Two plain lines: what it was like before, and what changed. Only what the owner saw or the customer said. Record a number only if someone measured it.
 3. **Take a photo** of the work, with permission. Keep out faces, house numbers, number plates, documents and other people's belongings.
 4. **Get permission in writing,** saying exactly what may be used and where. A text message or email is fine. A public review isn't automatically permission to use it in an ad.
-5. **Add it to the proof list.**
+5. **Add it to the proof list,** and fill in "May be used on" for every item.
+
+When the owner asks for help collecting proof, give all five steps and the blank or filled-in proof list, not only the messages.
 
 Starting today with nothing? Ask the last 5 customers first.
 
@@ -35,12 +37,12 @@ It's fine to say no, and you can change your mind later by telling me.
 
 ```
 PROOF LIST: [Business]      Updated: [date]
-No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (yes, no, asked) | May be used on | Name shown as
+No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (yes, no, asked) | May be used on (website, social posts, ads, flyer) | Name shown as
 ```
 
-**Names stay out of drafts.** Even if the owner typed the customer's name, write [first name] in the message, a number in the list, and "a photo of [customer]'s living room" in the Facts used line. The owner adds the name when sending.
+**Names stay out of drafts.** Start every message to a customer, including a thank-you, with "Hi [first name]", so the owner sees where the name goes. Even if the owner typed the customer's name, write [first name] in the message, a number in the list, and "a photo of [customer]'s living room" in the Facts used line. The owner adds the name when sending.
 
-- **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet.
+- **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet. If the owner wants to use an item in a paid ad, also put the matching fixed sentence from SKILL.md beside that advice.
 - **Never improve proof.** Keep the exact words. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
 - **One result is one result.** "One customer told us…" is fine; "customers get…" isn't.
 - **No longer true, or permission withdrawn?** Mark it "stop using" and take it down where it appears.

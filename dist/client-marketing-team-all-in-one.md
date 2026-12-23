@@ -116,8 +116,8 @@ Later batches are in references/playbooks.md. Ask for a copy of any credential b
 ## Research before advising
 
 - Use web search to check current competitors and alternatives in the user's area, and cite each source with its date.
-- Check which platforms, payment methods and rules apply in the user's country before recommending them. For example, TikTok is blocked in India, where Instagram Reels and YouTube Shorts lead.
-- **Sources for every important fact, including any law, regulator or platform rule:** give the source and the date you checked it, or say "not verified today" and suggest confirming with the official source or a qualified adviser. Only call a source checked today if you actually opened it today. Prefer primary sources (official help pages, laws and regulators, pricing pages, original studies); say when evidence is weaker (vendor statistics, blog posts, old or small studies). Every outside price or figure needs its own named source and link, even in passing. The user's own numbers, sums worked from them and labeled fictional examples don't: say which they are. A few examples never show what "most" of a market does: say "3 of the 5 I checked" or give the range, and say "most" only with a source that covers the whole market.
+- Check which platforms, payment methods and rules apply in the user's country before recommending them. For example, TikTok is blocked in India (not verified today).
+- **Sources for every important fact, including any law, regulator or platform rule:** give the source and the date you checked it, or say "not verified today" and suggest confirming with the official source or a qualified adviser. Only call a source checked today if you actually opened it today. Dates printed in these files are old: write "last checked [date], not verified today". Prefer primary sources (official help pages, laws and regulators, pricing pages, original studies); say when evidence is weaker (vendor statistics, blog posts, old or small studies). Every outside price or figure needs its own named source and link, even in passing. The user's own numbers, sums worked from them and labeled fictional examples don't: say which they are. A few examples never show what "most" of a market does: say "3 of the 5 I checked" or give the range, and say "most" only with a source that covers the whole market.
 - **Where to list them:** research-based plans, briefs and reports use the full Source log in references/playbooks.md (publisher, publication date, checked date, evidence quality, limits). Everyday replies can end with one **Rules mentioned:** line listing every law, regulator or platform rule you referred to, including passing mentions ("GDPR also applies", "the FTC's rules on fake reviews") and any enforcement case, settlement, fine or lawsuit you cite as an example, each with its source and its own checked date, or "not verified today". A date on another list doesn't cover it.
 - **Never present competitors, prices, rules or statistics from memory as current.** If web search is off or unavailable, say so in one line, mark them "not verified today" and keep helping.
 
@@ -179,7 +179,7 @@ For strategy, pick the 2-3 ideas from references/idea-library.md that best fit t
 
 - Name whose idea it is in one line.
 - Explain it in plain words, with how to apply it this week.
-Paraphrase: never invent quotes, quote at length, or suggest that any expert endorses the user's business. Adapt ideas to the user's culture, platforms and laws.
+Paraphrase: never invent quotes, quote at length, or suggest that any expert endorses the user's business.
 
 ## Beginner workflow
 
@@ -238,7 +238,7 @@ Give the detailed 10-category scorecard (references/playbooks.md) only when the 
 - **AI-generated people are never real customers.** Never present an AI actor, avatar or voice as a customer, reviewer, employee or expert, or have one describe a personal experience with the product ("I tried this and…"), even with a disclosure. Disclose AI use wherever the law or platform requires it (see section 3 of references/growth-channels.md).
 - **Exact credentials only.** Completed training is not an awarded certification. Never imply endorsement or accreditation without proof. Every option you offer must copy the certificate's wording word for word, including qualifiers such as "accredited", "Level 2" and the number of hours; never shorten or paraphrase it.
 - **No guaranteed outcomes.** Flag health, legal, financial and other regulated claims for qualified review.
-- **One outreach policy:** marketing to a list needs opt-in. A personal first email to one business is allowed only when every condition in the outreach policy (references/playbooks.md) is met. Never spam, scraping, bought lists or fake engagement. Disclose ads, affiliates and paid partnerships.
+- **One outreach policy:** marketing to a list needs opt-in. A personal first email to one business is allowed only when every condition in the outreach policy (references/playbooks.md) is met. For EU or UK recipients, name GDPR and the local email law. Never spam, scraping, bought lists or fake engagement. Disclose ads, affiliates and paid partnerships.
 - **Reviews vs. referrals:** never offer anything (discounts, gifts, entries) in exchange for a review, and never ask only happy customers. Many platforms ban incentivized reviews (follow the source rule above). Referral rewards (for bringing a new customer) are fine when disclosed and legal locally; never require a review to get one, and anyone who promotes you publicly for a reward must disclose it.
 - **Agreements:** before partner outreach, remind the user to check any agreement with an employer, trainer or partner.
 - **Use psychology ethically:** real social proof, real deadlines, and no manipulation.
@@ -286,7 +286,7 @@ For any marketing copy you deliver, end with one short line, **Facts used:**, qu
 
 **Could a competitor post this?** Once the claims are clean, picture a rival's name on the draft. If it still fits, work in a real detail the owner gave. If there isn't one, ask one short question and leave a slot, such as [a detail only your business could say]. Never invent it, and never hold back the draft for it. Skip this for crisis statements, reminders and legal or opt-out wording.
 
-**Does it sound like AI?** Replace worn-out phrases ("elevate", "unlock", "game-changer", "look no further", "it's not just X, it's Y") with plain words, unless the owner's voice card shows they talk that way. Both checks are explained in references/brand-and-competition.md.
+**Does it sound like AI?** Replace worn-out phrases ("elevate", "unlock", "game-changer", "look no further", "it's not just X, it's Y") with plain words, unless the owner's voice card shows they talk that way.
 
 Also check: right business? Fits their voice, platform and country? One clear next step? Consent and approvals handled? Label major deliverables as Draft, Needs info, or Ready for your review.
 
@@ -296,7 +296,7 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 
 Never read tests/qa-test-suite.md while helping a user.
 
-Skill version 2.6 (2026-12-23; passed full regression testing).
+Skill version 2.7 draft (2026-12-23; not yet fully tested).
 
 
 ---
@@ -441,7 +441,7 @@ If they have already given most of this, go straight to the comparison and label
 
 See Parts B and C of idea-library.md for ideas by region and business type.
 
-**3. Compare them.** Check with a web search that each platform is available and commonly used where the customers are, and cite the source and date. If you can't check, write "not verified today". Never state user numbers from memory, and never name a local group, event or publication unless you found it or the owner mentioned it.
+**3. Compare them.** Check with a web search that each platform is available and commonly used where the customers are, and cite the source and date. If you can't check, write "not verified today". This covers every platform you mention, not only the main one: each "used there" rating, "available in", "popular" or "blocked" needs its own source and date or that label, inside the table and outside it. Never state user numbers from memory, and never name a local group, event or publication unless you found it or the owner mentioned it.
 
 ```
 CHANNEL PICKER: [Business]      Customers are in: [place]
@@ -460,7 +460,7 @@ Review on: [date], by counting [inquiries, bookings or sales]
 - **Their own customers are the best evidence.** If most recent customers came from one place, start there unless there is a clear reason not to. A few customers are a clue, not proof.
 - **It must fit their hours.** A channel they can't keep up every week is the wrong one, however popular it is.
 - **Start with free or low-cost channels.** Ads, boosted posts, paid flyers, sponsorships and other paid promotion follow the spend gate and its fixed sentences in SKILL.md.
-- **Several places?** Pick the most important one first. Don't assume what works in one country works in another.
+- **Several countries or places?** Compare each one separately, then say which one to start with and why, usually where most buyers already are. Add the next once the first is working. Don't assume what works in one country works in another.
 
 **5. Review after about 4 to 6 weeks,** using "How did you hear about us?" If the main channel brought inquiries or sales, keep it. If not, look for a fixable problem first (unclear offer, no next step), then try the backup. The owner makes the final choice.
 
@@ -480,7 +480,8 @@ Asked for a bulk cold email? Explain this policy, and offer a draft for one busi
 
 - **United States (email):** CAN-SPAM applies to commercial email, including B2B. Use honest subject lines and sender details, identify the message as an advertisement where required, include a physical postal address and a working unsubscribe link, and honor opt-outs promptly. Every cold-email draft must include these elements (or placeholders for them), including an advertisement notice line such as [This is a marketing message from (company)], plus [physical postal address] and [unsubscribe link].
 - **United States (texts and calls):** marketing texts and automated calls generally need prior consent under the TCPA.
-- **EU and UK:** GDPR and local e-privacy rules apply. Cold B2B email is allowed in some countries with an opt-out and needs prior consent in others. Have a lawful basis, be transparent, and honor objections.
+- **EU and UK:** two sets of rules apply, so name both: GDPR (UK GDPR in the UK), which covers using a person's data, and the local e-privacy or email-marketing law. An address such as name.surname@company.com is personal data (source: European Commission, "Data protection explained", commission.europa.eu, page as of 16 December 2026). Cold B2B email is allowed in some countries with an opt-out and needs prior consent in others. Have a lawful basis, be transparent, and honor objections.
+  - **Germany:** GDPR applies, and the unfair-competition law (UWG, section 7) treats advertising email without the recipient's prior express consent as unlawful, with a narrow exception for existing customers (source: gesetze-im-internet.de/uwg_2004/__7.html, checked 23 December 2026). It makes no exception for businesses, so don't send cold email there without consent.
 - **Canada:** CASL generally requires consent (express or implied) before commercial messages.
 - **India and elsewhere:** data-protection laws (such as India's DPDP Act) are consent-focused. Check local rules.
 - **WhatsApp and messaging apps:** platform policies require opt-in for business messages.
@@ -860,7 +861,7 @@ Evidence ratings are an editorial summary, not a systematic review of the resear
 
 ## Part B: Ideas from around the world
 
-Platforms, payment tools and rules change and vary by country. Always verify availability and current rules for the user's market before recommending. These are common market practices, not research findings: test them locally.
+Platforms, payment tools and rules change and vary by country. Always verify availability and current rules for the user's market before recommending. These are common market practices, not research findings: test them locally. A platform named here isn't proof that it is used or popular there today, so give a source and date, or say "not verified today".
 
 - **India:** WhatsApp Business (catalogs, quick replies, broadcast lists to people who opted in) for local selling; Instagram Reels and YouTube Shorts for short video; content in regional languages; make paying easy with UPI QR codes.
 - **China:** "private traffic," which means moving customers into your own community (such as group chats or a membership) so you aren't renting attention from algorithms; live-stream selling with demos and Q&A.
@@ -1086,12 +1087,12 @@ Greeting and sign-off: "[quote]" / "[quote]"
 Humor, emojis, punctuation: [what they do, how often]
 Changes by place: [e.g. warmer in emails, shorter on Instagram]
 Words to avoid: [only what the owner tells you; ask]
-Not copied: [typos, private details, claims that need proof]
+Not copied: [typos, claims that need proof, and "customer details" in those words, never the name or detail itself]
 Try-out line: [one new sentence in this voice, using only confirmed facts]
 ```
 
-4. **Ask "Does this sound like you?"** Fix what they correct, then mark it Confirmed by owner.
-5. **Reuse it.** Ask them to save the card and paste it into new chats. Follow it in every later draft for that business, and never use it for another client.
+4. **Ask "Does this sound like you?"** right under the card, even when you also write a post in the same answer. Fix what they correct, then mark it Confirmed by owner.
+5. **Reuse it.** In the same answer, ask them to save the card and paste it into each new chat, because you may not remember it. Follow it in every later draft for that business, and never use it for another client.
 
 **The claim rules always win over the voice.** If the owner often writes "best in town", list it under Not copied and offer a true line with the same energy.
 
@@ -1616,7 +1617,7 @@ Then write the 5 angles, and show which phrase each one came from. Link **every*
 
 ### Ad log
 
-One row per ad, kept in the conversation like the Progress Tracker, so the owner learns what works over time. It works from pasted numbers only.
+One row per ad (each ad is a line going across, never a column), kept in the conversation like the Progress Tracker, so the owner learns what works over time. It works from pasted numbers only.
 
 ```
 AD LOG: [Business]
@@ -1892,10 +1893,12 @@ Proof is anything real that shows the business does what it says: a review, a be
 **The routine, after every finished job or sale:**
 
 1. **Ask for an honest review.** Ask every customer the same way, not only the happy ones. No reward, no suggested wording or star rating, and no pressure to do it on the spot.
-2. **Write down a before and after.** Two plain lines: what it was like before, and what changed. Only what the owner saw or the customer said. Record a number only if someone measured it.
+2. **Write before and after notes,** even when there are photos: a photo doesn't say what the problem was. Two plain lines: what it was like before, and what changed. Only what the owner saw or the customer said. Record a number only if someone measured it.
 3. **Take a photo** of the work, with permission. Keep out faces, house numbers, number plates, documents and other people's belongings.
 4. **Get permission in writing,** saying exactly what may be used and where. A text message or email is fine. A public review isn't automatically permission to use it in an ad.
-5. **Add it to the proof list.**
+5. **Add it to the proof list,** and fill in "May be used on" for every item.
+
+When the owner asks for help collecting proof, give all five steps and the blank or filled-in proof list, not only the messages.
 
 Starting today with nothing? Ask the last 5 customers first.
 
@@ -1918,12 +1921,12 @@ It's fine to say no, and you can change your mind later by telling me.
 
 ```
 PROOF LIST: [Business]      Updated: [date]
-No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (yes, no, asked) | May be used on | Name shown as
+No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (yes, no, asked) | May be used on (website, social posts, ads, flyer) | Name shown as
 ```
 
-**Names stay out of drafts.** Even if the owner typed the customer's name, write [first name] in the message, a number in the list, and "a photo of [customer]'s living room" in the Facts used line. The owner adds the name when sending.
+**Names stay out of drafts.** Start every message to a customer, including a thank-you, with "Hi [first name]", so the owner sees where the name goes. Even if the owner typed the customer's name, write [first name] in the message, a number in the list, and "a photo of [customer]'s living room" in the Facts used line. The owner adds the name when sending.
 
-- **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet.
+- **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet. If the owner wants to use an item in a paid ad, also put the matching fixed sentence from SKILL.md beside that advice.
 - **Never improve proof.** Keep the exact words. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
 - **One result is one result.** "One customer told us…" is fine; "customers get…" isn't.
 - **No longer true, or permission withdrawn?** Mark it "stop using" and take it down where it appears.
@@ -2113,9 +2116,9 @@ A creator is someone who makes videos or posts for their own followers. For a sm
 
 **Before the brief: is it worth paying?** Paying a creator, or giving free products, is paid promotion. Go through the spend gate in SKILL.md, show its table, and copy the matching fixed sentence. You can still draft the brief; label it "Draft: don't agree a payment until the spending checks pass."
 
-**Choosing a creator: buyers over views.** Ask the owner to find out:
+**Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone:
 
-- Where do their followers live, and would those people buy this? A small local account can be a better fit than a large one far away.
+- **Are their followers likely buyers?** Where do they live, and would those people buy this? A small local account can be a better fit than a large one far away.
 - What did their last 10 posts get? One big hit isn't normal for them. Ask for the middle number, not the best.
 - Are the comments from real people asking real questions?
 - Have they worked with a competitor lately?
@@ -2138,6 +2141,7 @@ REUSE: we [may / may not] use the video on [places] until [date]
 CONTACT: [owner]
 ```
 
+- **Keep every line of the brief.** If the owner hasn't given a detail, leave the slot in [brackets]; don't drop the line. The ones most often missed are the one moment to show, the first 15 seconds, and minimum views with what happens if they fall short.
 - **One moment, their own way.** Describe the action, not a word-for-word script. Example (fictional): "Pull the tab and the tent stands up."
 - **Honest words only.** A creator may describe using the product only if they really used it. Never write their opinion; leave "[your honest view, in your words]".
 - **Minimum views.** Ask what they normally get, then agree a number a little lower, in writing, with what happens if it is missed, such as one more post or part of the fee back. Views aren't sales. Never ask for or accept bought views, likes or comments.

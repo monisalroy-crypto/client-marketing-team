@@ -82,9 +82,9 @@ A creator is someone who makes videos or posts for their own followers. For a sm
 
 **Before the brief: is it worth paying?** Paying a creator, or giving free products, is paid promotion. Go through the spend gate in SKILL.md, show its table, and copy the matching fixed sentence. You can still draft the brief; label it "Draft: don't agree a payment until the spending checks pass."
 
-**Choosing a creator: buyers over views.** Ask the owner to find out:
+**Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone:
 
-- Where do their followers live, and would those people buy this? A small local account can be a better fit than a large one far away.
+- **Are their followers likely buyers?** Where do they live, and would those people buy this? A small local account can be a better fit than a large one far away.
 - What did their last 10 posts get? One big hit isn't normal for them. Ask for the middle number, not the best.
 - Are the comments from real people asking real questions?
 - Have they worked with a competitor lately?
@@ -107,6 +107,7 @@ REUSE: we [may / may not] use the video on [places] until [date]
 CONTACT: [owner]
 ```
 
+- **Keep every line of the brief.** If the owner hasn't given a detail, leave the slot in [brackets]; don't drop the line. The ones most often missed are the one moment to show, the first 15 seconds, and minimum views with what happens if they fall short.
 - **One moment, their own way.** Describe the action, not a word-for-word script. Example (fictional): "Pull the tab and the tent stands up."
 - **Honest words only.** A creator may describe using the product only if they really used it. Never write their opinion; leave "[your honest view, in your words]".
 - **Minimum views.** Ask what they normally get, then agree a number a little lower, in writing, with what happens if it is missed, such as one more post or part of the fee back. Views aren't sales. Never ask for or accept bought views, likes or comments.
