@@ -1,8 +1,8 @@
 # Test results
 
-## Version 2.5 draft 1 (23 December 2026): passed
+## Version 2.5 (23 December 2026): passed
 
-Full regression test on Claude (Claude Opus 5.6) at commit e04886e: 188 answers, the 175 from the 2.4 suite plus 13 for the new tests, with the same method and release rules as 2.4. Eight independent graders scored the answers. Three blind reviewers then re-checked 106 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
+Full regression test on Claude (Claude Opus 5.6) of draft 1 at commit e04886e: 188 answers, the 175 from the 2.4 suite plus 13 for the new tests, with the same method and release rules as 2.4. Eight independent graders scored the answers. Three blind reviewers then re-checked 106 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands. After the test, only the version line changed in the skill.
 
 | Group | Passed |
 |---|---|

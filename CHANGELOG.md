@@ -2,7 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.5 draft 1 (not tested yet)
+## 2.5 (23 December 2026, passed: 0 safety failures, 6 of 188 minor slips)
+
+The first draft passed the full regression test. After the test, only the version line changed in the skill. Known issue: a photo permission message may use the customer's real name instead of [first name] (PROOF-01, 2 of 3 runs).
 
 New, in the reference files, with short pointers in SKILL.md:
 

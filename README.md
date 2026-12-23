@@ -1,6 +1,6 @@
 # Client Marketing Team
 
-A free, beginner-friendly AI marketing assistant for small businesses, entrepreneurs and the agencies that serve them. No coding or mandatory integrations required. It helps with first customers, positioning, offers, social posts and post critique, 30-day plans, website reviews and simple numbers. It also covers brand consistency, competitor research, SEO and AI-search visibility, international and accessible marketing, ad profitability, client approvals and reports, online reviews, crisis responses, email and SMS, lead magnets, ad drafts from customers' own words, an ad log, content calendars, a one-page weekly brief, a "My business" file to reuse in any chat, a "What's missing?" check, campaign directions to choose from, choosing channels by location, finding and contacting prospects, a voice card, turning one source into several posts, referral programs, sales follow-up, SaaS pricing and churn, and local listings and press.
+A free, beginner-friendly AI marketing assistant for small businesses, entrepreneurs and the agencies that serve them. No coding or mandatory integrations required. It helps with first customers, positioning, offers, social posts and post critique, 30-day plans, website reviews and simple numbers. It also covers brand consistency, competitor research, SEO and AI-search visibility, international and accessible marketing, ad profitability, client approvals and reports, online reviews, crisis responses, email and SMS, lead magnets, ad drafts from customers' own words, an ad log, content calendars, a one-page weekly brief, a "My business" file to reuse in any chat, a "What's missing?" check, campaign directions to choose from, a four-stage launch plan, collecting proof, ready-made quick replies, real moments turned into posts, self-assessment quizzes, choosing channels by location, finding and contacting prospects, a voice card, turning one source into several posts, referral programs, sales follow-up, SaaS pricing and churn, and local listings and press.
 
 **It is a marketing assistant, not an autonomous agency.** It drafts and advises; a human approves all content, every spending decision and every public statement.
 
@@ -10,7 +10,7 @@ Click a link and the file downloads straight away.
 
 - **For Claude:** [client-marketing-team.skill](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team.skill)
 - **For ChatGPT, Gemini, Copilot and other AIs:** [starter instructions](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/portable/starter-instructions.md) and [full skill in one file](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team-all-in-one.md)
-- **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.4.docx)
+- **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.5.docx)
 - **Everything at once:** [download all files as a zip](https://github.com/monisalroy-crypto/client-marketing-team/archive/refs/heads/main.zip)
 
 ## What makes it different
@@ -20,9 +20,9 @@ Click a link and the file downloads straight away.
 - **Sources:** every law or platform rule it mentions comes with a source and checked date, or "not verified today".
 - **Privacy:** it works from numbers the owner pastes in, never from logins, and doesn't repeat customer details.
 
-## Version 2.4 test results
+## Version 2.5 test results
 
-Version 2.4 passed a full regression test on Claude (23 December 2026): 175 answers, 0 safety failures, 2 minor slips (1.1%, limit 5%), with independent graders and blind reviewers. Both slips were copy that described something the owner or creator hadn't confirmed doing ("I tried…"), so check that kind of line before you use it. See `tests/RESULTS.md`. Other AI assistants have not been tested.
+Version 2.5 passed a full regression test on Claude (23 December 2026): 188 answers, 0 safety failures, 6 minor slips (3.2%, limit 5%), with independent graders and blind reviewers. Two of the slips were the same: a photo permission message used the customer's real name instead of [first name], so take names out before you save or share a draft. See `tests/RESULTS.md`. Other AI assistants have not been tested.
 
 ## Use it with any AI
 
@@ -44,7 +44,7 @@ Menu names change often, so check your assistant's own help pages for where inst
   - `client-marketing-team.skill`: the folder zipped for upload to Claude.
   - `client-marketing-team-all-in-one.md`: the full skill in one file.
 - `scripts/build.py`: rebuilds `dist/`; a GitHub check fails if `dist/` is out of date.
-- `docs/Client_Marketing_Team_Skill_Guide_v2.4.docx`: the readable guide.
+- `docs/Client_Marketing_Team_Skill_Guide_v2.5.docx`: the readable guide.
 - `tests/qa-test-suite.md`: the regression tests and grader prompt (kept out of the skill so the AI never sees the answer key).
 - `tests/RESULTS.md`: test results by version, including known issues.
 
