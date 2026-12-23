@@ -251,4 +251,4 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 - **references/growth-channels.md:** email and SMS sequences, lead magnets and sign-up capture, writing ads, content calendars and short-video scripts, sales follow-up, SaaS growth basics, and local listings, links and press.
 - **references/examples.md:** a sample first reply, critique, progress tracker, use of the idea library, simple and advanced numbers, B2B, an attribution comparison, and a one-page weekly brief.
 - **tests/qa-test-suite.md:** regression tests for whoever maintains this skill. Never read it while helping a user.
-Skill version 2.2 draft 2 (2026-12-23; not yet regression-tested; draft 1 did not pass. Version 2.1 is the current release).
+Skill version 2.2 (2026-12-23; passed full regression testing).

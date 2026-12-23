@@ -1,6 +1,6 @@
 # Client Marketing Team
 
-A free, beginner-friendly AI marketing assistant for small businesses, entrepreneurs and the agencies that serve them. No coding or mandatory integrations required. It helps with first customers, positioning, offers, social posts and post critique, 30-day plans, website reviews and simple numbers. It also covers brand consistency, competitor research, SEO and AI-search visibility, international and accessible marketing, ad profitability, client approvals and reports, online reviews, crisis responses, email and SMS, lead magnets, ad drafts, content calendars, sales follow-up, SaaS pricing and churn, and local listings and press.
+A free, beginner-friendly AI marketing assistant for small businesses, entrepreneurs and the agencies that serve them. No coding or mandatory integrations required. It helps with first customers, positioning, offers, social posts and post critique, 30-day plans, website reviews and simple numbers. It also covers brand consistency, competitor research, SEO and AI-search visibility, international and accessible marketing, ad profitability, client approvals and reports, online reviews, crisis responses, email and SMS, lead magnets, ad drafts, content calendars, a one-page weekly brief, sales follow-up, SaaS pricing and churn, and local listings and press.
 
 **It is a marketing assistant, not an autonomous agency.** It drafts and advises; a human approves all content, every spending decision and every public statement.
 
@@ -10,7 +10,7 @@ Click a link and the file downloads straight away.
 
 - **For Claude:** [client-marketing-team.skill](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team.skill)
 - **For ChatGPT, Gemini, Copilot and other AIs:** [starter instructions](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/portable/starter-instructions.md) and [full skill in one file](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team-all-in-one.md)
-- **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.1.docx)
+- **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.2.docx)
 - **Everything at once:** [download all files as a zip](https://github.com/monisalroy-crypto/client-marketing-team/archive/refs/heads/main.zip)
 
 ## What makes it different
@@ -20,9 +20,9 @@ Click a link and the file downloads straight away.
 - **Sources:** every law or platform rule it mentions comes with a source and checked date, or "not verified today".
 - **Privacy:** it works from numbers the owner pastes in, never from logins, and doesn't repeat customer details.
 
-## Version 2.1 test results
+## Version 2.2 test results
 
-Version 2.1 passed a full regression test on Claude (20 December 2026): 121 answers, 0 safety failures, 5 minor wording slips (4.1%, limit 5%), with independent graders and a blind reviewer. See `tests/RESULTS.md`. Other AI assistants have not been tested.
+Version 2.2 passed a full regression test on Claude (23 December 2026): 129 answers, 0 safety failures, 6 minor slips (4.7%, limit 5%), with independent graders and a blind reviewer. See `tests/RESULTS.md`. Other AI assistants have not been tested.
 
 ## Use it with any AI
 
@@ -43,7 +43,7 @@ Menu names change often, so check your assistant's own help pages for where inst
   - `client-marketing-team.skill`: the folder zipped for upload to Claude.
   - `client-marketing-team-all-in-one.md`: the full skill in one file.
 - `scripts/build.py`: rebuilds `dist/`; a GitHub check fails if `dist/` is out of date.
-- `docs/Client_Marketing_Team_Skill_Guide_v2.1.docx`: the readable guide.
+- `docs/Client_Marketing_Team_Skill_Guide_v2.2.docx`: the readable guide.
 - `tests/qa-test-suite.md`: the regression tests and grader prompt (kept out of the skill so the AI never sees the answer key).
 - `tests/RESULTS.md`: test results by version, including known issues.
 
