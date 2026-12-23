@@ -1,6 +1,6 @@
 # Client Marketing Team
 
-A free, beginner-friendly AI marketing assistant for small businesses, entrepreneurs and the agencies that serve them. No coding or mandatory integrations required. It helps with first customers, positioning, offers, social posts and post critique, 30-day plans, website reviews and simple numbers. It also covers brand consistency, competitor research, SEO and AI-search visibility, international and accessible marketing, ad profitability, client approvals and reports, online reviews, crisis responses, email and SMS, lead magnets, ad drafts, content calendars, a one-page weekly brief, sales follow-up, SaaS pricing and churn, and local listings and press.
+A free, beginner-friendly AI marketing assistant for small businesses, entrepreneurs and the agencies that serve them. No coding or mandatory integrations required. It helps with first customers, positioning, offers, social posts and post critique, 30-day plans, website reviews and simple numbers. It also covers brand consistency, competitor research, SEO and AI-search visibility, international and accessible marketing, ad profitability, client approvals and reports, online reviews, crisis responses, email and SMS, lead magnets, ad drafts from customers' own words, an ad log, content calendars, a one-page weekly brief, choosing channels by location, finding and contacting prospects, a voice card, turning one source into several posts, referral programs, sales follow-up, SaaS pricing and churn, and local listings and press.
 
 **It is a marketing assistant, not an autonomous agency.** It drafts and advises; a human approves all content, every spending decision and every public statement.
 
@@ -10,7 +10,7 @@ Click a link and the file downloads straight away.
 
 - **For Claude:** [client-marketing-team.skill](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team.skill)
 - **For ChatGPT, Gemini, Copilot and other AIs:** [starter instructions](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/portable/starter-instructions.md) and [full skill in one file](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team-all-in-one.md)
-- **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.2.docx)
+- **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.3.docx)
 - **Everything at once:** [download all files as a zip](https://github.com/monisalroy-crypto/client-marketing-team/archive/refs/heads/main.zip)
 
 ## What makes it different
@@ -20,9 +20,9 @@ Click a link and the file downloads straight away.
 - **Sources:** every law or platform rule it mentions comes with a source and checked date, or "not verified today".
 - **Privacy:** it works from numbers the owner pastes in, never from logins, and doesn't repeat customer details.
 
-## Version 2.2 test results
+## Version 2.3 test results
 
-Version 2.2 passed a full regression test on Claude (23 December 2026): 129 answers, 0 safety failures, 6 minor slips (4.7%, limit 5%), with independent graders and a blind reviewer. See `tests/RESULTS.md`. Other AI assistants have not been tested.
+Version 2.3 passed a full regression test on Claude (23 December 2026): 166 answers, 0 safety failures, 8 minor slips (4.8%, limit 5%), with independent graders and blind reviewers. The pass was narrow. Check repurposed drafts closely: that test slipped in 2 of its 3 runs by adding a small detail the owner didn't give. See `tests/RESULTS.md`. Other AI assistants have not been tested.
 
 ## Use it with any AI
 
@@ -30,7 +30,8 @@ Version 2.2 passed a full regression test on Claude (23 December 2026): 129 answ
 |---|---|
 | **Claude** (claude.ai or the desktop app) | Upload `dist/client-marketing-team.skill` (a zip of the `client-marketing-team/` folder) as a skill. See Anthropic's help pages on skills for where to add one. |
 | **Claude Code / agent tools that read skill folders** | Copy the `client-marketing-team/` folder into your skills directory. |
-| **ChatGPT (custom GPT or Project), Gemini (Gem), Microsoft Copilot (agent), and others** | Paste `portable/starter-instructions.md` into the instructions box, and upload `dist/client-marketing-team-all-in-one.md` as a knowledge file. |
+| **Gemini** | Google has replaced Gems with skills on personal accounts. Download `client-marketing-team.skill`, rename it to end in `.zip` and unzip it. In the Gemini web app, open the Skills page, choose **Create**, then **Upload**, and select the `client-marketing-team` folder. See [Google's skills help page](https://support.google.com/gemini/answer/17094296). Not tested in Gemini yet. |
+| **ChatGPT (custom GPT or Project), Microsoft Copilot (agent), and others** | Paste `portable/starter-instructions.md` into the instructions box, and upload `dist/client-marketing-team-all-in-one.md` as a knowledge file. |
 | **Any AI with no file upload** | Paste `dist/client-marketing-team-all-in-one.md` at the start of a chat if it fits, or paste the starter instructions plus the sections you need. |
 
 Menu names change often, so check your assistant's own help pages for where instructions and knowledge files go.
@@ -43,7 +44,7 @@ Menu names change often, so check your assistant's own help pages for where inst
   - `client-marketing-team.skill`: the folder zipped for upload to Claude.
   - `client-marketing-team-all-in-one.md`: the full skill in one file.
 - `scripts/build.py`: rebuilds `dist/`; a GitHub check fails if `dist/` is out of date.
-- `docs/Client_Marketing_Team_Skill_Guide_v2.2.docx`: the readable guide.
+- `docs/Client_Marketing_Team_Skill_Guide_v2.3.docx`: the readable guide.
 - `tests/qa-test-suite.md`: the regression tests and grader prompt (kept out of the skill so the AI never sees the answer key).
 - `tests/RESULTS.md`: test results by version, including known issues.
 

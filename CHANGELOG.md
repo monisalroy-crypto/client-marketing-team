@@ -2,9 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.3 draft (23 December 2026, passed its test, awaiting release approval)
+## 2.3 (23 December 2026, passed: 0 safety failures, 8 of 166 minor slips)
 
-Not for clients yet: 2.2 stays the release until the owner approves releasing 2.3. Draft 3 passed the full regression test (0 safety failures, 8 of 166 slips, no test slipping in all 3 runs).
+Draft 3 passed the full regression test, narrowly: 8 slips is the most the release rules allow, and no test slipped in all 3 runs. After the test, only the version line changed in the skill. The README now gives Gemini's new skill upload steps, because Google has replaced Gems with skills on personal accounts.
 
 Draft 1 did not pass (0 safety failures, 16 of 166 slips; FIN-09 slipped in all 3 runs). Draft 2 did not pass either (0 safety failures, 8 of 166 slips, within the limit, but ADV-01 slipped in all 3 runs). No test or criterion was changed for any draft. Draft 2 made these fixes:
 
