@@ -2,7 +2,7 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.4 draft 1 (not tested yet)
+## Unreleased: 2.4 draft 1 (passed: 0 safety failures, 2 of 175 minor slips)
 
 New, all in the reference files, with short pointers in SKILL.md:
 
