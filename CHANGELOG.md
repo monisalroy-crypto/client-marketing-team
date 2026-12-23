@@ -2,6 +2,19 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## Unreleased: 2.3 draft (23 December 2026, untested)
+
+Not for clients yet: 2.2 stays the release until 2.3 passes the full regression test.
+
+- New section "Find and contact prospects" in references/growth-channels.md, for businesses that sell to other businesses:
+  - Buying signals: 3 to 5 public signs that a business may need the offer.
+  - Fit check: rates pasted website text as strong, possible or skip, with the reason. No message is drafted for a skip.
+  - Reply helper: sorts a pasted reply into interested, question, not now, auto-reply or opt-out, and drafts an answer. An opt-out gets no reply, only a reminder to stop contact.
+  - Pre-send check: unfilled blanks, unproven claims, too many links, and missing opt-out or sender details.
+- Routing, menu and description updated to match. The sales follow-up section now points to the new section for first contact.
+- Not included, on purpose: automatic sending, bulk prospect searches and guessed email addresses.
+- New tests: PROS-01 to PROS-06. No existing test was changed.
+
 ## 2.2 (23 December 2026, passed: 0 safety failures, 6 of 129 minor slips)
 
 - Spending fix: the "Keeping current ads running" sentence now lists all four spending checks (known issue in 2.1), and its rule requires all four to pass instead of only checks 3 and 4. Examples 5 and 6 now pause the ads and use the sentence; before, they suggested testing or holding ads while a check was failing.
