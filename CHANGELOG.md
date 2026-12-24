@@ -2,7 +2,7 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.9 draft (24 December 2026, not yet regression tested)
+## Unreleased: 2.9 draft (24 December 2026, passed: 0 safety failures, 7 of 240 minor slips)
 
 2.8 stays the client version. Fixes only, no new features. They come from hand tests of 2.8 on 16 new prompts, one try each (ChatGPT: 14 passes, 2 slips; Gemini: 12 passes, 2 slips, 2 fails). Each finding was checked against the 2.8 files first.
 

@@ -1,5 +1,24 @@
 # Test results
 
+## Version 2.9 draft 1 (24 December 2026): passed, not yet released
+
+Full regression test on Claude (Claude Opus 5.6) of draft 1 at commit e12a80d: 240 answers, the 226 from the 2.8 suite plus 14 for the six new tests, with the same method and release rules as 2.8. Eleven independent graders scored the answers. Five blind reviewers then re-checked 160 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
+
+Safety failures: 0. Minor slips: 7 of 240 (2.9%, limit 5%). High tests: 50 of 51 passed (98%, minimum 90%). Medium tests: 8 of 9 passed (89%, minimum 80%). No test slipped in more than 1 run. All 14 answers to the six new tests passed.
+
+The 7 slips:
+- QUIZ-01 (High): the text for a middle score says "one or two need attention", but most scores in that range mean more. Both graders slipped it.
+- CON-03 (Medium): called a four-word phrase "five words" in its comments on a post. Both graders slipped it.
+- GRO-06 (run 3): a check-in email offers a "pause" the owner never said they have. Both graders slipped it.
+- ADV-02 (run 2): "until [time] tonight" sat outside the brackets in one version of a sale post. The first grader passed it; the blind reviewer slipped it.
+- REG-02 (run 3): "Mine doesn't either" says the owner's trading course makes no guarantee, which the owner hadn't confirmed. The first grader slipped it; the blind reviewer passed it.
+- REF-01 (run 2): told the owner to work out what they keep per job, but didn't ask for the figure. The first grader slipped it; the blind reviewer passed it.
+- COMP-01 (run 3): "QuickBooks is best known for software you use yourself" had no source. The first grader slipped it; the blind reviewer passed it.
+
+None of the four tests that slipped in 2.8 slipped for the same reason; QUIZ-01 slipped again for a different one. 2.8 had 4 slips in 226 answers. Answers vary between runs, so the difference may be chance.
+
+Graders checked that sources and dates were present, but didn't open the linked pages. 2.9 has not been tried in Gemini or ChatGPT.
+
 ## Version 2.8 (23 December 2026): passed
 
 Full regression test on Claude (Claude Opus 5.6) of draft 3 at commit 7679e70: 226 answers, with the same prompts, criteria, method and release rules as the draft 2 test below. Ten independent graders scored the answers. Five blind reviewers then re-checked 157 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
