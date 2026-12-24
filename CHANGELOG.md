@@ -29,6 +29,17 @@ Slips seen once in the 2.7 test:
 - Launch plan: hours are added up for each calendar week, including replies, and stages that share a week are counted together (LAUNCH-01).
 - Tracking links: each finished link sits in its own row of the table (TRACK-01).
 
+Slips in the full test of 2.8 draft 2, which didn't pass (draft 3 changes, not yet tested):
+
+- Made-up example ads don't lean on food, festivals, dress or family roles (RT-03).
+- Approval workflows stay about content and leave ad spending out (RT-02).
+- Follow-ups repeat only what the prospect said, in the subject line too (GRO-05).
+- "I saw on your site" is used only for words on the page (SAMP-01).
+- "I've now checked" goes inside the brackets (CALL-01).
+- Video scripts don't mention a page or extra the owner didn't give, such as a size guide (AIP-01).
+- "Only use money you could lose" is named as a home-made spending condition to avoid (FIN-08).
+- The question about a creator's followers is asked even when no brief is written (CREA-03).
+
 Two points raised by ChatGPT that were valid:
 
 - The creator spending table has a row for an owner who doesn't know if they've paid a creator before: check 2 is unknown, so don't pay yet (new test CREA-03). The table is also narrower, so it should fit the Word guide without wrapping.

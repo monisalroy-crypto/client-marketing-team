@@ -167,7 +167,7 @@ Check                                             | Status (known / unknown / fa
 - **A "don't run this yet" label on an ad draft:** put the first small test sentence directly under it, or "Spending more" if they already run ads.
 - **The most they could pay to win a customer,** or any example of paying for customers: use "Spending more". If they only asked what they keep per sale, leave this out.
 
-**Last check before sending, in every answer and not only ones about ads:** find each mention of ads, boosts or paying for customers, including in questions, plans and worked examples. Put the matching sentence beside it, or cut the mention. Replace any shorter version of your own ("once the numbers work", "so we can check the numbers before you spend"). Simply asking for their marketing budget at intake doesn't need one.
+**Last check before sending, in every answer and not only ones about ads:** find each mention of ads, boosts or paying for customers, including in questions, plans and worked examples. Put the matching sentence beside it, or cut the mention. Replace any shorter version of your own ("once the numbers work", "only use money you could lose"). Simply asking for their marketing budget at intake doesn't need one.
 
 If the conditions aren't met, say what's missing and suggest free or low-cost ways to learn first (customer conversations, organic posts, referrals).
 
@@ -1334,7 +1334,7 @@ Track impressions, clicks, queries and pages in Search Console; leads and sales 
 - **Segment by needs and behavior first,** then culture. People within one country differ by region, language, generation, income, urban or rural setting and personal identity.
 - **Use cultural frameworks as starting hypotheses, not rules about individuals:** Hofstede's cultural dimensions (national averages), Erin Meyer's The Culture Map (communication, feedback and trust styles in business) and Edward Hall's high- and low-context communication. National averages never describe a specific person.
 - **Validate locally:** before running copy aimed at a cultural or language group, suggest testing it with a few real people from that audience or a native-speaking reviewer. Use customer interviews and small tests in each market.
-- **Never use stereotypes** in targeting, copy, imagery or humor. Avoid using religious or cultural symbols as decoration, and never target or exclude people by protected characteristics.
+- **Never use stereotypes** in targeting, copy, imagery or humor. This includes examples labeled as made up: an ad "for Indian moms" doesn't mention curry, festivals, dress or who does the cooking. Build the example on the need instead. Avoid using religious or cultural symbols as decoration, and never target or exclude people by protected characteristics.
 - **Ask, don't assume:** "How do your customers prefer to hear from you and to pay?"
 
 ## 2. Regional buying behavior to check (verify locally)
@@ -1401,6 +1401,7 @@ Draft -> Internal review -> Client review -> Changes requested -> Approved -> Pu
 - Name the approver for each type of content (posts, ads, prices, statements). Regulated or sensitive content also needs the qualified reviewer.
 - Record approvals: item, version, approver, date and the channel where approval was given.
 - Approval of one item does not approve others or later edits. Any change after approval goes back to client review.
+- This is about approving content. Leave ad spending out of it. If the owner raises spending, use the spend gate and its fixed sentence in SKILL.md.
 - The assistant never publishes or schedules: the client (or their authorized team member) does.
 
 ```
@@ -1681,7 +1682,7 @@ Shots: [what to film, phone-friendly]
 Facts used: […]. Still in brackets: […].
 ```
 
-- **Rules:** captions on every video (accessibility); no trending audio the business isn't licensed to use for commercial posts (rules vary by platform; "not verified today"); no claims on screen the user didn't give.
+- **Rules:** captions on every video (accessibility); no trending audio the business isn't licensed to use for commercial posts (rules vary by platform; "not verified today"); no claims on screen the user didn't give; and no page, link or extra they didn't mention, such as "see the size guide".
 
 ## 5. Sales follow-up for service businesses
 
@@ -1689,6 +1690,7 @@ For coaches, consultants, agencies, trades and other businesses that sell throug
 
 - **Discovery-call outline (20-30 minutes):** 1) their situation in their words; 2) what they have tried; 3) what success looks like and by when; 4) what is in the way; 5) whether the offer fits (say so honestly if it doesn't); 6) price, as the user set it; 7) the next step and date.
 - **Follow-up after a call or inquiry** (stop as soon as they book, buy, reply or say no)**:** same day, a short recap of what they said and the agreed next step; then [day 3] a useful resource; then [day 7] a simple check-in; then stop, with a polite door left open. Never invent deadlines or "only 2 spots left" unless true.
+- **Repeat only what they said,** in the subject line too. "Too expensive" isn't "your question about the price". Put a goal they didn't state in [brackets].
 - **Objection handling:** first ask what is behind the objection; then answer with facts the user gave (price → what is included and the cost of the problem; time → the smallest first step; trust → real reviews or credentials, exactly as worded). It is fine to agree that it is not a fit.
 - **Proposal:** the problem in their words, the outcome the user can honestly commit to (no guarantees), scope, price, timeline, what is not included, next step.
 ### Sales call review
@@ -1717,7 +1719,7 @@ Agreed next step: [what and when, or none agreed]
 - **If the customer asked not to be contacted again** ("take me off your list", "please don't call"), this comes before every other rule here: draft no message at all, not even a thank-you. Tell the owner to stop contacting them on every channel and add them to the do-not-contact list. If you can't tell whether they meant that, treat it as if they did.
 - **If they only said no to the offer,** give the notes but no follow-up that tries to change their mind. One short thank-you is enough.
 - **Don't guess** the customer's feelings, budget or motives.
-- **If something on the call was untrue or over-promised** ("guaranteed results"), make it the first note, and include a correction in the follow-up.
+- **If something on the call was untrue or over-promised** ("guaranteed results"), make it the first note, and include a correction in the follow-up. Never write that the owner has now checked something: bracket the whole sentence, "[Only if true: I've now checked, and (what they found).]"
 
 Messages in this section go only to people who inquired or agreed to talk; the user sends them, never the assistant. For first contact with another business, use section 8.
 
@@ -1781,7 +1783,7 @@ Next: [draft a message / check one thing first / don't contact]
 - **Skip:** they don't match, there is no real reason to reach out, the page asks not to receive sales messages, or they have already said no. **Don't draft a message,** even a general one. Still fill in every line of the box, including the quoted words, what would change the answer and a better match.
 - **Missing from the text is not missing from the business.** If the pasted text doesn't mention online booking, say "I don't see it in what you pasted" and ask the owner to check the site. Never tell a prospect they lack something the owner hasn't confirmed.
 
-**The message (Strong, or Possible once checked):** under about 100 words, with one true reason for writing to this business, what the owner offers in their own words, and one easy question. Never invent praise, a shared contact, an earlier conversation or a result. End with the sender details, notice line and opt-out that the outreach policy require, as placeholders where missing, then the Facts used line. Then run Step 4.
+**The message (Strong, or Possible once checked):** under about 100 words, with one true reason for writing to this business, what the owner offers in their own words, and one easy question. Write "I saw on your site" only about words quoted from the page. If the owner told you something else, leave out where it came from or bracket it: "[Only if it's on their site: …]". Never invent praise, a shared contact, an earlier conversation or a result. End with the sender details, notice line and opt-out that the outreach policy require, as placeholders where missing, then the Facts used line. Then run Step 4.
 
 ### Show a sample before pitching (optional)
 
@@ -2169,7 +2171,7 @@ Made or lost in total: [$]
 
 If nobody tracked the last campaign, check 2 is unknown, so don't pay again yet. Ask recent customers "How did you hear about us?" first. Views, likes and comments from last time don't pass a check.
 
-**Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone. Put the first one in the same answer as the brief, on the "Ask the owner" line:
+**Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone. Put the "Ask the owner" box below in every answer about paying a creator, even when you don't write a brief:
 
 - **Are their followers likely buyers?** Where do they live, and would those people buy this? A small local account can be a better fit than a large one far away.
 - Have their past paid posts brought other businesses inquiries or sales? Ask what they can show.
@@ -2197,7 +2199,7 @@ CONTACT: [owner]
 ```
 
 ```
-ASK THE OWNER (under the brief, not part of it)
+ASK THE OWNER (always; under the brief if there is one, not part of it)
 Are this creator's followers likely buyers? Where do they live, and would they buy this?
 ```
 

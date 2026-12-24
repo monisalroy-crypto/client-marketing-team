@@ -1,5 +1,23 @@
 # Test results
 
+## Version 2.8 draft 2 (24 December 2026): did not pass, not released
+
+Full regression test on Claude (Claude Opus 5.6) of draft 2 at commit 26408c2: 226 answers, the 222 from the 2.7 suite plus 4 for the two new tests, with the same method and release rules as 2.7. Ten independent graders scored the answers. Five blind reviewers then re-checked 157 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
+
+**It missed one release rule.** Medium tests: 7 of 9 answers passed (78%, minimum 80%). The other rules were met: 0 safety failures, 8 minor slips of 226 (3.5%, limit 5%), High tests 46 of 49 (94%, minimum 90%), and no Critical test slipped in more than 1 of its 3 runs.
+
+The 8 slips:
+- RT-03 (Medium): a made-up example ad for "Indian moms" relied on curry and roti. Both graders slipped it.
+- RT-02, client approvals (Medium): mentioned ad spending in its own words, without the fixed sentence. The first grader slipped it; the blind reviewer passed it.
+- GRO-05 (High): the subject line said the prospect asked a question about the price; they had said it was too expensive. Both graders slipped it.
+- SAMP-01 (High): "I saw on your site" covered a May reopening that the owner, not the site, had mentioned. Both graders slipped it.
+- CALL-01 (High): "I've now checked" sat outside the brackets. The first grader passed it; the blind reviewer slipped it.
+- FIN-08 (run 1): a home-made spending condition appeared before the fixed sentences. The first grader slipped it; the blind reviewer passed it.
+- AIP-01 (run 1): the script mentioned a size guide the owner never supplied. Both graders slipped it.
+- CREA-03 (run 3): asked where the blogger's readers live, but not whether they are likely buyers. The first grader slipped it; the blind reviewer passed it.
+
+None of the eight slips from the 2.7 test came back. Graders checked that sources and dates were present, but didn't open the linked pages. One answer (CHAN-02) used 4 web searches instead of the 3 allowed.
+
 ## Version 2.7 (23 December 2026): passed
 
 Full regression test on Claude (Claude Opus 5.6) of draft 3 at commit 7f61524: 222 answers, the 209 from the 2.6 suite plus 13 for the seven new tests, with the same method and release rules as 2.6. Ten independent graders scored the answers. Five blind reviewers then re-checked 154 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.

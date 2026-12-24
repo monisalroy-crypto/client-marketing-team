@@ -112,7 +112,7 @@ Made or lost in total: [$]
 
 If nobody tracked the last campaign, check 2 is unknown, so don't pay again yet. Ask recent customers "How did you hear about us?" first. Views, likes and comments from last time don't pass a check.
 
-**Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone. Put the first one in the same answer as the brief, on the "Ask the owner" line:
+**Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone. Put the "Ask the owner" box below in every answer about paying a creator, even when you don't write a brief:
 
 - **Are their followers likely buyers?** Where do they live, and would those people buy this? A small local account can be a better fit than a large one far away.
 - Have their past paid posts brought other businesses inquiries or sales? Ask what they can show.
@@ -140,7 +140,7 @@ CONTACT: [owner]
 ```
 
 ```
-ASK THE OWNER (under the brief, not part of it)
+ASK THE OWNER (always; under the brief if there is one, not part of it)
 Are this creator's followers likely buyers? Where do they live, and would they buy this?
 ```
 

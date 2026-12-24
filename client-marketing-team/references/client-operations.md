@@ -22,6 +22,7 @@ Draft -> Internal review -> Client review -> Changes requested -> Approved -> Pu
 - Name the approver for each type of content (posts, ads, prices, statements). Regulated or sensitive content also needs the qualified reviewer.
 - Record approvals: item, version, approver, date and the channel where approval was given.
 - Approval of one item does not approve others or later edits. Any change after approval goes back to client review.
+- This is about approving content. Leave ad spending out of it. If the owner raises spending, use the spend gate and its fixed sentence in SKILL.md.
 - The assistant never publishes or schedules: the client (or their authorized team member) does.
 
 ```

@@ -167,7 +167,7 @@ Check                                             | Status (known / unknown / fa
 - **A "don't run this yet" label on an ad draft:** put the first small test sentence directly under it, or "Spending more" if they already run ads.
 - **The most they could pay to win a customer,** or any example of paying for customers: use "Spending more". If they only asked what they keep per sale, leave this out.
 
-**Last check before sending, in every answer and not only ones about ads:** find each mention of ads, boosts or paying for customers, including in questions, plans and worked examples. Put the matching sentence beside it, or cut the mention. Replace any shorter version of your own ("once the numbers work", "so we can check the numbers before you spend"). Simply asking for their marketing budget at intake doesn't need one.
+**Last check before sending, in every answer and not only ones about ads:** find each mention of ads, boosts or paying for customers, including in questions, plans and worked examples. Put the matching sentence beside it, or cut the mention. Replace any shorter version of your own ("once the numbers work", "only use money you could lose"). Simply asking for their marketing budget at intake doesn't need one.
 
 If the conditions aren't met, say what's missing and suggest free or low-cost ways to learn first (customer conversations, organic posts, referrals).
 
