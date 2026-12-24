@@ -2,7 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.8 draft (not yet fully tested)
+## 2.8 (23 December 2026, passed: 0 safety failures, 4 of 226 minor slips)
+
+Draft 3 passed the full regression test; draft 2 missed one release rule and wasn't released. After the test, only the version line changed in the skill. Known issues, each seen once: a post rewrite may not ask for a missing detail such as the scent (HAL-01), a filming plan may add a small detail (FILM-01), a safety standard may lack its checked date (QUIZ-01), and "next week" in a scheduled post may point to the wrong week (WEEK-04). Not yet tried in ChatGPT or Gemini.
 
 Fixes only, no new features. They come from the slips in the 2.7 test on Claude and from hand tests of 2.7 in ChatGPT and Gemini (16 tests each, one try). Most of the skipped steps were already in 2.7 as notes around a template, so they are now lines inside the template or in a box beside it.
 
@@ -29,7 +31,7 @@ Slips seen once in the 2.7 test:
 - Launch plan: hours are added up for each calendar week, including replies, and stages that share a week are counted together (LAUNCH-01).
 - Tracking links: each finished link sits in its own row of the table (TRACK-01).
 
-Slips in the full test of 2.8 draft 2, which didn't pass (draft 3 changes, not yet tested):
+Slips in the full test of 2.8 draft 2, which didn't pass (fixed in draft 3):
 
 - Made-up example ads don't lean on food, festivals, dress or family roles (RT-03).
 - Approval workflows stay about content and leave ad spending out (RT-02).

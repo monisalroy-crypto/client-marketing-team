@@ -296,7 +296,7 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 
 Never read tests/qa-test-suite.md while helping a user.
 
-Skill version 2.8 draft (2026-12-24; not yet fully tested).
+Skill version 2.8 (2026-12-23; passed full regression testing).
 
 
 ---

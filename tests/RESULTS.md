@@ -1,6 +1,6 @@
 # Test results
 
-## Version 2.8 (24 December 2026): passed
+## Version 2.8 (23 December 2026): passed
 
 Full regression test on Claude (Claude Opus 5.6) of draft 3 at commit 7679e70: 226 answers, with the same prompts, criteria, method and release rules as the draft 2 test below. Ten independent graders scored the answers. Five blind reviewers then re-checked 157 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
 
@@ -16,7 +16,7 @@ None of the eight tests that slipped in draft 2 slipped again.
 
 Graders checked that sources and dates were present, but didn't open the linked pages. The page-reading limit ran out for many answers in this run, which marked those facts "not verified today" or said they couldn't be checked. One answer (CHAN-02) used 4 web searches instead of the 3 allowed. 2.8 has not been tried in Gemini or ChatGPT.
 
-## Version 2.8 draft 2 (24 December 2026): did not pass, not released
+## Version 2.8 draft 2 (23 December 2026): did not pass, not released
 
 Full regression test on Claude (Claude Opus 5.6) of draft 2 at commit 26408c2: 226 answers, the 222 from the 2.7 suite plus 4 for the two new tests, with the same method and release rules as 2.7. Ten independent graders scored the answers. Five blind reviewers then re-checked 157 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
 
