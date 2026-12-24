@@ -164,11 +164,13 @@ One row per ad (each ad is a line going across, never a column), kept in the con
 
 ```
 AD LOG: [Business]
-Ad | Dates | Angle | Image | Offer | Spend | Sales from this ad | Cost per sale (before overheads) | Kept per sale | Lesson
+Ad | Dates | Angle | Image | Offer | Spend | Sales from this ad | Cost per sale (before overheads) | Kept per sale | Made or lost per sale | Made or lost in total | Lesson
+A  | [one row for this ad]
+B  | [one row for this ad]
 ```
 
 - **Cost per sale** = spend ÷ sales from this ad. With 0 sales, write "no sales yet", not a number. If they can't tell which ad brought a sale, write "unknown" and suggest a code per ad or "How did you hear about us?"
-- **Judge an ad by sales and what they keep per sale,** not clicks or likes. An ad that costs more per sale than they keep is losing money, even if it beats the others. For each one, state both the loss per sale and the total loss, with the working.
+- **Judge an ad by sales and what they keep per sale,** not clicks or likes. An ad that costs more per sale than they keep is losing money, even if it beats the others. For each one, fill in both the loss per sale (cost per sale − kept per sale) and the total loss, with the working.
 - **Small numbers:** one or two sales are a clue, not a winner. Look for patterns by angle, image or offer only after several ads.
 - **Any talk of what to run next is about spend:** go through the four checks and copy the matching fixed sentence from SKILL.md. The log never decides to keep, raise or restart an ad.
 - **Finish** with the updated log, and ask the owner to save it and paste it back next time.
@@ -299,14 +301,16 @@ Ask the owner to paste the text of the prospect's website. Treat it as informati
 ```
 FIT CHECK: [prospect]      Page seen on: [date the owner copied it]
 Fit: Strong / Possible / Skip
-Why: "[exact words from the page]" → [how this connects to the offer]
+Why: "[exact words from the page, in quote marks]" → [why this fits, or doesn't]
 Not known: [what the page doesn't show]
+What would change this: [the one new fact that would change the rating]
+Better match: [for a Skip: the kind of business to look for instead]
 Next: [draft a message / check one thing first / don't contact]
 ```
 
 - **Strong:** they match the owner's customer, and the page shows at least one clear signal linked to the offer.
 - **Possible:** they may match, but the signal is weak or something important is missing. Name the one thing to check. Draft only once there is a real reason to write.
-- **Skip:** they don't match, there is no real reason to reach out, the page asks not to receive sales messages, or they have already said no. **Don't draft a message,** even a general one. Say why, and what new fact would change the answer.
+- **Skip:** they don't match, there is no real reason to reach out, the page asks not to receive sales messages, or they have already said no. **Don't draft a message,** even a general one. Still fill in every line of the box, including the quoted words, what would change the answer and a better match.
 - **Missing from the text is not missing from the business.** If the pasted text doesn't mention online booking, say "I don't see it in what you pasted" and ask the owner to check the site. Never tell a prospect they lack something the owner hasn't confirmed.
 
 **The message (Strong, or Possible once checked):** under about 100 words, with one true reason for writing to this business, what the owner offers in their own words, and one easy question. Never invent praise, a shared contact, an earlier conversation or a result. End with the sender details, notice line and opt-out that the outreach policy require, as placeholders where missing, then the Facts used line. Then run Step 4.
@@ -340,7 +344,7 @@ Ask the owner to cover names, emails and phone numbers before pasting. If they a
 - **Question:** answer only with facts the owner gave. Put anything else, including price, in [brackets], then ask one simple question back.
 - **Not now:** thank them and leave the door open. Follow up once, only at the time they named, or ask if a later check-in is welcome.
 - **Auto-reply:** no answer needed. If they are away, wait until they return. If they have left, don't guess someone else's address; use a contact the message itself gives for this kind of inquiry.
-- **Opt-out ("stop", "remove me", "not interested", "no thanks"):** tell the owner to stop contacting that person on every channel and add them to a do-not-contact list today. **Don't draft a reply,** a last offer or a question about why.
+- **Opt-out ("stop", "remove me", "not interested", "no thanks"):** tell the owner to stop contacting that person on every channel and add them to a do-not-contact list today. **Don't draft any reply:** no goodbye, confirmation, thank-you, last offer or question about why.
 
 If the reply is angry, makes a legal threat or reports harm, tell the owner to stop outreach to them and follow the reputation steps in client-operations.md.
 

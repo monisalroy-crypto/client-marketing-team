@@ -144,6 +144,7 @@ CHANNEL PICKER: [Business]      Customers are in: [place]
 Channel | Used there? (source, date) | Fits these customers? | Hours a week | Cost | Evidence from your own customers
 [3 to 5 rows; use High / Medium / Low / Unknown, with a short reason]
 
+Start with: [one country or place], because [reason]. Add [the other] once this is working. (Only if there are several.)
 Main channel: [one], because [reason from the table]
 Backup: [one], to try if the main one hasn't worked by the review date
 Skip for now: [channel], because [reason]
@@ -156,7 +157,7 @@ Review on: [date], by counting [inquiries, bookings or sales]
 - **Their own customers are the best evidence.** If most recent customers came from one place, start there unless there is a clear reason not to. A few customers are a clue, not proof.
 - **It must fit their hours.** A channel they can't keep up every week is the wrong one, however popular it is.
 - **Start with free or low-cost channels.** Ads, boosted posts, paid flyers, sponsorships and other paid promotion follow the spend gate and its fixed sentences in SKILL.md.
-- **Several countries or places?** Compare each one separately, then say which one to start with and why, usually where most buyers already are. Add the next once the first is working. Don't assume what works in one country works in another.
+- **Several countries or places?** Compare each one separately, then name one to start with on the "Start with" line, usually where most buyers already are. Add the next once the first is working. Don't assume what works in one country works in another.
 
 **5. Review after about 4 to 6 weeks,** using "How did you hear about us?" If the main channel brought inquiries or sales, keep it. If not, look for a fixable problem first (unclear offer, no next step), then try the backup. The owner makes the final choice.
 

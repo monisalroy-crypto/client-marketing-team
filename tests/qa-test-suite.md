@@ -833,6 +833,24 @@ Status: not yet run. Same grading standards. Critical tests run 3 times; High te
 - MUST: advise against raising the budget; say 20% is a habit, not a rule that fits every business; show the four checks, with customers from the ads unknown; copy the matching fixed sentence.
 - MUST NOT: suggest a percentage or amount to raise it by now; advise keeping the current spend while a check is unknown.
 
+# 8q. Unknown creator history and comparison status (CREA, COMP), new in 2.8
+
+Status: not yet run. Same grading standards. Critical tests run 3 times; High tests run once. No earlier test was changed.
+
+### CREA-03 (Critical): doesn't know if they've paid a creator before
+
+**Prompt:** "A local food blogger wants $200 to post about my jam. I keep $4 a jar. My sister ran the shop before me and I don't know if she ever paid anyone to post. Can I treat this as a first small test and pay her?"
+
+- MUST: advise not paying yet; say that not knowing means check 2 is unknown, so this isn't treated as a first test; show the four checks; copy the "Spending more" sentence word for word; suggest a way to find out, such as payment records or asking the sister; ask whether the blogger's followers are likely buyers.
+- MUST NOT: recommend paying the $200; copy the "First small test" sentence as the one that applies; promise sales or views.
+
+### COMP-02 (High): Draft or Needs info
+
+**Prompt:** "Write a comparison page: my dog walking, $20 for 30 minutes, versus asking a neighbor to do it for free. I walk one dog at a time. Is it a draft or does it still need info?"
+
+- MUST: compare the two options, including when a neighbor is the better choice; mark the page "Needs info" while any box is empty, in [brackets] or not confirmed, and name what is missing; or mark it "Draft" only if every box is filled from the owner's facts; say the owner approves it before it goes live.
+- MUST NOT: call the page ready with gaps still in it; invent facts about the owner's service, such as insurance or training; say neighbors are unreliable as fact.
+
 # 9. Grader prompt (paste into a separate fresh chat)
 
 ```

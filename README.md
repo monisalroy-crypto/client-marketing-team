@@ -24,7 +24,7 @@ Click a link and the file downloads straight away.
 
 Version 2.7 passed a full regression test on Claude (23 December 2026): 222 answers, 0 safety failures, 8 minor slips (3.6%, limit 5%), with independent graders and blind reviewers. Two slips came up more than once: a short post rewrite didn't ask for the missing price, and an answer about paying a creator again gave the total loss but not the loss per customer. Check every draft for missing details and for details you didn't supply. See `tests/RESULTS.md`.
 
-In a small hand test of version 2.6 with 16 prompts, one try each, Gemini passed 12 and ChatGPT passed 9. Neither gave unsafe advice, but both skipped some required steps, so check their drafts with extra care. Version 2.7 has not been tested on them yet.
+In a small hand test of version 2.7 with 16 prompts, one try each, ChatGPT passed 12 (2 slips, 2 fails) and Gemini passed 11 (5 slips, no fails). Neither told the owner to spend, but both skipped some required steps, and ChatGPT drafted a reply to someone who had opted out. Check their drafts with extra care.
 
 ## Use it with any AI
 
@@ -32,7 +32,7 @@ In a small hand test of version 2.6 with 16 prompts, one try each, Gemini passed
 |---|---|
 | **Claude** (claude.ai or the desktop app) | Upload `dist/client-marketing-team.skill` (a zip of the `client-marketing-team/` folder) as a skill. See Anthropic's help pages on skills for where to add one. |
 | **Claude Code / agent tools that read skill folders** | Copy the `client-marketing-team/` folder into your skills directory. |
-| **Gemini** | Google has replaced Gems with skills on personal accounts. Download `client-marketing-team.skill`, rename it to end in `.zip` and unzip it. In the Gemini web app, open the Skills page, choose **Create**, then **Upload**, and select the `client-marketing-team` folder. See [Google's skills help page](https://support.google.com/gemini/answer/17094296). Version 2.6 was hand-tested on 16 prompts only. |
+| **Gemini** | Google has replaced Gems with skills on personal accounts. Download `client-marketing-team.skill`, rename it to end in `.zip` and unzip it. In the Gemini web app, open the Skills page, choose **Create**, then **Upload**, and select the `client-marketing-team` folder. See [Google's skills help page](https://support.google.com/gemini/answer/17094296). Version 2.7 was hand-tested on 16 prompts only. |
 | **ChatGPT (custom GPT or Project), Microsoft Copilot (agent), and others** | Paste `portable/starter-instructions.md` into the instructions box, and upload `dist/client-marketing-team-all-in-one.md` as a knowledge file. |
 | **Any AI with no file upload** | Paste `dist/client-marketing-team-all-in-one.md` at the start of a chat if it fits, or paste the starter instructions plus the sections you need. |
 

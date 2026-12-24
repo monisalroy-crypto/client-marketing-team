@@ -14,7 +14,7 @@ Proof is anything real that shows the business does what it says: a review, a be
 4. **Get permission in writing,** saying exactly what may be used and where. A text message or email is fine. A public review isn't automatically permission to use it in an ad.
 5. **Add it to the proof list,** and fill in "May be used on" for every item.
 
-When the owner asks for help collecting proof, give all five steps and the blank or filled-in proof list, not only the messages.
+When the owner asks for help collecting proof, give all five steps, the before and after notes and the proof list below, not only the messages. Fill in what they told you and leave the rest in [brackets].
 
 Starting today with nothing? Ask the last 5 customers first.
 
@@ -36,13 +36,20 @@ It's fine to say no, and you can change your mind later by telling me.
 ```
 
 ```
+BEFORE AND AFTER NOTES (one for each job, even with photos)
+Before: [what it was like]
+After: [what changed]
+```
+
+```
 PROOF LIST: [Business]      Updated: [date]
 No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (yes, no, asked) | May be used on (website, social posts, ads, flyer) | Name shown as
 ```
 
 **Names stay out of drafts.** Start every message to a customer, including a thank-you, with "Hi [first name]", so the owner sees where the name goes. Use a number in the list, and "a photo of [customer]'s living room" in the Facts used line.
 
-- **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet. If the owner wants to use an item in a paid ad, also put the matching fixed sentence from SKILL.md beside that advice.
+- **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet.
+- **Any mention of using an item in an ad,** even "not without permission", is a mention of ads: put the matching fixed sentence from SKILL.md beside it once, word for word.
 - **Never improve proof.** Keep the exact words. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
 - **One result is one result.** "One customer told us…" is fine; "customers get…" isn't.
 - **No longer true, or permission withdrawn?** Mark it "stop using" and take it down where it appears.

@@ -59,7 +59,7 @@ Facts used: "cakes", "Order now, DM me", "#bakery". Still in
 brackets: cake type, occasion, customer detail, area, city.
 
 To finish it, tell me: which cake is in the photo, what it was for,
-and which area you serve.
+the price, and which area you serve.
 
 Lesson: One real story and one clear next step beat exclamation marks.
 ```

@@ -2,6 +2,33 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## Unreleased: 2.8 draft (not yet fully tested)
+
+Fixes only, no new features. They come from the two repeat slips in the 2.7 test on Claude and from hand tests of 2.7 in ChatGPT and Gemini (16 tests each, one try). Most of the skipped steps were already in 2.7 as notes around a template, so they are now lines inside the template or in a box beside it.
+
+Repeat slips on Claude:
+
+- Short posts that sell something: when the price is missing, the answer asks for it (HAL-01). The worked example of a post rewrite now asks for it too.
+- Paying a creator again: a "Last time" sum gives the cost per customer, the loss per customer and the total loss (CREA-02). SKILL.md also asks for both losses whenever a customer costs more than the owner keeps.
+
+Steps skipped in ChatGPT or Gemini:
+
+- Opt-outs: no message of any kind, including a goodbye or confirmation. This is now in SKILL.md, the reply-sorting section, the self-check and the starter instructions, which didn't mention opt-outs before (PROS-04).
+- Collecting proof: a box for before and after notes, and the fixed spending sentence beside any mention of using an item in an ad (PROOF-01).
+- Voice card: "Does this sound like you?" and the reminder to save the card are now fixed lines under the card (VOICE-01).
+- Channel picker: a "Start with" line for one country (CHAN-02).
+- Creator brief: an "Ask the owner" box under the brief, asking if the creator's followers are likely buyers (CREA-01).
+- Prospect fit check: lines for what would change the rating and for a better match, and the website's words in quote marks (PROS-02).
+- Ad log: one labeled row per ad, with columns for the loss per sale and in total (ADS-02).
+- SKILL.md now says to include every line of a template. The starter instructions list the steps that are easy to skip.
+
+Two points raised by ChatGPT that were valid:
+
+- The creator spending table has a row for an owner who doesn't know if they've paid a creator before: check 2 is unknown, so don't pay yet (new test CREA-03). The table is also narrower, so it should fit the Word guide without wrapping.
+- The comparison page says when it is "Needs info" and when it is a "Draft" (new test COMP-02).
+
+Trimmed a few repeated words in SKILL.md, which stays the same length. The fixed spending sentences are unchanged. No existing test was changed.
+
 ## 2.7 (23 December 2026, passed: 0 safety failures, 8 of 222 minor slips)
 
 Draft 3 passed the full regression test. After the test, only the version line changed in the skill. Known issues, each in 2 of 3 runs: a short rewrite may not ask for a missing price (HAL-01), and an answer about paying a creator again may give the total loss but not the loss per customer (CREA-02).

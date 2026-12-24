@@ -34,8 +34,14 @@ Not copied: [typos, claims that need proof, and "customer details" in those word
 Try-out line: [one new sentence in this voice, using only confirmed facts]
 ```
 
-4. **Ask "Does this sound like you?"** right under the card, even when you also write a post in the same answer. Fix what they correct, then mark it Confirmed by owner.
-5. **Reuse it.** In the same answer, ask them to save the card and paste it into each new chat, because you may not remember it. Follow it in every later draft for that business, and never use it for another client.
+4. **Put these two lines right under the card, every time,** even when you also write a post in the same answer:
+
+```
+Does this sound like you? Tell me what to change.
+Save this card and paste it into each new chat, because I may not remember it.
+```
+
+5. **Reuse it.** Fix what they correct, then mark it Confirmed by owner. Follow it in every later draft for that business, and never use it for another client.
 
 **The claim rules always win over the voice.** If the owner often writes "best in town", list it under Not copied and offer a true line with the same energy.
 
@@ -183,6 +189,7 @@ Next step: [one]
 Facts used: [...]. Still in brackets: [...].
 ```
 
+- **Status:** use **Needs info** while any box is empty, in [brackets] or not checked at its source. Use **Draft** only when every box is filled and has its source and date, or the owner's confirmation. A Draft still needs the owner's approval before it goes live.
 - **"Not listed on their site" isn't "they don't offer it".**
 - **Compare like with like:** same size, period and tax. If plans differ, say how.
 - **No insults, no guesses about quality,** and no words like "unlike them, we care". Don't quote their bad reviews.

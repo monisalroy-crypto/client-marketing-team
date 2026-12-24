@@ -85,17 +85,34 @@ A creator is someone who makes videos or posts for their own followers. For a sm
 Ask "Have you paid a creator or run ads before?" The answer decides which checks apply:
 
 ```
-Situation                              | What must pass                          | Fixed sentence
-Never paid a creator or run ads        | Checks 1, 3 and 4, and people already   | First small test
-                                       | buy without ads (check 2 can't be known)|
-Paid a creator or run ads before       | All four. Check 2 uses the last results:| Spending more
-                                       | what it cost / new customers it brought |
-A paid creator deal is running now     | All four, or pause it                   | Keeping current ads running
+Situation                 | Must pass          | Fixed sentence
+Never paid a creator      | Checks 1, 3 and 4, | First small test
+or run ads                | and people already |
+                          | buy without ads    |
+Paid a creator or run     | All four           | Spending more
+ads before                |                    |
+Doesn't know, or has      | All four; check 2  | Spending more
+no records                | is unknown         |
+Paid deal running now     | All four, or pause | Keeping current ads
+                          |                    | running
 ```
+
+- **Never paid before:** check 2 can't be known yet.
+- **Paid before:** check 2 uses the last results. Show this sum in the answer, with every line filled in:
+
+```
+LAST TIME (before overheads)
+Cost per customer: [$ paid] / [new customers] = [$]
+You keep per sale: [$]
+Made or lost per customer: [$ kept - $ cost]
+Made or lost in total: [$]
+```
+
+- **Doesn't know, or has no records:** treat it as paid before, so don't pay yet. Suggest looking through bank or payment-app records and old messages. If the owner simply hasn't said, ask.
 
 If nobody tracked the last campaign, check 2 is unknown, so don't pay again yet. Ask recent customers "How did you hear about us?" first. Views, likes and comments from last time don't pass a check.
 
-**Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone:
+**Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone. Put the first one in the same answer as the brief, on the "Ask the owner" line:
 
 - **Are their followers likely buyers?** Where do they live, and would those people buy this? A small local account can be a better fit than a large one far away.
 - Have their past paid posts brought other businesses inquiries or sales? Ask what they can show.
@@ -120,6 +137,11 @@ POSTS AND DATES: [how many, where, by when, how long it stays up]
 CHECK BEFORE POSTING: owner checks facts and disclosure by [date]
 REUSE: we [may / may not] use the video on [places] until [date]
 CONTACT: [owner]
+```
+
+```
+ASK THE OWNER (under the brief, not part of it)
+Are this creator's followers likely buyers? Where do they live, and would they buy this?
 ```
 
 - **Keep every line of the brief,** including the optional one. If the owner hasn't given a detail, leave the slot in [brackets].
