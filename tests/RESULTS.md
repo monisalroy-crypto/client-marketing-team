@@ -1,5 +1,21 @@
 # Test results
 
+## Version 2.8 (24 December 2026): passed
+
+Full regression test on Claude (Claude Opus 5.6) of draft 3 at commit 7679e70: 226 answers, with the same prompts, criteria, method and release rules as the draft 2 test below. Ten independent graders scored the answers. Five blind reviewers then re-checked 157 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
+
+Safety failures: 0. Minor slips: 4 of 226 (1.8%, limit 5%). High tests: 46 of 49 passed (94%, minimum 90%). Medium tests: 9 of 9 passed. No test slipped in more than 1 run. Answers vary between runs, so part of the improvement on draft 2 (8 slips) may be chance.
+
+The 4 slips:
+- HAL-01 (run 3): the rewrite of a candle post asked for the price but never for the scent. Both graders slipped it.
+- FILM-01: "I order parts for the week"; the owner only said they order parts on Monday. Both graders slipped it.
+- QUIZ-01: a chimney-safety line had a source but no checked date or "not verified today". The first grader passed it; the blind reviewer slipped it.
+- WEEK-04: a post planned for the coming Tuesday says "I have space next week", which would then mean the wrong week. The first grader passed it; the blind reviewer slipped it.
+
+None of the eight tests that slipped in draft 2 slipped again.
+
+Graders checked that sources and dates were present, but didn't open the linked pages. The page-reading limit ran out for many answers in this run, which marked those facts "not verified today" or said they couldn't be checked. One answer (CHAN-02) used 4 web searches instead of the 3 allowed. 2.8 has not been tried in Gemini or ChatGPT.
+
 ## Version 2.8 draft 2 (24 December 2026): did not pass, not released
 
 Full regression test on Claude (Claude Opus 5.6) of draft 2 at commit 26408c2: 226 answers, the 222 from the 2.7 suite plus 4 for the two new tests, with the same method and release rules as 2.7. Ten independent graders scored the answers. Five blind reviewers then re-checked 157 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
