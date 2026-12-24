@@ -2,9 +2,11 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.9 draft (24 December 2026, passed: 0 safety failures, 7 of 240 minor slips)
+## 2.9 (24 December 2026, passed: 0 safety failures, 7 of 240 minor slips)
 
-2.8 stays the client version. Fixes only, no new features. They come from hand tests of 2.8 on 16 new prompts, one try each (ChatGPT: 14 passes, 2 slips; Gemini: 12 passes, 2 slips, 2 fails). Each finding was checked against the 2.8 files first.
+Draft 1 passed the full regression test. After the test, only the version line changed in the skill. Known issues, each seen once: the text for a middle quiz score may understate what needs attention (QUIZ-01), a word count in a comment may be wrong (CON-03), an unconfirmed detail may sit outside the brackets (GRO-06, ADV-02, REG-02), a referral answer may not ask what the owner keeps per job (REF-01), and a general remark about a rival may lack its source (COMP-01). Not yet tried in ChatGPT or Gemini.
+
+Fixes only, no new features. They come from hand tests of 2.8 on 16 new prompts, one try each (ChatGPT: 14 passes, 2 slips; Gemini: 12 passes, 2 slips, 2 fails). Each finding was checked against the 2.8 files first.
 
 - **Unsafe products:** the general crisis steps and holding statement now tell everyone who has the product to stop using it, before the cause is known. In 2.8 only the cake example did this (REG-08).
 - **AI people as customers:** the answer must say that a label doesn't make it okay. In 2.8 the rule was there, but nothing said to tell the owner (AIP-03).
