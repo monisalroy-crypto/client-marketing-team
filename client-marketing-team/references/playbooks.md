@@ -278,7 +278,7 @@ Check after each stage: inquiries [n], bookings or sales [n], questions asked [.
 3. **Explain** (weeks 1 to 2): one piece per real question or worry: how it works, who it is not for, what it costs and why. No questions yet? Ask the first buyers what nearly stopped them.
 4. **Keep it going** (weeks 3 to 6): real customers' words and photos with permission (see references/proof-replies-and-moments.md), a reminder for people who asked, and a review of the numbers. Mention a closing date only if it is real.
 
-- **Fit the hours.** Count the pieces, and cut until they fit. If time is short, keep stages 2 and 3.
+- **Fit the hours.** Add up the hours for each calendar week, including replies. When two stages share a week, count both. Cut pieces or move dates until every week fits. If time is short, keep stages 2 and 3.
 - **People who have bought stop getting launch messages** (stop rule, section 1 of growth-channels.md).
 - **Slow start?** Look for the leak (funnel diagnostic below) before making more posts. Don't invent urgency or a discount.
 - **Boosted posts, ads and paid creators** aren't part of this plan. If they come up, the spend gate and its fixed sentences in SKILL.md apply.

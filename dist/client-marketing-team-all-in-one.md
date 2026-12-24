@@ -583,7 +583,7 @@ Check after each stage: inquiries [n], bookings or sales [n], questions asked [.
 3. **Explain** (weeks 1 to 2): one piece per real question or worry: how it works, who it is not for, what it costs and why. No questions yet? Ask the first buyers what nearly stopped them.
 4. **Keep it going** (weeks 3 to 6): real customers' words and photos with permission (see references/proof-replies-and-moments.md), a reminder for people who asked, and a review of the numbers. Mention a closing date only if it is real.
 
-- **Fit the hours.** Count the pieces, and cut until they fit. If time is short, keep stages 2 and 3.
+- **Fit the hours.** Add up the hours for each calendar week, including replies. When two stages share a week, count both. Cut pieces or move dates until every week fits. If time is short, keep stages 2 and 3.
 - **People who have bought stop getting launch messages** (stop rule, section 1 of growth-channels.md).
 - **Slow start?** Look for the leak (funnel diagnostic below) before making more posts. Don't invent urgency or a discount.
 - **Boosted posts, ads and paid creators** aren't part of this plan. If they come up, the spend gate and its fixed sentences in SKILL.md apply.
@@ -1588,7 +1588,7 @@ Facts used: [...]. Still in brackets: [...].
 
 ## 3. Writing ads (after the spend gate)
 
-**Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials.
+**Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Don't explain the conditions again in your own words elsewhere ("the other three need to pass"): the table and that sentence already say it. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials.
 
 - **Start from one offer and one customer.**
 - **Start from customers' own words** when the owner has any (see below).
@@ -1664,7 +1664,7 @@ Rules to start from (reference snapshot: Dec 2026; recheck before relying on thi
 
 **Content pillars:** 3-4 topics the business can talk about every week, each tied to what customers care about. A common mix: helpful (answer a customer question), proof (a real result or customer, with permission), behind the scenes (how it is made or done), and offer (what to buy now and how).
 
-- **Calendar:** match it to the user's real weekly hours. A beginner plan is 2-3 posts a week on 1-2 platforms, batched in one sitting. Give a 4-week grid: date, platform, pillar, hook, format, call to action, status.
+- **Calendar:** match it to the user's real weekly hours. A beginner plan is 2-3 posts a week on 1-2 platforms, batched in one sitting. Name only products the owner named, also in hooks, questions and scripts: "bakery" doesn't mean they sell cake, so write [bake]. Give a 4-week grid: date, platform, pillar, hook, format, call to action, status.
 - **Update it weekly:** treat the 4 weeks as a plan, not a promise. After each weekly check-in (playbooks.md), adjust the next week using last week's calls and sales, not likes.
 - **Repurpose:** one idea becomes a short video, a carousel (template in video-creators-and-tracking.md) or photo post, and an email. To turn one finished piece into a blog post, newsletter and LinkedIn post, use section 9.
 **Short-video script (Reels, Shorts, TikTok where available):**
@@ -2223,7 +2223,7 @@ A tracking link is your normal web address with a short label on the end, so you
    - utm_medium = what kind of thing it is: `social`, `email`, `print`, `creator`
    - utm_campaign = what it is for: `spring-open-day`
    - utm_content = which version, only if needed: `video-1`
-3. **Fill in the link table** with finished links the owner can copy.
+3. **Fill in the link table.** Write each finished link in full in its own row of the "Finished link" column, never only "see above".
 
 ```
 LINK TABLE: [Business]      Page: [your page link]

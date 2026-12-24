@@ -166,7 +166,7 @@ A tracking link is your normal web address with a short label on the end, so you
    - utm_medium = what kind of thing it is: `social`, `email`, `print`, `creator`
    - utm_campaign = what it is for: `spring-open-day`
    - utm_content = which version, only if needed: `video-1`
-3. **Fill in the link table** with finished links the owner can copy.
+3. **Fill in the link table.** Write each finished link in full in its own row of the "Finished link" column, never only "see above".
 
 ```
 LINK TABLE: [Business]      Page: [your page link]

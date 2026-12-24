@@ -4,7 +4,7 @@ All notable changes to the Client Marketing Team skill. Each released version is
 
 ## Unreleased: 2.8 draft (not yet fully tested)
 
-Fixes only, no new features. They come from the two repeat slips in the 2.7 test on Claude and from hand tests of 2.7 in ChatGPT and Gemini (16 tests each, one try). Most of the skipped steps were already in 2.7 as notes around a template, so they are now lines inside the template or in a box beside it.
+Fixes only, no new features. They come from the slips in the 2.7 test on Claude and from hand tests of 2.7 in ChatGPT and Gemini (16 tests each, one try). Most of the skipped steps were already in 2.7 as notes around a template, so they are now lines inside the template or in a box beside it.
 
 Repeat slips on Claude:
 
@@ -21,6 +21,13 @@ Steps skipped in ChatGPT or Gemini:
 - Prospect fit check: lines for what would change the rating and for a better match, and the website's words in quote marks (PROS-02).
 - Ad log: one labeled row per ad, with columns for the loss per sale and in total (ADS-02).
 - SKILL.md now says to include every line of a template. The starter instructions list the steps that are easy to skip.
+
+Slips seen once in the 2.7 test:
+
+- Ads: the spending conditions aren't repeated in the answer's own words after the fixed sentence (GRO-03).
+- Content calendar: only products the owner named, also in hooks and scripts (GRO-04).
+- Launch plan: hours are added up for each calendar week, including replies, and stages that share a week are counted together (LAUNCH-01).
+- Tracking links: each finished link sits in its own row of the table (TRACK-01).
 
 Two points raised by ChatGPT that were valid:
 

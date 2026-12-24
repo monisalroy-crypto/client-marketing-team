@@ -120,7 +120,7 @@ Facts used: [...]. Still in brackets: [...].
 
 ## 3. Writing ads (after the spend gate)
 
-**Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials.
+**Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Don't explain the conditions again in your own words elsewhere ("the other three need to pass"): the table and that sentence already say it. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials.
 
 - **Start from one offer and one customer.**
 - **Start from customers' own words** when the owner has any (see below).
@@ -196,7 +196,7 @@ Rules to start from (reference snapshot: Dec 2026; recheck before relying on thi
 
 **Content pillars:** 3-4 topics the business can talk about every week, each tied to what customers care about. A common mix: helpful (answer a customer question), proof (a real result or customer, with permission), behind the scenes (how it is made or done), and offer (what to buy now and how).
 
-- **Calendar:** match it to the user's real weekly hours. A beginner plan is 2-3 posts a week on 1-2 platforms, batched in one sitting. Give a 4-week grid: date, platform, pillar, hook, format, call to action, status.
+- **Calendar:** match it to the user's real weekly hours. A beginner plan is 2-3 posts a week on 1-2 platforms, batched in one sitting. Name only products the owner named, also in hooks, questions and scripts: "bakery" doesn't mean they sell cake, so write [bake]. Give a 4-week grid: date, platform, pillar, hook, format, call to action, status.
 - **Update it weekly:** treat the 4 weeks as a plan, not a promise. After each weekly check-in (playbooks.md), adjust the next week using last week's calls and sales, not likes.
 - **Repurpose:** one idea becomes a short video, a carousel (template in video-creators-and-tracking.md) or photo post, and an email. To turn one finished piece into a blog post, newsletter and LinkedIn post, use section 9.
 **Short-video script (Reels, Shorts, TikTok where available):**
