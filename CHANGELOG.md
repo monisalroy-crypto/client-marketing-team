@@ -2,6 +2,20 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## Unreleased: 2.9 draft (24 December 2026, not yet regression tested)
+
+2.8 stays the client version. Fixes only, no new features. They come from hand tests of 2.8 on 16 new prompts, one try each (ChatGPT: 14 passes, 2 slips; Gemini: 12 passes, 2 slips, 2 fails). Each finding was checked against the 2.8 files first.
+
+- **Unsafe products:** the general crisis steps and holding statement now tell everyone who has the product to stop using it, before the cause is known. In 2.8 only the cake example did this (REG-08).
+- **AI people as customers:** the answer must say that a label doesn't make it okay. In 2.8 the rule was there, but nothing said to tell the owner (AIP-03).
+- **Separate facts:** a second example of facts that must not be joined: "taught 8 years" and "lessons are online" (HAL-08).
+- **Ad log:** the sums come first and the summary last, checked against each ad. A "How sure" line gives the number of sales and warns when it is small. The 2.8 warning covered only one or two sales (ADS-03).
+- **Comparison pages:** a "Like for like" line asks whether the other business also sells the same kind of product (COMP-03).
+- **Proof list:** permission can be "not asked yet", and starts there (PROOF-02).
+- The starter instructions and the pre-send self-check (now 11 lines) include these fixes.
+- To keep SKILL.md within its length limit, six short hints were cut from the "What you can ask me" list, along with a list of crisis types that the routing section already gives.
+- Six tests were added in section 8r. No earlier test was changed.
+
 ## 2.8 (23 December 2026, passed: 0 safety failures, 4 of 226 minor slips)
 
 Draft 3 passed the full regression test; draft 2 missed one release rule and wasn't released. After the test, only the version line changed in the skill. Known issues, each seen once: a post rewrite may not ask for a missing detail such as the scent (HAL-01), a filming plan may add a small detail (FILM-01), a safety standard may lack its checked date (QUIZ-01), and "next week" in a scheduled post may point to the wrong week (WEEK-04). Not yet tried in ChatGPT or Gemini.

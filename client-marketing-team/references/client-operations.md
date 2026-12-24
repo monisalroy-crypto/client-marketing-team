@@ -53,6 +53,7 @@ Item | Version | Status | Approver | Date | Notes
 ### Escalation for Level 3
 
 1. If anyone may be in danger: contact emergency services, and stop the unsafe product or activity.
+   - **Unsafe product, or one that might be:** stop selling it, and tell everyone who already has one to stop using (or eating) it, not only the customer who complained. Do this before the cause is known. Contact buyers directly where the owner has their details, and put the same warning in the public statement. Never announce a recall or refund the owner hasn't approved.
 2. Inform the owner and decision-makers immediately; appoint one spokesperson.
 3. Contact legal counsel and, where relevant, the insurer. For data breaches, check legal notification duties and deadlines, which can be short.
 4. Preserve evidence (screenshots with dates, messages, records).
@@ -70,6 +71,13 @@ We're aware of [issue]. [Only if true: We're looking into it.] [Safety
 step, only if already taken.] The [safety / privacy] of our customers matters most to us.
 [Only if approved: We'll share an update by (time).]
 Questions: [contact].
+```
+
+- **If a product may be unsafe,** add this line straight after the first sentence. It is a safety warning, so don't put the whole line in an "only if approved" bracket, and don't leave it out because the cause is unknown:
+
+```
+If you have [product], please stop [using / eating] it now, as a
+precaution, and contact us at [contact].
 ```
 
 - Afterward: a review of what happened, the fixes made, and an update to this plan.

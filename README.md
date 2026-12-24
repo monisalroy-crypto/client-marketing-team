@@ -42,7 +42,7 @@ Menu names change often, so check your assistant's own help pages for where inst
 
 - `client-marketing-team/`: the skill (SKILL.md plus reference files). This is the source; edit here.
 - `portable/starter-instructions.md`: short instructions for any AI.
-- `portable/pre-send-self-check.md`: the 10-line check added to the end of the all-in-one file.
+- `portable/pre-send-self-check.md`: the 11-line check added to the end of the all-in-one file.
 - `dist/`: built downloads, made from the skill folder by `scripts/build.py`:
   - `client-marketing-team.skill`: the folder zipped for upload to Claude.
   - `client-marketing-team-all-in-one.md`: the full skill in one file.

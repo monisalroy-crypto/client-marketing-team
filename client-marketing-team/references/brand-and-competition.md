@@ -174,10 +174,12 @@ A page that helps a buyer choose between the owner and one alternative. "Alterna
 
 1. **Ask:** which alternative do customers mention most, and what do they ask when choosing? Which facts about the owner's side are confirmed?
 2. **Check the other side at the source:** the competitor's own current pages. If you can't open them, ask the owner to paste the text with its link and the date they saw it. Never fill a box from memory, a rumor or an old review.
+   - **Look at everything they sell, not only what they're known for.** Do they also sell the same kind of product as the owner? A company known for flat-pack desks may sell assembled ones too. If they do, compare with that product, and don't call the product type a difference. If you couldn't check, say so and ask the owner to look.
 3. **Compare 4 to 6 things buyers care about,** including at least one where the other option is as good or better.
 
 ```
 COMPARISON PAGE: [Business] and [alternative]      Status: Draft / Needs info
+Like for like: our [product] and their [closest product]. Do they also sell [our kind of product]? [yes / not found on their site / not checked] [link, date]
 Short answer: Choose [alternative] if [...]. Choose us if [...].
 What matters | Us (confirmed by owner) | [Alternative] | Source and date
 [price for the same thing] | [...] | [... or "not listed on their site"] | [link, date]
@@ -191,7 +193,7 @@ Facts used: [...]. Still in brackets: [...].
 
 - **Status:** use **Needs info** while any box is empty, in [brackets] or not checked at its source. Use **Draft** only when every box is filled and has its source and date, or the owner's confirmation. A Draft still needs the owner's approval before it goes live.
 - **"Not listed on their site" isn't "they don't offer it".**
-- **Compare like with like:** same size, period and tax. If plans differ, say how.
+- **Compare like with like:** same kind of product, size, period and tax. If plans differ, say how. Leave out the "Like for like" line when the alternative isn't a business, such as doing it yourself.
 - **No insults, no guesses about quality,** and no words like "unlike them, we care". Don't quote their bad reviews.
 - **Don't use their logo or pictures.** Name them in plain text only.
 - **Recheck** every 3 months and whenever they change prices. Take down any row you can't confirm.

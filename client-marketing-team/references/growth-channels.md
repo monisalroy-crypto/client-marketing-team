@@ -167,11 +167,14 @@ AD LOG: [Business]
 Ad | Dates | Angle | Image | Offer | Spend | Sales from this ad | Cost per sale (before overheads) | Kept per sale | Made or lost per sale | Made or lost in total | Lesson
 A  | [one row for this ad]
 B  | [one row for this ad]
+In one line, written last: [Ad A made or lost $.. in total; Ad B made or lost $.. in total]
+How sure: [n] sales from A and [n] from B. [Small numbers: a clue, not proof. A few more sales could change this.]
 ```
 
 - **Cost per sale** = spend ÷ sales from this ad. With 0 sales, write "no sales yet", not a number. If they can't tell which ad brought a sale, write "unknown" and suggest a code per ad or "How did you hear about us?"
 - **Judge an ad by sales and what they keep per sale,** not clicks or likes. An ad that costs more per sale than they keep is losing money, even if it beats the others. For each one, fill in both the loss per sale (cost per sale − kept per sale) and the total loss, with the working.
-- **Small numbers:** one or two sales are a clue, not a winner. Look for patterns by angle, image or offer only after several ads.
+- **Sums first, headline last.** Work out every row before you sum up, and put the log above the summary. Then check the summary against each row: "neither ad makes money" is wrong if one of them does. When the ads differ, say so ad by ad.
+- **Small numbers:** give the number of sales for each ad on the "How sure" line, and keep the warning unless every ad has plenty of sales over several weeks. A handful of sales is a clue, not a winner, even when one ad is clearly ahead. Look for patterns by angle, image or offer only after several ads.
 - **Any talk of what to run next is about spend:** go through the four checks and copy the matching fixed sentence from SKILL.md. The log never decides to keep, raise or restart an ad.
 - **Finish** with the updated log, and ask the owner to save it and paste it back next time.
 
@@ -180,6 +183,7 @@ B  | [one row for this ad]
 These rules cover ads, videos, photos and posts made with AI tools.
 
 - **Never a customer.** An AI person must never look like a real customer, reviewer, employee or expert, or say they used the product ("I lost my back pain in a week"). A small "made with AI" label doesn't fix this. To use a real customer's words, show them as a text quote with that customer's permission, not spoken by an AI person who could be mistaken for them.
+- **Say it in the answer, not only to yourself.** Whenever the owner wants an AI person or picture shown as a customer, include this line, even if they never mention a label: "Adding an AI label wouldn't make this okay, because people would still think a real customer said it or bought from you."
 - **What is fine:** a clearly labeled AI presenter who explains the offer using only the owner's confirmed facts. The claim rules cover every word they say.
 - **Real people:** never copy a real person's face or voice without their written permission.
 - **Always suggest a real option too,** such as the owner on camera, the product being used, or hands only with a voice-over.

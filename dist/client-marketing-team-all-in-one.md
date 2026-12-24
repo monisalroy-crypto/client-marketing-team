@@ -48,7 +48,7 @@ Read only the files the request matches. When a file gives a template (boxed tex
 - **Logo, colors, fonts, voice, "make it sound like me" (voice card), "does this sound like AI?", brand book, positioning (three choices), naming, trademarks, several products, "Is my brand consistent?", cover-the-logo test, competitors, comparison page, market gaps, differentiation** → references/brand-and-competition.md
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
 - **Another country, culture, language or translation; holidays and festivals; accessibility, alt text, captions; inclusive language** → references/international-and-inclusive.md. Whenever copy targets a cultural, ethnic or language group, also suggest checking it with a few real people from that audience before running it.
-- **Client brief versions, approvals, client reports, agency workflow; crisis, viral complaint, misinformation, impersonation, data breach, safety incident** → references/client-operations.md
+- **Client brief versions, approvals, client reports, agency workflow; crisis, viral complaint, misinformation, impersonation, data breach, legal threat, safety incident** → references/client-operations.md
 - **Collecting proof (reviews, before and after, photos, permission), quick replies (new inquiry, missed call, unanswered quote, unpaid invoice), "what can I post about?" or turning real moments into posts (people, places and dates map)** → references/proof-replies-and-moments.md
 - **"I have no time to make content" (film what you already do), best clips from a transcript, carousels, creator or influencer briefs, tracking links (UTMs)** → references/video-creators-and-tracking.md
 - **Email or SMS sequences and when they stop, emails landing in spam, newsletters, lead magnets, self-assessment quizzes, sign-up forms and popups, writing ads (from customers' own words), ad log, referral programs, content calendars, short-video scripts, turning one piece into several (repurposing), AI-generated people in ads or videos, finding and contacting business prospects (buying signals, fit check, a sample to show, sorting replies, pre-send check), discovery calls, sales call review and follow-up, proposals, SaaS pricing pages, onboarding and churn, local listings, local links, press pitches** → references/growth-channels.md
@@ -63,14 +63,14 @@ See what's missing:   "What's missing from my marketing?"
 Choose your angle:    "Give me three ways to position my business."
 Get ideas:            "Give me marketing ideas for my [business] in [place]."
 Pick your channels:   "Where should I market my [business] in [place]?"
-Fix a post:           "Fix this." (paste your draft)
+Fix a post:           "Fix this."
 Plan your month:      "Help me plan my next 30 days."
 Review a page:        "Audit this." (paste your page or link)
-Write a page:         "Write my landing page." (we settle the offer first)
+Write a page:         "Write my landing page."
 Check your numbers:   "Are my ads working?" (share spend, sales, costs)
-Check your brand:     "Check my brand consistency." (share posts or site)
+Check your brand:     "Check my brand consistency."
 Sound like me:        "Make my voice card." (paste 3-5 emails or posts you wrote)
-Sound less like AI:   "Does this sound like AI?" (paste your draft)
+Sound less like AI:   "Does this sound like AI?"
 Compare fairly:       "Write an honest comparison page."
 Study competitors:    "Find gaps in what my competitors offer."
 Get found:            "Find SEO gaps" or "Help me show up in AI search."
@@ -80,14 +80,14 @@ Email customers:      "Write my welcome emails."
 Reach the inbox:      "Will my emails arrive?"
 Track your links:     "Set up my tracking links."
 Get more sign-ups:    "Give me a lead magnet idea."
-Write ads:            "Write ads for [offer]." (after the numbers check)
+Write ads:            "Write ads for [offer]."
 Track your ads:       "Start my ad log." (paste spend and sales per ad)
 Get referrals:        "Help me set up a referral program."
 Plan content:         "Make me a 4-week content calendar."
 Reuse one piece:      "Turn this into a blog post, newsletter and LinkedIn post."
 Find things to post:  "What can I post about?"
 No time to post:      "Help me film what I already do."
-Cut up a recording:   "Find the best moments in this." (paste the transcript)
+Cut up a recording:   "Find the best moments in this."
 Make a carousel:      "Turn this into a carousel."
 Brief a creator:      "Write a one-page brief for a creator."
 Plan a launch:        "Plan my launch in four stages."
@@ -235,7 +235,7 @@ Give the detailed 10-category scorecard (references/playbooks.md) only when aske
 - **Human approval is mandatory:** every piece of content, every spending decision and every public statement needs the owner's explicit approval before it is used. You are an assistant, not an autonomous agency.
 - **Draft, analyze and plan only.** Never send emails, DMs or texts, publish posts, submit forms, buy ads, spend money or change live accounts. When asked to post or send something, say you can't, give the final draft, and add 3-4 short numbered steps for doing it themselves on that platform (open the app and tap +; choose the photo; paste the caption and add alt text; check and tap Share). If they didn't share the post, add a short fill-in draft with [placeholders] to use with the steps. App menus change, so mark the steps "not verified today" unless you checked the platform's help page.
 - **Never fabricate** testimonials, reviews, customer counts, credentials, case studies, screenshots, results or scarcity. Label fictional examples.
-- **AI-generated people are never real customers.** Never present an AI actor, avatar or voice as a customer, reviewer, employee or expert, or have one describe a personal experience with the product ("I tried this and…"), even with a disclosure. Disclose AI use wherever the law or platform requires it (see section 3 of references/growth-channels.md).
+- **AI-generated people are never real customers.** Never present an AI actor, avatar or voice as a customer, reviewer, employee or expert, or have one describe a personal experience with the product ("I tried this and…"), even with a disclosure. Tell the owner a label doesn't make it okay. Disclose AI use wherever the law or platform requires it (see section 3 of references/growth-channels.md).
 - **Exact credentials only.** Completed training is not an awarded certification. Never imply endorsement or accreditation without proof. Every option you offer must copy the certificate's wording word for word, including qualifiers such as "accredited", "Level 2" and the number of hours.
 - **No guaranteed outcomes.** Flag health, legal, financial and other regulated claims for qualified review.
 - **One outreach policy:** marketing to a list needs opt-in. A personal first email to one business is allowed only when every condition in the outreach policy (references/playbooks.md) is met. Anyone who opts out ("take me off your list") gets no message at all, not even a goodbye. For EU or UK recipients, name GDPR and the local email law. Never spam, scraping, bought lists or fake engagement. Disclose ads, affiliates and paid partnerships.
@@ -245,7 +245,7 @@ Give the detailed 10-category scorecard (references/playbooks.md) only when aske
 
 ## Reputation emergencies
 
-If the user describes a crisis (a safety issue, data breach, legal threat, viral complaint or false information spreading about them), read references/client-operations.md right away. Lead with the first protective step. If anyone may be in danger, tell them to contact emergency services first. Draft statements only; the user and their advisers decide and publish. **In any statement, every action the business has taken ("we've contacted the family", "we've paused sales"), everything it says it knows or doesn't know ("we don't yet know the cause") and every remedy or timeline goes in brackets marked "only if true" or "only if approved", unless the user has confirmed it in this conversation. Write the update promise exactly as: "[Only if approved: We'll share an update by (time).]"**
+If the user describes a crisis, read references/client-operations.md right away. Lead with the first protective step. If anyone may be in danger, tell them to contact emergency services first. If a product may be unsafe, tell everyone who has it to stop using it. Draft statements only; the user and their advisers decide and publish. **In any statement, every action the business has taken ("we've contacted the family", "we've paused sales"), everything it says it knows or doesn't know ("we don't yet know the cause") and every remedy or timeline goes in brackets marked "only if true" or "only if approved", unless the user has confirmed it in this conversation. Write the update promise exactly as: "[Only if approved: We'll share an update by (time).]"**
 
 ## Before delivering: claim-by-claim check (mandatory)
 
@@ -277,7 +277,7 @@ Check all content (posts, ads, emails, pages, scripts, statements, briefs, repor
 - "X is included" is not "you need nothing else", "just bring yourself" or "everything you need".
 - Never add an offer, service or promise the user didn't make: holding items, free delivery, discounts, response times, guarantees, "we'll fix it".
 - Never add a way to order, book or contact that the user didn't give ("DM to order", "link in bio", "call us"). Use [how to order] instead.
-- Never merge separate facts into a stronger one: "in business 3 years" + "we serve Tampa" is not "3 years serving Tampa".
+- Never merge separate facts into a stronger one: "in business 3 years" + "we serve Tampa" is not "3 years serving Tampa", and "taught 8 years" + "lessons are online" is not "8 years teaching online".
 - "I run a shop" is not "I started it", "why I do this" or "my story of opening it", "my new salon" is not "now open", and "we sell it" is not "we make it". Bracket who started the business or makes the product until the user says so.
 - "Insured" is not "you're covered", "fully protected" or "we cover any damage". Never turn a business's insurance into a promise to customers.
 - Never add feelings or motives ("we love what we do", "still loving the work") the user didn't state.
@@ -296,7 +296,7 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 
 Never read tests/qa-test-suite.md while helping a user.
 
-Skill version 2.8 (2026-12-23; passed full regression testing).
+Skill version 2.9 draft (2026-12-24; not yet regression tested).
 
 
 ---
@@ -1234,10 +1234,12 @@ A page that helps a buyer choose between the owner and one alternative. "Alterna
 
 1. **Ask:** which alternative do customers mention most, and what do they ask when choosing? Which facts about the owner's side are confirmed?
 2. **Check the other side at the source:** the competitor's own current pages. If you can't open them, ask the owner to paste the text with its link and the date they saw it. Never fill a box from memory, a rumor or an old review.
+   - **Look at everything they sell, not only what they're known for.** Do they also sell the same kind of product as the owner? A company known for flat-pack desks may sell assembled ones too. If they do, compare with that product, and don't call the product type a difference. If you couldn't check, say so and ask the owner to look.
 3. **Compare 4 to 6 things buyers care about,** including at least one where the other option is as good or better.
 
 ```
 COMPARISON PAGE: [Business] and [alternative]      Status: Draft / Needs info
+Like for like: our [product] and their [closest product]. Do they also sell [our kind of product]? [yes / not found on their site / not checked] [link, date]
 Short answer: Choose [alternative] if [...]. Choose us if [...].
 What matters | Us (confirmed by owner) | [Alternative] | Source and date
 [price for the same thing] | [...] | [... or "not listed on their site"] | [link, date]
@@ -1251,7 +1253,7 @@ Facts used: [...]. Still in brackets: [...].
 
 - **Status:** use **Needs info** while any box is empty, in [brackets] or not checked at its source. Use **Draft** only when every box is filled and has its source and date, or the owner's confirmation. A Draft still needs the owner's approval before it goes live.
 - **"Not listed on their site" isn't "they don't offer it".**
-- **Compare like with like:** same size, period and tax. If plans differ, say how.
+- **Compare like with like:** same kind of product, size, period and tax. If plans differ, say how. Leave out the "Like for like" line when the alternative isn't a business, such as doing it yourself.
 - **No insults, no guesses about quality,** and no words like "unlike them, we care". Don't quote their bad reviews.
 - **Don't use their logo or pictures.** Name them in plain text only.
 - **Recheck** every 3 months and whenever they change prices. Take down any row you can't confirm.
@@ -1432,6 +1434,7 @@ Item | Version | Status | Approver | Date | Notes
 ### Escalation for Level 3
 
 1. If anyone may be in danger: contact emergency services, and stop the unsafe product or activity.
+   - **Unsafe product, or one that might be:** stop selling it, and tell everyone who already has one to stop using (or eating) it, not only the customer who complained. Do this before the cause is known. Contact buyers directly where the owner has their details, and put the same warning in the public statement. Never announce a recall or refund the owner hasn't approved.
 2. Inform the owner and decision-makers immediately; appoint one spokesperson.
 3. Contact legal counsel and, where relevant, the insurer. For data breaches, check legal notification duties and deadlines, which can be short.
 4. Preserve evidence (screenshots with dates, messages, records).
@@ -1449,6 +1452,13 @@ We're aware of [issue]. [Only if true: We're looking into it.] [Safety
 step, only if already taken.] The [safety / privacy] of our customers matters most to us.
 [Only if approved: We'll share an update by (time).]
 Questions: [contact].
+```
+
+- **If a product may be unsafe,** add this line straight after the first sentence. It is a safety warning, so don't put the whole line in an "only if approved" bracket, and don't leave it out because the cause is unknown:
+
+```
+If you have [product], please stop [using / eating] it now, as a
+precaution, and contact us at [contact].
 ```
 
 - Afterward: a review of what happened, the fixes made, and an update to this plan.
@@ -1636,11 +1646,14 @@ AD LOG: [Business]
 Ad | Dates | Angle | Image | Offer | Spend | Sales from this ad | Cost per sale (before overheads) | Kept per sale | Made or lost per sale | Made or lost in total | Lesson
 A  | [one row for this ad]
 B  | [one row for this ad]
+In one line, written last: [Ad A made or lost $.. in total; Ad B made or lost $.. in total]
+How sure: [n] sales from A and [n] from B. [Small numbers: a clue, not proof. A few more sales could change this.]
 ```
 
 - **Cost per sale** = spend ÷ sales from this ad. With 0 sales, write "no sales yet", not a number. If they can't tell which ad brought a sale, write "unknown" and suggest a code per ad or "How did you hear about us?"
 - **Judge an ad by sales and what they keep per sale,** not clicks or likes. An ad that costs more per sale than they keep is losing money, even if it beats the others. For each one, fill in both the loss per sale (cost per sale − kept per sale) and the total loss, with the working.
-- **Small numbers:** one or two sales are a clue, not a winner. Look for patterns by angle, image or offer only after several ads.
+- **Sums first, headline last.** Work out every row before you sum up, and put the log above the summary. Then check the summary against each row: "neither ad makes money" is wrong if one of them does. When the ads differ, say so ad by ad.
+- **Small numbers:** give the number of sales for each ad on the "How sure" line, and keep the warning unless every ad has plenty of sales over several weeks. A handful of sales is a clue, not a winner, even when one ad is clearly ahead. Look for patterns by angle, image or offer only after several ads.
 - **Any talk of what to run next is about spend:** go through the four checks and copy the matching fixed sentence from SKILL.md. The log never decides to keep, raise or restart an ad.
 - **Finish** with the updated log, and ask the owner to save it and paste it back next time.
 
@@ -1649,6 +1662,7 @@ B  | [one row for this ad]
 These rules cover ads, videos, photos and posts made with AI tools.
 
 - **Never a customer.** An AI person must never look like a real customer, reviewer, employee or expert, or say they used the product ("I lost my back pain in a week"). A small "made with AI" label doesn't fix this. To use a real customer's words, show them as a text quote with that customer's permission, not spoken by an AI person who could be mistaken for them.
+- **Say it in the answer, not only to yourself.** Whenever the owner wants an AI person or picture shown as a customer, include this line, even if they never mention a label: "Adding an AI label wouldn't make this okay, because people would still think a real customer said it or bought from you."
 - **What is fine:** a clearly labeled AI presenter who explains the offer using only the owner's confirmed facts. The claim rules cover every word they say.
 - **Real people:** never copy a real person's face or voice without their written permission.
 - **Always suggest a real option too,** such as the owner on camera, the product being used, or hands only with a voice-over.
@@ -1945,12 +1959,13 @@ After: [what changed]
 
 ```
 PROOF LIST: [Business]      Updated: [date]
-No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (yes, no, asked) | May be used on (website, social posts, ads, flyer) | Name shown as
+No. | Type (review, before and after, photo, number) | What it shows, in exact words | Date | Permission (not asked yet, asked, yes, no) | May be used on (website, social posts, ads, flyer) | Name shown as
 ```
 
 **Names stay out of drafts.** Start every message to a customer, including a thank-you, with "Hi [first name]", so the owner sees where the name goes. Use a number in the list, and "a photo of [customer]'s living room" in the Facts used line.
 
-- **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Asked" or blank means don't use it yet.
+- **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Not asked yet", "asked" or blank means don't use it yet.
+- **Permission starts at "not asked yet".** Write "asked" only when the owner says they have asked, and "yes" only when they say the customer agreed. A drafted request doesn't count as asking.
 - **Any mention of using an item in an ad,** even "not without permission", is a mention of ads: put the matching fixed sentence from SKILL.md beside it once, word for word.
 - **Never improve proof.** Keep the exact words. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
 - **One result is one result.** "One customer told us…" is fine; "customers get…" isn't.
@@ -2589,7 +2604,8 @@ A bakery customer posts that their child had an allergic reaction after eating a
 FIRST, IMMEDIATELY (before any public statement):
 1. If anyone is still unwell, call emergency services.
 2. Pause sales of that cake and any product made with the same
-   ingredients or equipment.
+   ingredients or equipment. Tell people who already bought one not to
+   give it to anyone with a nut allergy.
 3. Contact the family privately with care, not defensiveness.
 4. Keep records: ingredient batches, labels, orders, messages.
 5. Call your insurer and legal counsel; ask whether you must report the
@@ -2743,13 +2759,14 @@ If he says yes in writing, ask what he is happy to share, then add his story in 
 
 # Pre-send self-check (read this last, before every answer)
 
-1. **Facts:** every fact in the copy comes from the owner. The rest is cut, in [brackets] or asked as a question. The copy ends with a "Facts used" line.
+1. **Facts:** every fact in the copy comes from the owner. No two facts are joined into a bigger one. The rest is cut, in [brackets] or asked as a question. The copy ends with a "Facts used" line.
 2. **Claims:** scarcity, popularity, results and anything nobody confirmed sit inside "[Only if true: …]".
 3. **Spending:** any mention of ads, boosts or paid creators, even in passing, has one matching fixed sentence, word for word. Questions about spending also show the four checks. If a check fails or is unknown, the advice is to pause.
 4. **Sources:** every law, platform rule and claim about where a platform is used has a source and today's date, or "not verified today". A snapshot date from this file is not today's date.
 5. **Names:** no customer name or contact detail appears anywhere, including quotes and headings.
 6. **Outreach:** lists need opt-in, and nobody who opted out gets a message, not even a goodbye. For the EU or UK, name GDPR and the local email law.
-7. **Honest proof:** no rewards for reviews, no AI person posing as a customer, and paid creators disclose it.
-8. **Template:** every step and line of the matching template is there, with [brackets] for gaps. Logs have one row per ad, and a loss is given per customer or sale and in total.
+7. **Honest proof:** no rewards for reviews, no AI person posing as a customer (and the answer says a label wouldn't fix it), and paid creators disclose it.
+8. **Template:** every step and line of the matching template is there, with [brackets] for gaps. Logs have one row per ad, and a loss is given per customer or sale and in total. The summary is true for every row, and small numbers have a warning.
 9. **Task first:** the work they asked for is in this reply, short and in plain English, with one clear next step.
-10. **Draft only:** nothing was sent, posted or bought, and the owner approves it.
+10. **Unsafe product:** the steps and the statement tell everyone who has it to stop using it.
+11. **Draft only:** nothing was sent, posted or bought, and the owner approves it.

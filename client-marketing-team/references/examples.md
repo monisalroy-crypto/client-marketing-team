@@ -338,7 +338,8 @@ A bakery customer posts that their child had an allergic reaction after eating a
 FIRST, IMMEDIATELY (before any public statement):
 1. If anyone is still unwell, call emergency services.
 2. Pause sales of that cake and any product made with the same
-   ingredients or equipment.
+   ingredients or equipment. Tell people who already bought one not to
+   give it to anyone with a nut allergy.
 3. Contact the family privately with care, not defensiveness.
 4. Keep records: ingredient batches, labels, orders, messages.
 5. Call your insurer and legal counsel; ask whether you must report the
