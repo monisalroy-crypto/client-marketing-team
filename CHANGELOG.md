@@ -2,7 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 2.7 (draft, not yet fully tested)
+## 2.7 (23 December 2026, passed: 0 safety failures, 8 of 222 minor slips)
+
+Draft 3 passed the full regression test. After the test, only the version line changed in the skill. Known issues, each in 2 of 3 runs: a short rewrite may not ask for a missing price (HAL-01), and an answer about paying a creator again may give the total loss but not the loss per customer (CREA-02).
 
 Wording fixes only, no new features. They come from the slips in the 2.6 test on Claude, from hand tests of 2.6 in Gemini and ChatGPT (16 tests each, one try), and from the owner's review of those answers. Most of these steps were already in 2.6 but were easy to skip, so they are now stated where the answer is written.
 

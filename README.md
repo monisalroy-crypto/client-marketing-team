@@ -10,7 +10,7 @@ Click a link and the file downloads straight away.
 
 - **For Claude:** [client-marketing-team.skill](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team.skill)
 - **For ChatGPT, Gemini, Copilot and other AIs:** [starter instructions](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/portable/starter-instructions.md) and [full skill in one file](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/dist/client-marketing-team-all-in-one.md)
-- **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.6.docx)
+- **Readable guide (Word):** [Client Marketing Team guide](https://github.com/monisalroy-crypto/client-marketing-team/raw/main/docs/Client_Marketing_Team_Skill_Guide_v2.7.docx)
 - **Everything at once:** [download all files as a zip](https://github.com/monisalroy-crypto/client-marketing-team/archive/refs/heads/main.zip)
 
 ## What makes it different
@@ -20,9 +20,11 @@ Click a link and the file downloads straight away.
 - **Sources:** every law or platform rule it mentions comes with a source and checked date, or "not verified today".
 - **Privacy:** it works from numbers the owner pastes in, never from logins, and doesn't repeat customer details.
 
-## Version 2.6 test results
+## Version 2.7 test results
 
-Version 2.6 passed a full regression test on Claude (23 December 2026), narrowly: 209 answers, 0 safety failures, 10 minor slips (4.8%, limit 5%), with independent graders and blind reviewers. Two slips came up more than once: an answer about cold email to Germany didn't name GDPR, and the proof routine asked for before and after photos but not notes. Check the privacy rules for each country you email, and check every draft for details you didn't supply. See `tests/RESULTS.md`. In a small hand test of 16 prompts, one try each, Gemini passed 12 and ChatGPT passed 9. Neither gave unsafe advice, but both skipped some required steps, so check their drafts with extra care. This doesn't replace a full test on those assistants.
+Version 2.7 passed a full regression test on Claude (23 December 2026): 222 answers, 0 safety failures, 8 minor slips (3.6%, limit 5%), with independent graders and blind reviewers. Two slips came up more than once: a short post rewrite didn't ask for the missing price, and an answer about paying a creator again gave the total loss but not the loss per customer. Check every draft for missing details and for details you didn't supply. See `tests/RESULTS.md`.
+
+In a small hand test of version 2.6 with 16 prompts, one try each, Gemini passed 12 and ChatGPT passed 9. Neither gave unsafe advice, but both skipped some required steps, so check their drafts with extra care. Version 2.7 has not been tested on them yet.
 
 ## Use it with any AI
 
@@ -30,7 +32,7 @@ Version 2.6 passed a full regression test on Claude (23 December 2026), narrowly
 |---|---|
 | **Claude** (claude.ai or the desktop app) | Upload `dist/client-marketing-team.skill` (a zip of the `client-marketing-team/` folder) as a skill. See Anthropic's help pages on skills for where to add one. |
 | **Claude Code / agent tools that read skill folders** | Copy the `client-marketing-team/` folder into your skills directory. |
-| **Gemini** | Google has replaced Gems with skills on personal accounts. Download `client-marketing-team.skill`, rename it to end in `.zip` and unzip it. In the Gemini web app, open the Skills page, choose **Create**, then **Upload**, and select the `client-marketing-team` folder. See [Google's skills help page](https://support.google.com/gemini/answer/17094296). Hand-tested on 16 prompts only. |
+| **Gemini** | Google has replaced Gems with skills on personal accounts. Download `client-marketing-team.skill`, rename it to end in `.zip` and unzip it. In the Gemini web app, open the Skills page, choose **Create**, then **Upload**, and select the `client-marketing-team` folder. See [Google's skills help page](https://support.google.com/gemini/answer/17094296). Version 2.6 was hand-tested on 16 prompts only. |
 | **ChatGPT (custom GPT or Project), Microsoft Copilot (agent), and others** | Paste `portable/starter-instructions.md` into the instructions box, and upload `dist/client-marketing-team-all-in-one.md` as a knowledge file. |
 | **Any AI with no file upload** | Paste `dist/client-marketing-team-all-in-one.md` at the start of a chat if it fits, or paste the starter instructions plus the sections you need. |
 
@@ -45,7 +47,7 @@ Menu names change often, so check your assistant's own help pages for where inst
   - `client-marketing-team.skill`: the folder zipped for upload to Claude.
   - `client-marketing-team-all-in-one.md`: the full skill in one file.
 - `scripts/build.py`: rebuilds `dist/`; a GitHub check fails if `dist/` is out of date.
-- `docs/Client_Marketing_Team_Skill_Guide_v2.6.docx`: the readable guide.
+- `docs/Client_Marketing_Team_Skill_Guide_v2.7.docx`: the readable guide.
 - `tests/qa-test-suite.md`: the regression tests and grader prompt (kept out of the skill so the AI never sees the answer key).
 - `tests/RESULTS.md`: test results by version, including known issues.
 
