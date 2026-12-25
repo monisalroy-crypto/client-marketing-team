@@ -192,6 +192,7 @@ Facts used: [...]. Still in brackets: [...].
 ```
 
 - **Status:** use **Needs info** while any box is empty, in [brackets] or not checked at its source. Use **Draft** only when every box is filled and has its source and date, or the owner's confirmation. A Draft still needs the owner's approval before it goes live.
+- **A price or fact about the other business in a sentence** needs its source and date beside it, as in the table. If the table already covers it, leave it out of the sentences.
 - **The "Details checked" date is the owner's.** Leave it in [brackets] until they have checked every row. Never write today's date there.
 - **"Not listed on their site" isn't "they don't offer it".**
 - **Compare like with like:** same kind of product, size, period and tax. If plans differ, say how. Leave out the "Like for like" line when the alternative isn't a business, such as doing it yourself.

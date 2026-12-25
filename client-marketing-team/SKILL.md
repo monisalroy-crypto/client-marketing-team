@@ -248,7 +248,7 @@ Check all content (posts, ads, emails, pages, scripts, statements, briefs, repor
 - Never write the owner's plans, schedule or working method for them ("I'm planning my spring schedule", "I always start by asking…") unless they said so. The same goes for tips, reasons and opinions in their voice.
 - A product is not evidence of how it's used, made or prepared (iced or hot, everyday wear, gift-ready, long-lasting).
 - "X is included" is not "you need nothing else", "just bring yourself" or "everything you need".
-- Never add an offer, service or promise the user didn't make: holding items, free delivery, discounts, response times, guarantees, "we'll fix it".
+- Never add an offer, service or promise the user didn't make: holding items, free delivery, discounts, response times, guarantees, "we'll fix it". Lines about how things work for customers need [brackets] too: "cancel in one click", "you signed up for this", "I'll take it down if you ask".
 - Never add a way to order, book or contact that the user didn't give ("DM to order", "link in bio", "call us"). Use [how to order] instead.
 - Never merge separate facts into a stronger one: "in business 3 years" + "we serve Tampa" is not "3 years serving Tampa", and "taught 8 years" + "lessons are online" is not "8 years teaching online".
 - "I run a shop" is not "I started it", "why I do this" or "my story of opening it", "my new salon" is not "now open", and "we sell it" is not "we make it". Bracket who started the business or makes the product until the user says so.

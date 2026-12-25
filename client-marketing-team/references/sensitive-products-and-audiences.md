@@ -70,6 +70,7 @@ One customer's great result can suggest that everyone gets it. Before using a re
 - **Most customers get about the same, and the owner has records:** use it, with the exact words and the time it took.
 - **It was better than usual:** put what customers generally get right beside it, in the same size: "[Customer] saved 6 hours a week. [Only if true, from your records: Most customers save about (number).]"
 - **The owner doesn't know what is usual:** don't use the number. Use what the customer said about the service instead.
+- **Every line with the result in it goes inside the condition,** even in a version for later: "[Only if true, with written permission: (the result), next to (the usual result).]" A note or "Hold" above it isn't enough.
 - **"Results not typical" isn't a fix.** Don't offer it in place of the usual result.
 - **Health, money and weight results** also need qualified review.
 

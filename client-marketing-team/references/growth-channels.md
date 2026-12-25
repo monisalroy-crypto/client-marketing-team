@@ -12,6 +12,8 @@ Every section follows the core rules in SKILL.md: use only the user's facts, [pl
 - **Nurture (weekly or every two weeks):** one useful tip, answer or story per email, then one soft call to action.
 - **Win-back (for people who have not bought or opened in [period]):** a check-in, a reason to return the user actually offers, then a final "should we keep emailing you?" that removes non-responders.
 - **After purchase:** thank you and how to get the most from it, then a review request with no reward attached (see the review rules in SKILL.md), then a referral invitation if the user runs a disclosed referral program.
+**Why they're getting it:** write "You're getting this because [how they joined your list]". Past customers may never have signed up.
+
 **Each email:** one goal, a subject line under about 50 characters that says what is inside (no false urgency or fake "Re:"), short paragraphs, one link or button. Give 2 subject-line options to test. A line that needs a condition in the body needs it in the subject too: "[Only if true: A question I get asked]".
 
 **Stop rule (write one for every sequence).** Say when a person stops getting it, so nobody gets "book now" after they've booked. Put it at the top of the sequence, before email 1.
@@ -296,7 +298,7 @@ These rules can cover gyms, boxes, classes and software alike. The rules where t
 
 **A safe start anywhere:** show the price, how often it is charged and how to cancel before asking for payment; get a clear yes to renewing; send a reminder before a trial ends or a long plan renews; and let people cancel online in a few clicks if they joined online. A pause offer is fine, but it must never block the way out.
 
-**Cancel pages and messages:** what happens after someone cancels is the owner's fact, not yours. Bracket the whole promise, not only the date: "[Only if true: You have access until (date).]" and "[Only if true: You won't be charged again.]"
+**Cancel pages and messages:** what happens after someone cancels is the owner's fact, not yours. Bracket the whole promise, not only the date: "[Only if true: You have access until (date).]" and "[Only if true: You won't be charged again.]" The same goes for how cancelling works: "[Only if true: You can cancel here in one click.]"
 
 Rules to start from (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 

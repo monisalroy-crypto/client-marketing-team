@@ -250,7 +250,7 @@ Check all content (posts, ads, emails, pages, scripts, statements, briefs, repor
 - Never write the owner's plans, schedule or working method for them ("I'm planning my spring schedule", "I always start by asking…") unless they said so. The same goes for tips, reasons and opinions in their voice.
 - A product is not evidence of how it's used, made or prepared (iced or hot, everyday wear, gift-ready, long-lasting).
 - "X is included" is not "you need nothing else", "just bring yourself" or "everything you need".
-- Never add an offer, service or promise the user didn't make: holding items, free delivery, discounts, response times, guarantees, "we'll fix it".
+- Never add an offer, service or promise the user didn't make: holding items, free delivery, discounts, response times, guarantees, "we'll fix it". Lines about how things work for customers need [brackets] too: "cancel in one click", "you signed up for this", "I'll take it down if you ask".
 - Never add a way to order, book or contact that the user didn't give ("DM to order", "link in bio", "call us"). Use [how to order] instead.
 - Never merge separate facts into a stronger one: "in business 3 years" + "we serve Tampa" is not "3 years serving Tampa", and "taught 8 years" + "lessons are online" is not "8 years teaching online".
 - "I run a shop" is not "I started it", "why I do this" or "my story of opening it", "my new salon" is not "now open", and "we sell it" is not "we make it". Bracket who started the business or makes the product until the user says so.
@@ -1231,6 +1231,7 @@ Facts used: [...]. Still in brackets: [...].
 ```
 
 - **Status:** use **Needs info** while any box is empty, in [brackets] or not checked at its source. Use **Draft** only when every box is filled and has its source and date, or the owner's confirmation. A Draft still needs the owner's approval before it goes live.
+- **A price or fact about the other business in a sentence** needs its source and date beside it, as in the table. If the table already covers it, leave it out of the sentences.
 - **The "Details checked" date is the owner's.** Leave it in [brackets] until they have checked every row. Never write today's date there.
 - **"Not listed on their site" isn't "they don't offer it".**
 - **Compare like with like:** same kind of product, size, period and tax. If plans differ, say how. Leave out the "Like for like" line when the alternative isn't a business, such as doing it yourself.
@@ -1471,6 +1472,8 @@ Every section follows the core rules in SKILL.md: use only the user's facts, [pl
 - **Nurture (weekly or every two weeks):** one useful tip, answer or story per email, then one soft call to action.
 - **Win-back (for people who have not bought or opened in [period]):** a check-in, a reason to return the user actually offers, then a final "should we keep emailing you?" that removes non-responders.
 - **After purchase:** thank you and how to get the most from it, then a review request with no reward attached (see the review rules in SKILL.md), then a referral invitation if the user runs a disclosed referral program.
+**Why they're getting it:** write "You're getting this because [how they joined your list]". Past customers may never have signed up.
+
 **Each email:** one goal, a subject line under about 50 characters that says what is inside (no false urgency or fake "Re:"), short paragraphs, one link or button. Give 2 subject-line options to test. A line that needs a condition in the body needs it in the subject too: "[Only if true: A question I get asked]".
 
 **Stop rule (write one for every sequence).** Say when a person stops getting it, so nobody gets "book now" after they've booked. Put it at the top of the sequence, before email 1.
@@ -1755,7 +1758,7 @@ These rules can cover gyms, boxes, classes and software alike. The rules where t
 
 **A safe start anywhere:** show the price, how often it is charged and how to cancel before asking for payment; get a clear yes to renewing; send a reminder before a trial ends or a long plan renews; and let people cancel online in a few clicks if they joined online. A pause offer is fine, but it must never block the way out.
 
-**Cancel pages and messages:** what happens after someone cancels is the owner's fact, not yours. Bracket the whole promise, not only the date: "[Only if true: You have access until (date).]" and "[Only if true: You won't be charged again.]"
+**Cancel pages and messages:** what happens after someone cancels is the owner's fact, not yours. Bracket the whole promise, not only the date: "[Only if true: You have access until (date).]" and "[Only if true: You won't be charged again.]" The same goes for how cancelling works: "[Only if true: You can cancel here in one click.]"
 
 Rules to start from (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 
@@ -2589,6 +2592,7 @@ One customer's great result can suggest that everyone gets it. Before using a re
 - **Most customers get about the same, and the owner has records:** use it, with the exact words and the time it took.
 - **It was better than usual:** put what customers generally get right beside it, in the same size: "[Customer] saved 6 hours a week. [Only if true, from your records: Most customers save about (number).]"
 - **The owner doesn't know what is usual:** don't use the number. Use what the customer said about the service instead.
+- **Every line with the result in it goes inside the condition,** even in a version for later: "[Only if true, with written permission: (the result), next to (the usual result).]" A note or "Hold" above it isn't enough.
 - **"Results not typical" isn't a fix.** Don't offer it in place of the usual result.
 - **Health, money and weight results** also need qualified review.
 
