@@ -10,6 +10,7 @@ Show this when the owner asks for the full list. Otherwise pick 3 to 5 that fit 
 - **Website and search:** "Write my landing page." "Audit this." (paste your page or link) "Find SEO gaps." "Help me show up in AI search." "Help me get listed and pitch the local press."
 - **Email, sign-ups and ads:** "Write my welcome emails." "Will my emails arrive?" "Give me a lead magnet idea." "Make a quiz that helps people see if they need me." "Write ads for [offer]."
 - **Customers and reviews:** "Reply to this review." (cover the name) "Help me collect reviews and proof." "Make my quick replies." "Help me set up a referral program." "A complaint is spreading. Help me respond."
+- **Partners, loyalty, events and marketplaces:** "Help me team up with a local business." "Set up a loyalty card." "Should I pay affiliates?" "Plan my market stall." "Write my Etsy listing." "Write a press release."
 - **Selling to businesses:** "Is this business a good fit for me?" (paste their website text) "Check this outreach email." "What do I say to this?" (paste it, names covered) "Review my sales call." (paste notes, names removed)
 - **Launches and subscriptions:** "Plan my launch in four stages." "Fix my pricing page or onboarding."
 - **Other countries and access:** "Adapt this for [country/language]." "Make this accessible."

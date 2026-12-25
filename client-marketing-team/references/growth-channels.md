@@ -276,7 +276,7 @@ Agreed next step: [what and when, or none agreed]
 
 4. **Draft the follow-up:** what they want, an answer to their main worry, and the agreed next step. Use only prices, services and dates the owner confirmed. Something said on the call ("I can probably do it for less") isn't confirmed, so bracket it and ask.
 
-- **Three notes at most,** kind and specific. Start with the one most likely to help the next call, often a question they didn't ask.
+- **Three notes at most,** kind and specific. Each one, the third included, starts from their exact words in quote marks. If you can't quote it, leave that note out. Start with the one most likely to help the next call, often a question they didn't ask.
 - **If the customer asked not to be contacted again** ("take me off your list", "please don't call"), this comes before every other rule here: draft no message at all, not even a thank-you. Tell the owner to stop contacting them on every channel and add them to the do-not-contact list. If you can't tell whether they meant that, treat it as if they did.
 - **If they only said no to the offer,** give the notes but no follow-up that tries to change their mind. One short thank-you is enough.
 - **Don't guess** the customer's feelings, budget or motives.
@@ -289,7 +289,7 @@ Messages in this section go only to people who inquired or agreed to talk; the u
 - **Pricing page:** 2-3 plans at most, named for who each is for, with the main difference visible at a glance; one recommended plan; monthly price in plain numbers; a short FAQ (cancellation, billing, data). Only list features that exist today.
 - **Free trial, free plan, both or neither:** choose by the business case. A trial suits products whose value shows quickly; a free plan suits products that spread by use or have low running costs; both can work when the free plan is limited and the trial unlocks paid features. Check that the free usage is affordable (what each free user costs to serve), and set limits so users reach the first real result inside them.
 - **Onboarding (the first result fast):** define the "first win" (for a coaching platform: the first client booked or session logged). Welcome email on sign-up, an in-app checklist of 3-5 steps, a nudge email to anyone stuck after [day 2], and a personal check-in from the founder for early customers.
-- **Retention and churn:** track active use, not just sign-ups. Ask people who cancel one question ("What was the main reason?"). Offer a pause or downgrade before cancellation, and make cancelling easy: hidden or hard cancellation can break consumer-protection laws (see "Cancelling and renewing" below).
+- **Retention and churn:** any answer about people leaving also gives one or two tips for getting new customers started (Onboarding, above). Track active use, not just sign-ups. Ask people who cancel one question ("What was the main reason?"). Offer a pause or downgrade before cancellation, and make cancelling easy: hidden or hard cancellation can break consumer-protection laws (see "Cancelling and renewing" below).
 - **Numbers:** trial-to-paid rate, monthly churn (customers lost ÷ customers at the start of the month), and how long a customer takes to pay back what it cost to win them. Label each before or after overheads.
 
 ### Cancelling and renewing (any subscription or membership)
@@ -315,6 +315,7 @@ Name only the places the owner sells to. This is general information, so suggest
 - **Listings (for eligible businesses):** claim the Google Business Profile and the main maps and review sites for the country; use the exact same business name, address and phone everywhere; add real photos, hours and services; never create listings for addresses the business doesn't operate from.
 - **Industry and local directories:** only real ones customers use (chamber of commerce, trade associations, professional bodies, local business groups). Avoid paid "link packages" and directory farms.
 - **Earned local links:** sponsor or volunteer at a real local event, partner with complementary businesses (a guest post or a shared offer), offer a genuinely useful local resource (a guide or price list), get listed by suppliers or associations you belong to. Never buy links or join link schemes.
+- **Partners, events, press releases and wider PR:** use partners-loyalty-events-and-press.md.
 - **Simple press pitch:** whenever the user asks about links, local ranking or local visibility, include the press pitch draft below with placeholders, not just a mention of it. Find one local journalist or newsletter that covers the topic; a 5-sentence email with the newsworthy angle (a real event, milestone, local impact or useful data), why their readers care, one photo, and contact details. No exaggeration; facts the user gave only.
 
 ```
@@ -447,7 +448,7 @@ If they have little time, offer to start with the one piece that reaches their c
 
 ## 10. Referral program, step by step
 
-A referral program gives happy customers an easy way to send a friend. Start with the simplest version that could work.
+A referral program gives happy customers an easy way to send a friend. For rewarding repeat visits, or paying people who promote the business for a commission, use partners-loyalty-events-and-press.md. Start with the simplest version that could work.
 
 1. **Check they are ready.** Do some customers already come from friends? Can the owner take on more work? If no one recommends them yet, ask recent customers what would make them recommend the business, and fix that first.
 2. **Start by just asking.** A personal ask with no reward costs nothing. Ask every customer, not only happy ones, soon after the work is done.

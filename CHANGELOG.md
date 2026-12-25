@@ -2,6 +2,20 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## 3.1 (draft, not yet tested)
+
+Six additions, all in one new reference file, `partners-loyalty-events-and-press.md`. They come from an outside review; each point was checked against the 3.0 files first. Dated rules were read on 25 December 2026, most of them as stored copies of the official pages; sources marked secondary are not official.
+
+- **Local partners:** kinds of partner, a one-page partner plan and a first message. Customer lists are never swapped (PART-01, PART-02).
+- **Affiliate programs:** what is left after the commission, the four spending checks, and rules for affiliates with a clear "Paid link" disclosure (AFF-01).
+- **Loyalty programs:** what a full card keeps, how many extra visits cover the reward, and plain rules. No stamps for reviews (LOYAL-01).
+- **Events:** how many sales cover the costs, and a plan for before, during and after (EVENT-01).
+- **Marketplaces:** sums for one sale, a listing template, and rules on moving buyers off the marketplace and on reviews (MKT-01).
+- **Press and PR:** finding the news, a press release, podcast pitches, and paid articles labeled as ads. 3.0 had one local press pitch (PR-01).
+- **Fixes for 3.0 slips:** every coaching note quotes the call (CALL-01), and answers about churn include help for new customers (GRO-06). TikTok's block in India is noted for sellers too (CHAN-02).
+- To keep SKILL.md within its length limit, two general sentences were cut and two steps joined.
+- Seven tests were added in section 8u. No earlier test was changed.
+
 ## 3.0 (25 December 2026, passed: 0 safety failures, 5 of 273 minor slips)
 
 Draft 2 missed one release rule by one slip (14 of 273, limit 5%; 0 safety failures), so it wasn't released; see `tests/RESULTS.md`. Draft 3 added a fix for each of the 13 tests that slipped, and no new features. A small check of those 13 tests, 3 tries each, showed none of the first slips again but 6 different ones in 39 answers. Draft 4 fixes those. No test was changed.

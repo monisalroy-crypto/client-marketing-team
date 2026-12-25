@@ -14,7 +14,7 @@ SELF_CHECK = os.path.join(ROOT, "portable", "pre-send-self-check.md")
 REF_ORDER = ["playbooks", "idea-library", "advanced-growth", "brand-and-competition",
              "search-marketing", "international-and-inclusive", "client-operations",
              "growth-channels", "pricing-planning-and-reviews", "proof-replies-and-moments",
-             "video-creators-and-tracking", "sensitive-products-and-audiences", "examples", "prompt-list"]
+             "video-creators-and-tracking", "partners-loyalty-events-and-press", "sensitive-products-and-audiences", "examples", "prompt-list"]
 
 
 def build_skill_zip():
