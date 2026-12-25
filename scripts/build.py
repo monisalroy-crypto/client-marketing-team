@@ -13,8 +13,8 @@ DIST = os.path.join(ROOT, "dist")
 SELF_CHECK = os.path.join(ROOT, "portable", "pre-send-self-check.md")
 REF_ORDER = ["playbooks", "idea-library", "advanced-growth", "brand-and-competition",
              "search-marketing", "international-and-inclusive", "client-operations",
-             "growth-channels", "proof-replies-and-moments",
-             "video-creators-and-tracking", "examples"]
+             "growth-channels", "pricing-planning-and-reviews", "proof-replies-and-moments",
+             "video-creators-and-tracking", "examples", "prompt-list"]
 
 
 def build_skill_zip():

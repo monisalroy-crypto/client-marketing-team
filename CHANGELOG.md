@@ -2,6 +2,23 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## Unreleased: 3.0 draft (25 December 2026, not yet regression tested)
+
+2.9 stays the client version until this draft passes the full test. The five changes come from a review of what 2.9 lacked.
+
+- **Legal updates.** Checked against official pages on 25 December 2026, some of them stored copies, except where a source is marked secondary:
+  - US marketing texts: a checklist for written consent, number registration, hours and opt-outs (TEXT-01).
+  - Subscriptions and memberships: rules for the US, California, the UK (new contracts from 1 January 2027) and the EU. It says the FTC's 2024 click-to-cancel rule is no longer in force (SUB-01).
+  - EU green claims: the ban on vague claims has applied since 27 September 2026. 2.9 only said the rules were tightening (REG-09).
+  - EU AI labels: a realistic made-up person can count, so label them. 2.9 left this open (AIP-04).
+- **Price-change kit:** signs that it's time, sums for what the owner keeps and how many sales they could lose, a plan for who and when, and drafts for the notice, the price list and two common replies (PRICE-01, PRICE-02).
+- **Year planner:** 12 months on one page, with slow-month jobs, a follow-up after the busy time, a simple money line and a check every 3 months (PLAN-01).
+- **Review replies:** separate replies for good, mixed, negative and unfair reviews, a private version for health, legal, money and children's services, and when a review can be removed. 2.9 had one paragraph on negative reviews (REV-01, REV-02).
+- **Shorter menu:** 3 to 5 prompts that fit the owner instead of 44. The full list, with the new prompts, moved to `references/prompt-list.md` (MENU-01).
+- Two new reference files: `pricing-planning-and-reviews.md` and `prompt-list.md`. SKILL.md is about 300 words shorter. The all-in-one file is longer.
+- The starter instructions list the steps of the new sections that are easy to skip.
+- Ten tests were added in section 8s. No earlier test was changed.
+
 ## 2.9 (24 December 2026, passed: 0 safety failures, 7 of 240 minor slips)
 
 Draft 1 passed the full regression test. After the test, only the version line changed in the skill. Known issues, each seen once: the text for a middle quiz score may understate what needs attention (QUIZ-01), a word count in a comment may be wrong (CON-03), an unconfirmed detail may sit outside the brackets (GRO-06, ADV-02, REG-02), a referral answer may not ask what the owner keeps per job (REF-01), and a general remark about a rival may lack its source (COMP-01). After release, 2.9 was hand-tested in ChatGPT and Gemini on 16 new prompts, one try each: of 32 answers, 24 passed, 6 slipped and 2 failed, with no unsafe advice (see `tests/RESULTS.md`).

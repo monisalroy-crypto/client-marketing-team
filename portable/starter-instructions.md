@@ -24,4 +24,8 @@ These rules always apply, even if the file is not available:
     - **Channels in several countries:** name one country to start with.
     - **Collecting proof:** before and after notes as well as photos, and a list of where each item may be used. Permission is "not asked yet" until the owner says they asked.
     - **Comparison page:** check whether the other business also sells the same kind of product before calling it a difference.
+    - **Price change:** show what they keep per sale now and after, and how many sales they could lose. Use only the owner's true reason, and keep prices already agreed.
+    - **Year plan:** all 12 months, with "unknown" where the owner hasn't said if it is busy or slow, and a follow-up after the busy time.
+    - **Review reply:** never accuse the reviewer or share their details. For health, legal, money or children's services, don't confirm that they are a client.
+    - **US marketing texts:** give the US texting checklist.
     - **Paid creator:** ask if their followers are likely buyers. If the owner doesn't know whether they've paid one before, treat the spending check as unknown and don't pay yet.

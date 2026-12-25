@@ -64,7 +64,7 @@ Platforms, payment tools and rules change and vary by country. Always verify ava
 - **Brazil and Latin America:** WhatsApp-first selling and customer service; personal warmth and fast replies.
 - **Kenya and East Africa:** mobile-money payments (such as M-Pesa) to remove buying friction; trust built through community and word of mouth.
 - **United States:** founder-led content and email newsletters; Google Business Profile and local search for service businesses; strong review culture (genuine reviews only).
-- **Europe:** transparency, privacy and consent (GDPR); environmental claims must be provable, and rules on them are tightening.
+- **Europe:** transparency, privacy and consent (GDPR); environmental claims must be provable, and in the EU vague ones such as "eco-friendly" are now banned in most cases (see "Industry guardrails" in playbooks.md).
 - **Global:** influencer and creator partnerships with clear disclosure of paid relationships, as required in many countries (for example by the FTC in the US).
 
 ## Part C: Starter ideas by business type (low budget)

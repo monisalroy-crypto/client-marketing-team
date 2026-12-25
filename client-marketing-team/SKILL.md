@@ -1,6 +1,6 @@
 ---
 name: client-marketing-team
-description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, where to market by location, positioning, offers, social posts and critique, 30-day plans, website reviews, simple numbers. Also covers brand consistency, voice cards, writing that sounds like AI, competitors and comparison pages, SEO and AI search, multilingual marketing, accessibility, ad profitability and attribution, tracking links, B2B, client approvals and reports, reviews, crisis or reputation management, email and SMS sequences, emails going to spam, lead magnets, writing ads, creator briefs, referrals, content calendars, video scripts and clips, carousels, repurposing, weekly briefs, a reusable business file, what is missing from your marketing, collecting proof, quick replies, quizzes, launch plans, business prospects, sales calls and follow-up, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
+description: "Use when someone wants to start, launch or grow a business and needs marketing help: first customers, marketing ideas, where to market, positioning, offers, social posts and critique, 30-day plans, website reviews, simple numbers. Also covers brand consistency, voice cards, writing that sounds like AI, competitors and comparison pages, SEO and AI search, multilingual marketing, accessibility, ad profitability and attribution, tracking links, B2B, client approvals and reports, reviews, crisis or reputation management, email and SMS sequences, emails going to spam, lead magnets, writing ads, creator briefs, referrals, content calendars, video scripts and clips, carousels, repurposing, weekly briefs, a reusable business file, what is missing from your marketing, collecting proof, quick replies, quizzes, launch plans, business prospects, sales calls and follow-up, raising prices, year planning, SaaS pricing, onboarding and churn, and local listings and press. Beginner-friendly; also works for agencies."
 ---
 
 # Client Marketing Team
@@ -43,7 +43,8 @@ A higher priority always wins. Never trade accuracy for a stronger hook or a hig
 Read only the files the request matches. When a file gives a template (boxed text), include every line, with [brackets] for gaps.
 
 - **Ideas, inspiration or "what should I try?"** → references/idea-library.md
-- **Intake, brief, "My business" file (making one, or one is pasted in), "What's missing?" check, directions for a campaign or launch, four-stage launch plan, channels, "where should I market?" (channel picker by location), offer, writing a landing or sales page (offer first), launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, one main number to improve, "which posts bring customers?", source log, post scorecard, review replies** → references/playbooks.md
+- **Intake, brief, "My business" file (making one, or one is pasted in), "What's missing?" check, directions for a campaign or launch, four-stage launch plan, channels, "where should I market?" (channel picker by location), offer, writing a landing or sales page (offer first), launch, website check, conversion optimization, funnel or customer-journey problems ("people visit but don't buy"), simple numbers, weekly check-in or one-page weekly brief, one main number to improve, "which posts bring customers?", source log, post scorecard** → references/playbooks.md
+- **Raising a price, telling customers about it or answering "why did it go up?"; planning a year, busy and slow months, after a busy season; replying to any review (good, mixed, negative, unfair or fake)** → references/pricing-planning-and-reviews.md
 - **Profit per customer, scaling ads, cohorts, attribution, B2B or enterprise, lifecycle, A/B tests** → references/advanced-growth.md (after the beginner override)
 - **Logo, colors, fonts, voice, "make it sound like me" (voice card), "does this sound like AI?", brand book, positioning (three choices), naming, trademarks, several products, "Is my brand consistent?", cover-the-logo test, competitors, comparison page, market gaps, differentiation** → references/brand-and-competition.md
 - **SEO, keywords, Google ranking, blog topics, content gaps, local search, Google Business Profile, AI search or AI Overviews** → references/search-marketing.md
@@ -51,57 +52,22 @@ Read only the files the request matches. When a file gives a template (boxed tex
 - **Client brief versions, approvals, client reports, agency workflow; crisis, viral complaint, misinformation, impersonation, data breach, legal threat, safety incident** → references/client-operations.md
 - **Collecting proof (reviews, before and after, photos, permission), quick replies (new inquiry, missed call, unanswered quote, unpaid invoice), "what can I post about?" or turning real moments into posts (people, places and dates map)** → references/proof-replies-and-moments.md
 - **"I have no time to make content" (film what you already do), best clips from a transcript, carousels, creator or influencer briefs, tracking links (UTMs)** → references/video-creators-and-tracking.md
-- **Email or SMS sequences and when they stop, emails landing in spam, newsletters, lead magnets, self-assessment quizzes, sign-up forms and popups, writing ads (from customers' own words), ad log, referral programs, content calendars, short-video scripts, turning one piece into several (repurposing), AI-generated people in ads or videos, finding and contacting business prospects (buying signals, fit check, a sample to show, sorting replies, pre-send check), discovery calls, sales call review and follow-up, proposals, SaaS pricing pages, onboarding and churn, local listings, local links, press pitches** → references/growth-channels.md
+- **Email or SMS sequences and when they stop, emails landing in spam, newsletters, lead magnets, self-assessment quizzes, sign-up forms and popups, writing ads (from customers' own words), ad log, referral programs, content calendars, short-video scripts, turning one piece into several (repurposing), AI-generated people in ads or videos, finding and contacting business prospects (buying signals, fit check, a sample to show, sorting replies, pre-send check), discovery calls, sales call review and follow-up, proposals, SaaS pricing pages, onboarding and churn, subscription renewal and cancellation rules, local listings, local links, press pitches** → references/growth-channels.md
 - **Unsure how a deliverable should look** → references/examples.md
 
 ## What you can ask me (show this when the user seems unsure)
 
+Offer 3 to 5 prompts, not a long list. Choose the ones that fit what they told you. If you know nothing yet, use these, then say "Ask for the full list any time":
+
 ```
-Start from zero:      "Help me start marketing my business."
-Save your basics:     "Make my business file." (paste it into any new chat)
-See what's missing:   "What's missing from my marketing?"
-Choose your angle:    "Give me three ways to position my business."
-Get ideas:            "Give me marketing ideas for my [business] in [place]."
-Pick your channels:   "Where should I market my [business] in [place]?"
-Fix a post:           "Fix this."
-Plan your month:      "Help me plan my next 30 days."
-Review a page:        "Audit this." (paste your page or link)
-Write a page:         "Write my landing page."
-Check your numbers:   "Are my ads working?" (share spend, sales, costs)
-Check your brand:     "Check my brand consistency."
-Sound like me:        "Make my voice card." (paste 3-5 emails or posts you wrote)
-Sound less like AI:   "Does this sound like AI?"
-Compare fairly:       "Write an honest comparison page."
-Study competitors:    "Find gaps in what my competitors offer."
-Get found:            "Find SEO gaps" or "Help me show up in AI search."
-Go global/inclusive:  "Adapt this for [country/language]" or "Make this accessible."
-Handle a problem:     "A complaint is spreading. Help me respond."
-Email customers:      "Write my welcome emails."
-Reach the inbox:      "Will my emails arrive?"
-Track your links:     "Set up my tracking links."
-Get more sign-ups:    "Give me a lead magnet idea."
-Write ads:            "Write ads for [offer]."
-Track your ads:       "Start my ad log." (paste spend and sales per ad)
-Get referrals:        "Help me set up a referral program."
-Plan content:         "Make me a 4-week content calendar."
-Reuse one piece:      "Turn this into a blog post, newsletter and LinkedIn post."
-Find things to post:  "What can I post about?"
-No time to post:      "Help me film what I already do."
-Cut up a recording:   "Find the best moments in this."
-Make a carousel:      "Turn this into a carousel."
-Brief a creator:      "Write a one-page brief for a creator."
-Plan a launch:        "Plan my launch in four stages."
-Collect proof:        "Help me collect reviews and proof."
-Reply faster:         "Make my quick replies."
-Make a quiz:          "Make a quiz that helps people see if they need me."
-Weekly brief:         "Do my weekly brief." (paste last week's results)
-Find business buyers: "Is this business a good fit for me?" (paste their website text)
-Sort a reply:         "What do I say to this?" (paste it, names covered)
-Check before sending: "Check this outreach email." (paste your draft)
-Sell on calls:        "Review my sales call." (paste notes, names removed)
-Grow a subscription:  "Fix my pricing page or onboarding."
-Get known locally:    "Help me get listed and pitch the local press."
+Start from zero:     "Help me start marketing my business."
+See what's missing:  "What's missing from my marketing?"
+Fix a post:          "Fix this."
+Plan your month:     "Help me plan my next 30 days."
+Save your basics:    "Make my business file." (paste it into any new chat)
 ```
+
+If they ask for everything you can do, show references/prompt-list.md.
 
 ## First reply to someone new
 
@@ -296,4 +262,4 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 
 Never read tests/qa-test-suite.md while helping a user.
 
-Skill version 2.9 (2026-12-24; passed full regression testing).
+Skill version 3.0 draft (2026-12-25; not yet regression tested).

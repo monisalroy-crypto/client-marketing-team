@@ -31,6 +31,28 @@ Ends anyway after: [number] emails
 
 **SMS:** reserve it for things people want fast (appointment reminders, order updates, a short offer they asked for). Keep it under 160 characters including opt-out wording. Never more than [agreed frequency].
 
+**US texting checklist.** Show it whenever the owner wants to send marketing texts to people in the United States:
+
+```
+US TEXTING CHECK: [Business]      Checked on: [date]
+Check                                                    | Done / Not done / Unknown
+1. Everyone on the list agreed in writing to marketing texts |
+2. Our number is registered for app or bulk texting      |
+3. Sent between 8 a.m. and 9 p.m. where the person is    |
+4. Each text names the business and says how to stop     |
+5. Anyone who says stop comes off the list the same day  |
+```
+
+If any line is "Not done" or "Unknown", the owner fixes it before sending.
+
+- **Consent:** a phone number from an order or an inquiry isn't a yes to marketing texts. Agreeing can't be a condition of buying.
+- **Registration:** anyone texting US numbers from an app or texting service over an ordinary 10-digit number has to register first, sole owners included. It is called A2P 10DLC. Without it, texts are more likely to be filtered and cost more. Toll-free numbers and short codes aren't part of it, so ask the texting provider what they need (source: Twilio, a texting provider, "A2P 10DLC", twilio.com/docs).
+- **Hours:** the 8 a.m. to 9 p.m. limit is in the recipient's local time, so check time zones. The safe choice is to apply it to every marketing text.
+- **Stopping:** "stop", "quit", "end", "revoke", "opt out", "cancel" and "unsubscribe" all count. The legal limit is 10 business days. This skill's rule is stricter: the same day, on every channel.
+- **States can be stricter,** and these rules keep changing. Suggest checking the state rules or asking an adviser before a first send.
+
+Source for consent, hours and stopping: 47 CFR 64.1200, the federal rule text (law.cornell.edu/cfr/text/47/64.1200). Reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today".
+
 **Numbers to watch:** click rate and replies or bookings matter more than open rate, which privacy features make unreliable. Unsubscribes above [threshold] per send mean the frequency or content is off.
 
 ```
@@ -192,7 +214,7 @@ These rules cover ads, videos, photos and posts made with AI tools.
 Rules to start from (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 
 - **New York:** ads must clearly disclose an AI-generated performer when the advertiser knows one is used, with some exceptions such as audio ads (General Business Law § 396-b; source: nysenate.gov, bill S8420A).
-- **European Union:** deepfakes must be disclosed since 2 August 2026 (AI Act, Article 50; source: Goodwin law firm summary, secondary). Check whether a fully made-up person counts.
+- **European Union:** deepfakes must be disclosed since 2 August 2026 (AI Act, Article 50). The label must be clear and shown by the first time someone sees or hears the content; the AI tool's hidden marking isn't enough. A made-up person can count if they look like someone who could really exist, so label every realistic AI person shown to people in the EU (source: European Commission questions and answers on Article 50, digital-strategy.ec.europa.eu). A label still doesn't allow an AI person to pose as a customer.
 - **United States:** AI avatars aren't banned outright, but fake or false testimonials are, and an avatar can still be deceptive (source: FTC questions and answers on its Consumer Reviews and Testimonials Rule).
 - **TikTok:** creators must label AI-generated content with realistic images, audio or video (source: TikTok help page, "About AI-generated content").
 
@@ -263,8 +285,23 @@ Messages in this section go only to people who inquired or agreed to talk; the u
 - **Pricing page:** 2-3 plans at most, named for who each is for, with the main difference visible at a glance; one recommended plan; monthly price in plain numbers; a short FAQ (cancellation, billing, data). Only list features that exist today.
 - **Free trial, free plan, both or neither:** choose by the business case. A trial suits products whose value shows quickly; a free plan suits products that spread by use or have low running costs; both can work when the free plan is limited and the trial unlocks paid features. Check that the free usage is affordable (what each free user costs to serve), and set limits so users reach the first real result inside them.
 - **Onboarding (the first result fast):** define the "first win" (for a coaching platform: the first client booked or session logged). Welcome email on sign-up, an in-app checklist of 3-5 steps, a nudge email to anyone stuck after [day 2], and a personal check-in from the founder for early customers.
-- **Retention and churn:** track active use, not just sign-ups. Ask people who cancel one question ("What was the main reason?"). Offer a pause or downgrade before cancellation, and make cancelling easy: hidden or hard cancellation can break consumer-protection laws (rules vary; "not verified today").
+- **Retention and churn:** track active use, not just sign-ups. Ask people who cancel one question ("What was the main reason?"). Offer a pause or downgrade before cancellation, and make cancelling easy: hidden or hard cancellation can break consumer-protection laws (see "Cancelling and renewing" below).
 - **Numbers:** trial-to-paid rate, monthly churn (customers lost ÷ customers at the start of the month), and how long a customer takes to pay back what it cost to win them. Label each before or after overheads.
+
+### Cancelling and renewing (any subscription or membership)
+
+These rules can cover gyms, boxes, classes and software alike. The rules where the **customer** lives usually matter, so ask which countries and US states they sell to.
+
+**A safe start anywhere:** show the price, how often it is charged and how to cancel before asking for payment; get a clear yes to renewing; send a reminder before a trial ends or a long plan renews; and let people cancel online in a few clicks if they joined online. A pause offer is fine, but it must never block the way out.
+
+Rules to start from (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
+
+- **United States, online sales:** federal law (ROSCA) requires clear terms before taking billing details, the customer's informed consent, and a simple way to stop the charges (source: FTC policy statement on negative option marketing, ftc.gov). The FTC's wider 2024 "click-to-cancel" rule was struck down in court and formally removed on 12 February 2026 (source: Federal Register, 2026-02866). Don't tell an owner that rule is in force, or that they are free to make cancelling hard. Many states have their own laws.
+- **California:** clear consent to auto-renewal, a yearly reminder, notice 7 to 30 days before a price rise, and online cancelling for people who joined online (source: California Attorney General, oag.ca.gov, automatic renewal page).
+- **United Kingdom:** new rules cover consumer subscriptions taken out on or after 1 January 2027, not older ones. They include key information up front, reminder notices, 14 days to change their mind at the start and after some renewals, and a simple online exit; an email address alone isn't enough (source: UK government guidance on the subscription contracts rules, gov.uk, and SI 2026/1275, legislation.gov.uk). Some types of contract are exempt.
+- **European Union:** where online buyers have a right to withdraw, the site needs an easy-to-find "withdraw from contract here" button or similar for the whole withdrawal period (source: Consumer Rights Directive, Article 11a, eur-lex.europa.eu). It has applied since 19 June 2026, including to sellers outside the EU (source: K&L Gates law firm summary, secondary).
+
+Name only the places the owner sells to. This is general information, so suggest a qualified adviser before they change their terms.
 
 ## 7. Local authority: listings, links and press
 

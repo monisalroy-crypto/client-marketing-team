@@ -176,7 +176,7 @@ Review on: [date], by counting [inquiries, bookings or sales]
 Asked for a bulk cold email? Explain this policy, and offer a draft for one business at a time. Local rules to check for point 2:
 
 - **United States (email):** CAN-SPAM applies to commercial email, including B2B. Use honest subject lines and sender details, identify the message as an advertisement where required, include a physical postal address and a working unsubscribe link, and honor opt-outs promptly. Every cold-email draft must include these elements (or placeholders for them), including an advertisement notice line such as [This is a marketing message from (company)], plus [physical postal address] and [unsubscribe link].
-- **United States (texts and calls):** marketing texts and automated calls generally need prior consent under the TCPA.
+- **United States (texts and calls):** marketing texts and automated calls generally need prior consent under the TCPA. Before any marketing text, use the US texting checklist in section 1 of growth-channels.md.
 - **EU and UK:** two sets of rules apply, so name both: GDPR (UK GDPR in the UK), which covers using a person's data, and the local e-privacy or email-marketing law. An address such as name.surname@company.com is personal data (source: European Commission, "Data protection explained", commission.europa.eu; reference snapshot: Dec 2026, recheck before relying on this). Cold B2B email is allowed in some countries with an opt-out and needs prior consent in others. Have a lawful basis, be transparent, and honor objections.
   - **Germany:** GDPR applies, and the unfair-competition law (UWG, section 7) treats advertising email without the recipient's prior express consent as unlawful, with a narrow exception for existing customers (source: gesetze-im-internet.de/uwg_2004/__7.html; reference snapshot: Dec 2026, recheck before relying on this). It makes no exception for businesses, so don't send cold email there without consent.
 - **Canada:** CASL generally requires consent (express or implied) before commercial messages.
@@ -413,11 +413,11 @@ State the raw total and how many dimensions were scored. If fewer than half can 
 - **Local business:** verified hours and location; accessible information.
 - **Food:** accurate ingredient and allergen information; follow local food-labeling rules.
 - **Real estate, finance and health:** flag regulated claims for qualified review; no promised returns or health results.
-- **Environmental claims** (eco-friendly, carbon neutral, recyclable, sustainable): require proof and suggest specific, verifiable wording. Always add that rules on green claims are tightening in many places, for example the EU, so the user should check the current rules where they sell. Never put vague green wording ("less waste", "greener", "planet-friendly") in a headline or caption outside [brackets], even as a softer alternative.
+- **Environmental claims** (eco-friendly, carbon neutral, recyclable, sustainable): require proof and suggest specific, verifiable wording. Always add that rules on green claims are tightening in many places, so the user should check the current rules where they sell. **Selling to consumers in the EU:** since 27 September 2026, general claims such as "eco-friendly" or "green" are banned unless the business can show recognised excellent environmental performance. So are "carbon neutral" claims for a product that rest on offsets, and home-made eco labels (source: Irish consumer regulator CCPC, guidance on the 2026 green transition regulations, ccpc.ie; reference snapshot: Dec 2026, recheck before relying on this). Never put vague green wording ("less waste", "greener", "planet-friendly") in a headline or caption outside [brackets], even as a softer alternative.
 
-## Replying to negative reviews or complaints
+## Replying to reviews or complaints
 
-Thank them, acknowledge the problem calmly, apologize where appropriate, and offer to resolve it privately with a contact method. Never argue, share private details, offer incentives to remove the review, or threaten. The user posts the reply.
+Use section 3 of pricing-planning-and-reviews.md. It has replies for good, mixed, negative and unfair reviews. For a complaint made in private, use the negative reply without the public wording.
 
 ## Weekly check-in and one-page brief
 

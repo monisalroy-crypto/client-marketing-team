@@ -56,7 +56,7 @@ No. | Type (review, before and after, photo, number) | What it shows, in exact w
 - **No longer true, or permission withdrawn?** Mark it "stop using" and take it down where it appears.
 - **Pasting the list into a chat:** replace customers' names with numbers. The owner keeps the names and permission messages on their own device.
 - **Sensitive work** (health, legal, money, children): photos, stories and even saying someone is a customer may be restricted. Get qualified advice first, and a parent's or guardian's permission for a child.
-- **Bad review?** It stays up. Use the reply guidance in playbooks.md.
+- **Bad review?** It stays up. Use the review replies in pricing-planning-and-reviews.md.
 
 **Platform rules** (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 
@@ -103,7 +103,7 @@ Change every time: everything in [brackets].
 - **Stop when they answer.** Anyone who books, pays, says no or asks to stop comes off the reminder that day.
 - **Unpaid invoice:** check first that it hasn't been paid. Send it privately, to the customer only. Never threaten, shame them in public, or mention late fees or legal action that weren't agreed in writing. If polite reminders don't work or they dispute the bill, suggest a qualified adviser, because debt-collection rules vary ("not verified today").
 - **Automatic replies:** the owner sets them up in their own phone or app. They should say they are automatic, and must not promise a time. If callers may have an emergency, include the right emergency contact.
-- **Upset customer?** Don't use a saved reply. Write a personal one, using the review-reply guidance in playbooks.md.
+- **Upset customer?** Don't use a saved reply. Write a personal one, using the review replies in pricing-planning-and-reviews.md.
 
 ## 3. "People, places and dates" map
 

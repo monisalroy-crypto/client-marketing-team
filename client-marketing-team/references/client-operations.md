@@ -46,7 +46,7 @@ Item | Version | Status | Approver | Date | Notes
 
 ### Severity levels
 
-- **Level 1 (low):** an individual complaint or a negative review. Respond per the review-reply guidance in playbooks.md.
+- **Level 1 (low):** an individual complaint or a negative review. Respond per the review replies in pricing-planning-and-reviews.md.
 - **Level 2 (medium):** a complaint gaining traction, several similar complaints, or a factual error spreading. The owner leads a coordinated response within hours.
 - **Level 3 (high):** safety risks, injuries, data breaches, legal threats, discrimination or harassment allegations, regulator contact or major media attention. Escalate immediately.
 
