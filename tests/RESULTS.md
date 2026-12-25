@@ -17,7 +17,9 @@ The 7 slips:
 
 None of the four tests that slipped in 2.8 slipped for the same reason; QUIZ-01 slipped again for a different one. 2.8 had 4 slips in 226 answers. Answers vary between runs, so the difference may be chance.
 
-Graders checked that sources and dates were present, but didn't open the linked pages. 2.9 has not been tried in Gemini or ChatGPT.
+Graders checked that sources and dates were present, but didn't open the linked pages.
+
+After release, 2.9 was hand-tested in Gemini and ChatGPT (24 December 2026): 16 new prompts, one try each, graded once against checks written beforehand. This is not the full release test. Of the 32 answers, 24 passed, 6 slipped and 2 failed. One fail added a hashtag (#IndianSweets) the owner's facts didn't support; the other told an owner to pause ads although all four money checks passed. Neither assistant gave unsafe advice, and the six 2.9 fixes held in both. The prompts differ from the ones used for 2.8, so the scores can't be compared.
 
 ## Version 2.8 (23 December 2026): passed
 

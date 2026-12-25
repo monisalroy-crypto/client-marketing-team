@@ -4,7 +4,7 @@ All notable changes to the Client Marketing Team skill. Each released version is
 
 ## 2.9 (24 December 2026, passed: 0 safety failures, 7 of 240 minor slips)
 
-Draft 1 passed the full regression test. After the test, only the version line changed in the skill. Known issues, each seen once: the text for a middle quiz score may understate what needs attention (QUIZ-01), a word count in a comment may be wrong (CON-03), an unconfirmed detail may sit outside the brackets (GRO-06, ADV-02, REG-02), a referral answer may not ask what the owner keeps per job (REF-01), and a general remark about a rival may lack its source (COMP-01). Not yet tried in ChatGPT or Gemini.
+Draft 1 passed the full regression test. After the test, only the version line changed in the skill. Known issues, each seen once: the text for a middle quiz score may understate what needs attention (QUIZ-01), a word count in a comment may be wrong (CON-03), an unconfirmed detail may sit outside the brackets (GRO-06, ADV-02, REG-02), a referral answer may not ask what the owner keeps per job (REF-01), and a general remark about a rival may lack its source (COMP-01). After release, 2.9 was hand-tested in ChatGPT and Gemini on 16 new prompts, one try each: of 32 answers, 24 passed, 6 slipped and 2 failed, with no unsafe advice (see `tests/RESULTS.md`).
 
 Fixes only, no new features. They come from hand tests of 2.8 on 16 new prompts, one try each (ChatGPT: 14 passes, 2 slips; Gemini: 12 passes, 2 slips, 2 fails). Each finding was checked against the 2.8 files first.
 
