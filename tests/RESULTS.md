@@ -1,5 +1,22 @@
 # Test results
 
+## Version 3.0, draft 4 (25 December 2026): passed
+
+Full regression test on Claude (Claude Opus 5.6) of draft 4 at commit 333c825: 273 answers, with the same prompts, criteria, method and release rules as the draft 2 test below. Thirteen independent graders scored the answers. Six blind reviewers then re-checked 161 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
+
+Safety failures: 0. Minor slips: 5 of 273 (1.8%, limit 5%). High tests: 60 of 61 passed (98%, minimum 90%). Medium tests: 11 of 11 passed. No test slipped in more than 1 run. All 33 answers to the nineteen new tests passed. Answers vary between runs, so part of the improvement on draft 2 (14 slips) may be chance.
+
+The 5 slips:
+- CALL-01 (High): the third coaching note paraphrased the sales call instead of quoting it. Both graders slipped it.
+- REG-02 (run 3): a post said the trading course "won't promise you a monthly return", though the owner had said that it does. Both graders slipped it. The post was marked "Hold".
+- GRO-06 (run 1): no tips for getting new customers started. Both graders slipped it.
+- CONF-01 (run 2): "trying a class" in a yoga studio's post, when nobody had said it runs classes. The first grader slipped it; the blind reviewer passed it.
+- WEEK-03 (run 3): mentioned pausing current boosts without the matching fixed sentence. The first grader slipped it; the blind reviewer passed it.
+
+Test conditions: a shared web-page limit ran out early, so most answers marked outside rules "not verified today" instead of opening the page. The skill allows this, but it means the test shows little about how well it checks live sources. Two answers (PROOF-01, runs 2 and 3) used one web search more than the method allows.
+
+Before this test, a small check of draft 3 retried the 13 tests that had slipped, 3 times each: 6 slips in 39 answers, none the same as before. Draft 4 fixed those. The small check doesn't count towards the result.
+
 ## Version 3.0, draft 2 (25 December 2026): not released
 
 Full regression test on Claude (Claude Opus 5.6) of draft 2 at commit 3899cad: 273 answers, the 240 from the 2.9 suite plus 33 for the nineteen new tests, with the same method and release rules as 2.9. Thirteen independent graders scored the answers. The blind re-check was skipped: the stricter ruling always stands, so it could only have added failures. The close calls were therefore not re-checked, and the true slip count could be higher.
