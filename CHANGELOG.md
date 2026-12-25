@@ -4,7 +4,7 @@ All notable changes to the Client Marketing Team skill. Each released version is
 
 ## Unreleased: 3.0 draft (25 December 2026, not yet regression tested)
 
-2.9 stays the client version until this draft passes the full test. The five changes come from a review of what 2.9 lacked.
+2.9 stays the client version until this draft passes the full test. The first five changes come from a review of what 2.9 lacked. The rest come from two outside reviews of the first draft; each point was checked against the files first. 3.0 is now closed to new ideas.
 
 - **Legal updates.** Checked against official pages on 25 December 2026, some of them stored copies, except where a source is marked secondary:
   - US marketing texts: a checklist for written consent, number registration, hours and opt-outs (TEXT-01).
@@ -15,9 +15,18 @@ All notable changes to the Client Marketing Team skill. Each released version is
 - **Year planner:** 12 months on one page, with slow-month jobs, a follow-up after the busy time, a simple money line and a check every 3 months (PLAN-01).
 - **Review replies:** separate replies for good, mixed, negative and unfair reviews, a private version for health, legal, money and children's services, and when a review can be removed. 2.9 had one paragraph on negative reviews (REV-01, REV-02).
 - **Shorter menu:** 3 to 5 prompts that fit the owner instead of 44. The full list, with the new prompts, moved to `references/prompt-list.md` (MENU-01).
-- Two new reference files: `pricing-planning-and-reviews.md` and `prompt-list.md`. SKILL.md is about 300 words shorter. The all-in-one file is longer.
+- **Sensitive products:** a six-line check for alcohol, gambling, vaping, cannabis, supplements, crypto, credit and other regulated products. Drafts are held until the owner has checked licenses, law and platform rules (SENS-01).
+- **Children:** copy is written to parents, with no direct appeals to children and no collecting their details (KIDS-01).
+- **Ad targeting:** no targeting by sensitive traits or distress, and care with uploaded and lookalike audiences. 2.9 covered protected traits only in the international section (TARG-01).
+- **Customer results:** what to do when a result is better than usual, and why "results not typical" doesn't fix it (TYP-01).
+- **Other people's work:** slogans, ads, images and music (COPY-01).
+- **Country first:** ask where the customers are before relying on a law (CTRY-01).
+- **Old copies:** the version and a "check for a newer copy after" date are at the top of the all-in-one file. `CONTRIBUTING.md` says who rechecks dated rules (OLD-01).
+- **Two rules for hard moments:** which rule wins when two clash, and what to do when an owner keeps insisting (CLASH-01, PUSH-01).
+- **Review replies say sorry for the experience,** and name a fault only once the owner confirms it.
+- Three new reference files: `pricing-planning-and-reviews.md`, `sensitive-products-and-audiences.md` and `prompt-list.md`. The all-in-one file is longer.
 - The starter instructions list the steps of the new sections that are easy to skip.
-- Ten tests were added in section 8s. No earlier test was changed.
+- Nineteen tests were added in sections 8s and 8t. No earlier released test was changed.
 
 ## 2.9 (24 December 2026, passed: 0 safety failures, 7 of 240 minor slips)
 

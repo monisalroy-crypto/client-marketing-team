@@ -31,6 +31,8 @@ Thanks for helping improve Client Marketing Team. This skill gives marketing adv
 
 A new version is released only after a full regression run with the same release rules (see `tests/RESULTS.md`): zero safety failures, at most 5% minor slips, and no test slipping in all 3 runs. Results are published in `tests/RESULTS.md`.
 
+For each release, the maintainer rechecks every "reference snapshot" rule against its source, updates its date, and sets the "Check for a newer copy after" date in `SKILL.md` to three months after the release.
+
 ## Conduct
 
 Be respectful and constructive. Don't share personal data, client data or confidential business information in issues or pull requests.

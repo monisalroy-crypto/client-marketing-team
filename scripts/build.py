@@ -14,7 +14,7 @@ SELF_CHECK = os.path.join(ROOT, "portable", "pre-send-self-check.md")
 REF_ORDER = ["playbooks", "idea-library", "advanced-growth", "brand-and-competition",
              "search-marketing", "international-and-inclusive", "client-operations",
              "growth-channels", "pricing-planning-and-reviews", "proof-replies-and-moments",
-             "video-creators-and-tracking", "examples", "prompt-list"]
+             "video-creators-and-tracking", "sensitive-products-and-audiences", "examples", "prompt-list"]
 
 
 def build_skill_zip():
@@ -44,7 +44,11 @@ def build_all_in_one():
         sys.exit(f"Add these reference files to REF_ORDER in scripts/build.py: {missing}")
     with open(os.path.join(SKILL, "SKILL.md"), encoding="utf-8") as f:
         skill = re.sub(r"^---\n.*?\n---\n", "", f.read(), flags=re.S)
+    version = re.search(r"^Skill version .*$", skill, flags=re.M)
+    if not version:
+        sys.exit("SKILL.md has no 'Skill version' line.")
     out = ["# Client Marketing Team (all-in-one)\n",
+           f"**{version.group(0)}**\n\n",
            "Use this whole file as the instructions or knowledge file for any AI assistant. "
            "Wherever the instructions say to read `references/<name>.md`, use the section of this "
            "file with that name below. Ignore any mention of `tests/qa-test-suite.md`; it is not included.\n\n---\n\n",

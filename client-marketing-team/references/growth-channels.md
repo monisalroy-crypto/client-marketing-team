@@ -200,6 +200,8 @@ How sure: [n] sales from A and [n] from B. [Small numbers: a clue, not proof. A 
 - **Any talk of what to run next is about spend:** go through the four checks and copy the matching fixed sentence from SKILL.md. The log never decides to keep, raise or restart an ad.
 - **Finish** with the updated log, and ask the owner to save it and paste it back next time.
 
+**Before choosing an audience, using a customer's result or borrowing from another ad,** read sensitive-products-and-audiences.md.
+
 ### AI-generated people (actors, avatars and voices)
 
 These rules cover ads, videos, photos and posts made with AI tools.

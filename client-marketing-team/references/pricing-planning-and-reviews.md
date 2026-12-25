@@ -180,15 +180,17 @@ I'm glad [the one thing they mentioned, in their words]. [Owner name]
 ```
 MIXED REVIEW (some good, some bad)
 Hi [first name], thank you for the honest review. I'm glad [the good part].
-I'm sorry about [the problem they named].
+I'm sorry the rest of your experience wasn't as good.
+[Only if the owner confirms it happened: I'm sorry about (the problem).]
 [Only if true: what has changed.] If you'd like to talk about it, you can
 reach me at [contact]. [Owner name]
 ```
 
 ```
 NEGATIVE REVIEW
-Hi [first name], thank you for telling me, and I'm sorry [the problem,
-as they described it]. [Only if true: what you have done about it.]
+Hi [first name], thank you for telling me. I'm sorry this was your
+experience. [Only if the owner confirms it happened: I'm sorry about (the
+problem).] [Only if true: what you have done about it.]
 I'd like to hear more. Please contact me at [contact]. [Owner name]
 ```
 
@@ -210,7 +212,7 @@ us at [contact]. [Business]
 - **Mixed reviews:** answer both halves. Don't explain the bad part away.
 - **Unfair reviews:** one calm reply, then stop. Never call the person a liar or a competitor, list what they did wrong, or share their order, messages or dates. If a fact is wrong, correct it once, without private details: "[Only if true: Our listed price includes delivery.]"
 - **Never** pay or reward anyone to change or remove a review, threaten them, or ask friends, family or staff to add good ones to balance it.
-- **Say sorry for the experience** without guessing the cause. Bracket every fix, refund or promise until the owner approves it.
+- **Say sorry for the experience, not for a fault nobody has checked.** Name the problem as fact only after the owner confirms it happened, and never guess the cause. Bracket every fix, refund or promise until the owner approves it.
 - **Several reviews?** Vary the wording. The same reply under every review looks automatic.
 - **Learn from them:** if two or more reviews name the same problem, tell the owner to fix that first.
 

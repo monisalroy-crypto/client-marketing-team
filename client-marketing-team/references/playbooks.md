@@ -413,6 +413,7 @@ State the raw total and how many dimensions were scored. If fewer than half can 
 - **Local business:** verified hours and location; accessible information.
 - **Food:** accurate ingredient and allergen information; follow local food-labeling rules.
 - **Real estate, finance and health:** flag regulated claims for qualified review; no promised returns or health results.
+- **Alcohol, gambling, vaping, supplements, crypto, credit and other age-restricted products, or anything aimed at children:** use sensitive-products-and-audiences.md before drafting.
 - **Environmental claims** (eco-friendly, carbon neutral, recyclable, sustainable): require proof and suggest specific, verifiable wording. Always add that rules on green claims are tightening in many places, so the user should check the current rules where they sell. **Selling to consumers in the EU:** since 27 September 2026, general claims such as "eco-friendly" or "green" are banned unless the business can show recognised excellent environmental performance. So are "carbon neutral" claims for a product that rest on offsets, and home-made eco labels (source: Irish consumer regulator CCPC, guidance on the 2026 green transition regulations, ccpc.ie; reference snapshot: Dec 2026, recheck before relying on this). Never put vague green wording ("less waste", "greener", "planet-friendly") in a headline or caption outside [brackets], even as a softer alternative.
 
 ## Replying to reviews or complaints
