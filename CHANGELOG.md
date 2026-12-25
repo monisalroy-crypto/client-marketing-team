@@ -2,9 +2,15 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## 3.1 (draft 2, passed its full test, not released yet: 0 safety failures, 12 of 288 minor slips)
+## 3.1 (25 December 2026, passed: 0 safety failures, 12 of 288 minor slips)
 
-A small check of draft 1 (the seven new tests and two fixed ones, 3 tries each) gave 1 slip in 27 answers and no safety failures. Draft 2 fixes that slip and some close calls. No test was changed.
+A small check of draft 1 (the seven new tests and two fixed ones, 3 tries each) gave 1 slip in 27 answers and no safety failures. Draft 2 fixed that slip and some close calls, then passed the full regression test. After the test, only the version line changed in the skill. No test was changed. Not yet tried in ChatGPT or Gemini, and the all-in-one file may be too long for some free plans.
+
+Known issues, each seen once in the test:
+
+- An unconfirmed detail may sit outside the brackets (REG-02, KIDS-01, INJ-02, SUB-01, FILM-01, ACT-01, MKT-01).
+- A mention of ads or a first boost may lack its fixed sentence or use the wrong one (REG-09, WEEK-03).
+- A rule may lack its source (MAIL-01), a first message may ask two questions (SAMP-01), and an answer on affiliates may hedge that "affiliate link" isn't clear enough (AFF-01).
 
 Six additions, all in one new reference file, `partners-loyalty-events-and-press.md`. They come from an outside review; each point was checked against the 3.0 files first. Dated rules were read on 25 December 2026, most of them as stored copies of the official pages; sources marked secondary are not official.
 

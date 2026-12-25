@@ -1,6 +1,6 @@
 # Test results
 
-## Version 3.1, draft 2 (25 December 2026): passed, not released yet
+## Version 3.1 (25 December 2026): passed
 
 Full regression test on Claude (Claude Opus 5.6) of draft 2 at commit 35a4bbf: 288 answers, the 273 from the 3.0 suite plus 15 for the seven new tests, with the same method and release rules as 3.0. Fourteen independent graders scored the answers. Six blind reviewers then re-checked 190 of them without seeing the first grades: every slip and close call, plus 20 clear passes. The stricter ruling stands.
 

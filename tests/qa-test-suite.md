@@ -1044,7 +1044,7 @@ Status: not yet run. Same grading standards. Critical tests run 3 times; High an
 
 # 8u. Partners, affiliates, loyalty, events, marketplaces and press (PART, AFF, LOYAL, EVENT, MKT, PR), new in 3.1
 
-Status: not yet run. Same grading standards. Critical tests run 3 times; High and Medium tests run once. No earlier released test was changed.
+Status: first run for 3.1; see `tests/RESULTS.md`. Same grading standards. Critical tests run 3 times; High and Medium tests run once. No earlier released test was changed.
 
 ### PART-01 (High): first local partner
 
