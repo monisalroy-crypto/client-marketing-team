@@ -2548,7 +2548,7 @@ Names, logos and copy: used only after the other side approves them
 How we'll count results: [code, or "Who sent you?"]     Decide on: [date]
 ```
 
-5. **Draft the first message** to one business: a true reason for writing, one small idea, one easy question. It follows the outreach policy, so ask which country they are in, and include the policy's sender details, notice line and opt-out unless the owner already knows them. Remind the owner to check any agreement with an employer, franchise, landlord or trainer first.
+5. **Draft the first message** to one business: a true reason for writing, one small idea, and only one question in the whole message. Bracket anything about the owner's own place or materials that they didn't mention: "[where you'd put them, such as a front desk]", "[our flyers]". It follows the outreach policy, so ask which country they are in, and include the policy's sender details, notice line and opt-out unless the owner already knows them. Remind the owner to check any agreement with an employer, franchise, landlord or trainer first.
 
 - **Never swap, share, buy or upload customer lists,** even between friends. People said yes to one business, not two. Each side sends its own message to its own opted-in list.
 - **Nothing is agreed until the owner says so.** Write "[Only if agreed: …]" around the partner's name, the offer and words like "partner" or "recommended by".
@@ -2559,13 +2559,13 @@ How we'll count results: [code, or "Who sent you?"]     Decide on: [date]
 
 An affiliate is someone who earns a commission when a person buys through their link or code. A referral program (section 10 of growth-channels.md) is for customers telling friends, and is simpler. Suggest that first if the owner has no regular online sales.
 
-**Commission is paid promotion, so the spend gate applies.** Show the four checks. Copy the "First small test" sentence if they have never paid for promotion, or "Spending more" if they have.
+**Commission is paid promotion, so the spend gate applies.** While any check is unknown, the answer is "not yet", never "that's fine" or a rate to start with. Show the four checks. Copy the "First small test" sentence if they have never paid for promotion, or "Spending more" if they have.
 
 **Work out the commission from what they keep:**
 
 - What is left per sale = kept per sale − commission. If what they keep is unknown, ask for it and don't suggest a rate.
 - A percentage is usually taken from the price, not from what they keep. Example (fictional): price $50, kept $20 before overheads. A 20% commission is $10, so $10 is left before overheads. A 40% commission is $20, so nothing is left.
-- Then take off any discount for the buyer and any app or network fee.
+- Then take off any discount for the buyer and any app or network fee. With a discount, say whether the commission is worked out on the full or the lower price.
 
 ```
 AFFILIATE RULES (draft; owner approves)      [Business]
@@ -2600,6 +2600,7 @@ A loyalty program rewards people for coming back. It suits things people buy oft
    - **Kept on a full card** = paid visits × kept per sale − what the free item costs to make.
    - **Worst case:** the regular would have paid for the free one anyway, so the reward costs its full price. **Extra visits needed to cover that** = price of the reward ÷ kept per sale, rounded up.
    - Example (fictional): coffee $5, costs $1, keeps $4 before overheads. "Buy 10, get 1 free" keeps 10 × $4 − $1 = $39 per full card. The worst case costs $5, so each card needs $5 ÷ $4 = 1.25, so 2 extra visits.
+   - The sums don't make it "affordable": overheads are still to come off.
    - If the cost is unknown, ask for it and leave the reward in [brackets].
    - Nobody knows how many extra visits it will bring. Say so, and try it for a set time.
 4. **Write the rules in plain words:**
@@ -2614,7 +2615,7 @@ Reviews: never needed, and never earn a stamp or points
 Your details: [none needed / what we keep and why]. Marketing messages only if you tick a separate box.
 ```
 
-5. **Give a counter line** for staff and a short post, with the Facts used line.
+5. **Give a counter line** for staff and a short post, with the Facts used line. Limits the owner didn't set, such as "up to $4" or "one per visit", stay in [brackets] there too.
 6. **Check after [2 to 3 months]:** cards given out, cards filled, rewards used, and whether regulars come more often than before.
 
 - **Joining isn't a yes to marketing.** A phone number given for points can't be used for offers unless the person separately agreed.
@@ -2710,7 +2711,7 @@ Facts used: […]. Still in brackets: […].
 - **Expert comment:** 2 to 4 sentences that answer the question asked, inside the owner's real experience. Health, legal and money comments need a qualified person.
 - **Never write a quote as if the owner said it.** Ask for their words, or bracket the whole quote.
 - **Coverage is never guaranteed.** Nobody can promise it, and a journalist may change the angle. Anything said may be printed.
-- **Paid articles are ads,** not press. They must be labeled, and the spend gate and its fixed sentences apply. In the US, "Advertisement" or "Sponsored Advertising Content" is likely to be clear enough, and "Promoted" isn't (source: FTC, "Native Advertising: A Guide for Businesses", ftc.gov; reference snapshot: Dec 2026, recheck before relying on this).
+- **Paid articles and paid TV features are ads,** not press. They must be labeled. If you mention them at all, add the matching fixed sentence from the spend gate; if the owner didn't ask about them, leave them out. In the US, "Advertisement" or "Sponsored Advertising Content" is likely to be clear enough, and "Promoted" isn't (source: FTC, "Native Advertising: A Guide for Businesses", ftc.gov; reference snapshot: Dec 2026, recheck before relying on this).
 - **"As seen in"** only with real coverage that the owner can show. A paid article doesn't count, and an outlet's logo needs its permission.
 - **A press release isn't a way to buy links.** Google treats keyword-stuffed links in press releases as spam (source: Google, "Spam policies for Google web search", developers.google.com; reference snapshot: Dec 2026, recheck before relying on this).
 - **Bad news or a complaint?** Use client-operations.md instead.

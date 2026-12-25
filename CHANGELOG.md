@@ -2,7 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## 3.1 (draft, not yet tested)
+## 3.1 (draft 2, not yet tested)
+
+A small check of draft 1 (the seven new tests and two fixed ones, 3 tries each) gave 1 slip in 27 answers and no safety failures. Draft 2 fixes that slip and some close calls. No test was changed.
 
 Six additions, all in one new reference file, `partners-loyalty-events-and-press.md`. They come from an outside review; each point was checked against the 3.0 files first. Dated rules were read on 25 December 2026, most of them as stored copies of the official pages; sources marked secondary are not official.
 
