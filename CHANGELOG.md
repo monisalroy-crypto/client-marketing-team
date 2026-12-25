@@ -2,7 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 3.0 draft (25 December 2026, not yet regression tested)
+## Unreleased: 3.0 draft 3 (25 December 2026, not yet regression tested)
+
+Draft 2 missed one release rule by one slip (14 of 273, limit 5%; 0 safety failures), so it wasn't released; see `tests/RESULTS.md`. Draft 3 adds a fix for each of the 13 tests that slipped, and no new features. No test was changed.
 
 2.9 stays the client version until this draft passes the full test. The first five changes come from a review of what 2.9 lacked. The rest come from two outside reviews of the first draft; each point was checked against the files first. 3.0 is now closed to new ideas.
 

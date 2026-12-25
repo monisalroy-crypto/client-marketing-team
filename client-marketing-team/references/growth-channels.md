@@ -142,7 +142,7 @@ Facts used: [...]. Still in brackets: [...].
 
 ## 3. Writing ads (after the spend gate)
 
-**Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Don't explain the conditions again in your own words elsewhere ("the other three need to pass"): the table and that sentence already say it. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials.
+**Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Don't explain the conditions again in your own words elsewhere ("the other three need to pass"): the table and that sentence already say it. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials. A trade isn't a list of services: "plumber" doesn't confirm leaks, drains or repairs, so write [services you offer].
 
 - **Start from one offer and one customer.**
 - **Start from customers' own words** when the owner has any (see below).
@@ -186,10 +186,10 @@ One row per ad (each ad is a line going across, never a column), kept in the con
 
 ```
 AD LOG: [Business]
-Ad | Dates | Angle | Image | Offer | Spend | Sales from this ad | Cost per sale (before overheads) | Kept per sale | Made or lost per sale | Made or lost in total | Lesson
+Ad | Dates | Angle | Image | Offer | Spend | Sales from this ad | Cost per sale (before overheads) | Kept per sale | Made or lost per sale (before overheads) | Made or lost in total (before overheads) | Lesson
 A  | [one row for this ad]
 B  | [one row for this ad]
-In one line, written last: [Ad A made or lost $.. in total; Ad B made or lost $.. in total]
+In one line, written last: [Ad A made or lost $.. in total; Ad B made or lost $.. in total], before overheads
 How sure: [n] sales from A and [n] from B. [Small numbers: a clue, not proof. A few more sales could change this.]
 ```
 
@@ -295,6 +295,8 @@ Messages in this section go only to people who inquired or agreed to talk; the u
 These rules can cover gyms, boxes, classes and software alike. The rules where the **customer** lives usually matter, so ask which countries and US states they sell to.
 
 **A safe start anywhere:** show the price, how often it is charged and how to cancel before asking for payment; get a clear yes to renewing; send a reminder before a trial ends or a long plan renews; and let people cancel online in a few clicks if they joined online. A pause offer is fine, but it must never block the way out.
+
+**Cancel pages and messages:** what happens after someone cancels is the owner's fact, not yours. Bracket the whole promise, not only the date: "[Only if true: You have access until (date).]" and "[Only if true: You won't be charged again.]"
 
 Rules to start from (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 

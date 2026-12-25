@@ -51,7 +51,7 @@ No. | Type (review, before and after, photo, number) | What it shows, in exact w
 - **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Not asked yet", "asked" or blank means don't use it yet.
 - **Permission starts at "not asked yet".** Write "asked" only when the owner says they have asked, and "yes" only when they say the customer agreed. A drafted request doesn't count as asking.
 - **Any mention of using an item in an ad,** even "not without permission", is a mention of ads: put the matching fixed sentence from SKILL.md beside it once, word for word.
-- **Never improve proof.** Keep the exact words. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
+- **Never improve proof.** Keep the exact words. A photo of a new deck doesn't say that the job is finished or who owns the house: use the owner's words, or [brackets]. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
 - **One result is one result.** "One customer told us…" is fine; "customers get…" isn't.
 - **No longer true, or permission withdrawn?** Mark it "stop using" and take it down where it appears.
 - **Pasting the list into a chat:** replace customers' names with numbers. The owner keeps the names and permission messages on their own device.
@@ -62,7 +62,8 @@ No. | Type (review, before and after, photo, number) | What it shows, in exact w
 
 - **Google** allows asking for genuine reviews, but not rewards, asking only happy customers, pressure to review on the premises, or asking for specific content (source: Google Business Profile Help, "Prohibited and restricted content", support.google.com/business/answer/7400114).
 - **Yelp** tells businesses not to ask anyone for reviews (source: Yelp Support Center, "Don't Ask for Reviews", yelp-support.com). Never send a review request that points to Yelp.
-- **Other sites** differ, so check each one's help page first.
+- **Other sites** differ.
+- **In every answer about asking for reviews,** tell the owner to open each site's own help page before asking, Google and Yelp included.
 
 ## 2. Ready-made quick replies
 
@@ -146,7 +147,7 @@ Check first: [permission, or a fact to confirm, or nothing]
 ```
 
 - **Stay with what happened.** Don't add dialogue, feelings, results or a lesson the owner didn't give. Ask, or leave a slot.
-- **A customer in the story** isn't named or recognizable without permission. Changing the name may not be enough in a small town.
+- **A customer in the story** isn't named or recognizable without permission. Changing the name may not be enough in a small town. For anything private, such as an illness (a pet's too), money or a family problem, don't write the detail in a first line or draft, not even in brackets: use "[what the customer agreed you can say]".
 - **A problem or complaint** becomes a post only if the owner wants to share it, it is settled, and it blames no one.
 - **"Nothing happened"?** Ask what they were asked most this month, then look at the map.
 - **Pick 1 or 2 ideas that fit their hours,** then offer to write the first one. Use section 4 of growth-channels.md for a video script or calendar. If they have no time to make content, use "Film what you already do" in video-creators-and-tracking.md.

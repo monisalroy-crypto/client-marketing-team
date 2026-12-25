@@ -65,7 +65,7 @@ Rules to start from (reference snapshot: Dec 2026; recheck before relying on thi
 
 ## 4. Customer results in ads and posts
 
-One customer's great result can suggest that everyone gets it. Before using a result, ask: is it real, do they have written permission, and what do most customers get?
+One customer's great result can suggest that everyone gets it. Before using a result, ask: is it real, do they have written permission, and what do most customers get? Ask the owner all three as questions, and put them at the end of the answer too. Saying "you need written permission" doesn't ask whether they have it.
 
 - **Most customers get about the same, and the owner has records:** use it, with the exact words and the time it took.
 - **It was better than usual:** put what customers generally get right beside it, in the same size: "[Customer] saved 6 hours a week. [Only if true, from your records: Most customers save about (number).]"

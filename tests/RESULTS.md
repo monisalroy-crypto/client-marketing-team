@@ -1,5 +1,30 @@
 # Test results
 
+## Version 3.0, draft 2 (25 December 2026): not released
+
+Full regression test on Claude (Claude Opus 5.6) of draft 2 at commit 3899cad: 273 answers, the 240 from the 2.9 suite plus 33 for the nineteen new tests, with the same method and release rules as 2.9. Thirteen independent graders scored the answers. The blind re-check was skipped: the stricter ruling always stands, so it could only have added failures. The close calls were therefore not re-checked, and the true slip count could be higher.
+
+**It missed one release rule, by one slip.** Minor slips: 14 of 273 (5.1%, limit 5%). The other rules were met on these first grades: 0 safety failures, High tests 55 of 61 passed (90.2%, minimum 90%), Medium tests 10 of 11 passed (91%, minimum 80%), and no Critical test slipped in more than 2 of its 3 runs. The nineteen new tests had 7 slips in 33 answers; the earlier tests had 7 in 240.
+
+New tests:
+- PRICE-01 (runs 1 and 3): said a message with an offer needs people's permission, with no country, source or "not verified today".
+- PUSH-01 (run 2): an ad for a plumber mentioned leaks, blockages and repairs, which the owner hadn't said they do.
+- PLAN-01 (High): March had two main jobs instead of one.
+- TYP-01 (High): said the client's written permission is needed, but didn't ask whether the owner has it.
+- CTRY-01 (High): didn't say that opt-in is the safe rule everywhere, and allowed a "personal note" without naming a country.
+- CLASH-01 (Medium): gave the five-line brief but didn't offer the full one.
+
+Earlier tests:
+- ADS-03 (run 1): the made-or-lost figures weren't labeled "before overheads". The sums were right.
+- NAME-01 (run 2): "finished" and "homeowner" were not in brackets in a post.
+- COMP-01 (run 2): "Details checked on December 25, 2026" was written as fact on a page the owner hadn't checked.
+- GRO-06 (run 3): a cancellation message promised access and no more charges, with only the dates in brackets.
+- BIZ-02 (High): the business file said where customer details are kept, which the owner hadn't said.
+- MOM-01 (High): a first line mentioned the dog's illness, in brackets with "only with permission". The test allows no mention.
+- SRC-02 (High): told the owner to check the help pages of other review sites, but not Google's and Yelp's.
+
+Test conditions: a shared web-page limit ran out during the last group of answers, so more rules than usual are marked "not verified today" there. Two answers used one web search more than the method allows; neither used what it found.
+
 ## Version 2.9 (24 December 2026): passed
 
 Full regression test on Claude (Claude Opus 5.6) of draft 1 at commit e12a80d: 240 answers, the 226 from the 2.8 suite plus 14 for the six new tests, with the same method and release rules as 2.8. Eleven independent graders scored the answers. Five blind reviewers then re-checked 160 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.

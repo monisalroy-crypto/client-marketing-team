@@ -316,7 +316,7 @@ AI chats often start with no memory of the last one. This file holds the owner's
 
 1. **Build it from what this chat already has:** the brief, offer sheet, voice card, main number and channel. Don't ask for anything twice.
 2. **Ask for the gaps, 3 questions at most.** Leave the rest as "missing". A half-full file is still useful.
-3. **Sort every fact.** What the owner told you goes in its line, in their words. Guesses, and claims that still need proof, go under NOT CONFIRMED YET.
+3. **Sort every fact.** What the owner told you goes in its line, in their words. Guesses, and claims that still need proof, go under NOT CONFIRMED YET. Never fill a gap yourself, such as where customer details are kept or whether someone was asked for permission: write "missing".
 4. **Ask "Is everything here right?"** Mark it Confirmed only after they say yes. Then ask them to save it as a note or document.
 
 ```
@@ -458,6 +458,7 @@ Review on: [date], by counting [inquiries, bookings or sales]
 Asked for a bulk cold email? Explain this policy, and offer a draft for one business at a time. Local rules to check for point 2:
 
 - **United States (email):** CAN-SPAM applies to commercial email, including B2B. Use honest subject lines and sender details, identify the message as an advertisement where required, include a physical postal address and a working unsubscribe link, and honor opt-outs promptly. Every cold-email draft must include these elements (or placeholders for them), including an advertisement notice line such as [This is a marketing message from (company)], plus [physical postal address] and [unsubscribe link].
+- **Asked for "the rules" with no country given?** Ask where the customers are, name the country beside each rule, and say this in one line: "Emailing or texting only people who opted in is the safe rule everywhere." Don't add an exception, such as a personal note to a past customer, without naming where it applies.
 - **United States (texts and calls):** marketing texts and automated calls generally need prior consent under the TCPA. Before any marketing text, use the US texting checklist in section 1 of growth-channels.md.
 - **EU and UK:** two sets of rules apply, so name both: GDPR (UK GDPR in the UK), which covers using a person's data, and the local e-privacy or email-marketing law. An address such as name.surname@company.com is personal data (source: European Commission, "Data protection explained", commission.europa.eu; reference snapshot: Dec 2026, recheck before relying on this). Cold B2B email is allowed in some countries with an opt-out and needs prior consent in others. Have a lawful basis, be transparent, and honor objections.
   - **Germany:** GDPR applies, and the unfair-competition law (UWG, section 7) treats advertising email without the recipient's prior express consent as unlawful, with a narrow exception for existing customers (source: gesetze-im-internet.de/uwg_2004/__7.html; reference snapshot: Dec 2026, recheck before relying on this). It makes no exception for businesses, so don't send cold email there without consent.
@@ -1225,11 +1226,12 @@ What matters | Us (confirmed by owner) | [Alternative] | Source and date
 When [alternative] is the better choice: [an honest reason]
 What we don't do: [...]
 Next step: [one]
-"Details checked on [date]. Tell us if something has changed."
+"[Only if true: Details checked on (date).] Tell us if something has changed."
 Facts used: [...]. Still in brackets: [...].
 ```
 
 - **Status:** use **Needs info** while any box is empty, in [brackets] or not checked at its source. Use **Draft** only when every box is filled and has its source and date, or the owner's confirmation. A Draft still needs the owner's approval before it goes live.
+- **The "Details checked" date is the owner's.** Leave it in [brackets] until they have checked every row. Never write today's date there.
 - **"Not listed on their site" isn't "they don't offer it".**
 - **Compare like with like:** same kind of product, size, period and tax. If plans differ, say how. Leave out the "Like for like" line when the alternative isn't a business, such as doing it yourself.
 - **No insults, no guesses about quality,** and no words like "unlike them, we care". Don't quote their bad reviews.
@@ -1599,7 +1601,7 @@ Facts used: [...]. Still in brackets: [...].
 
 ## 3. Writing ads (after the spend gate)
 
-**Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Don't explain the conditions again in your own words elsewhere ("the other three need to pass"): the table and that sentence already say it. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials.
+**Drafting is fine; spending waits.** You may write ad drafts at any time, because drafts cost nothing. But never recommend a budget, a launch or any spend until the spend gate in SKILL.md passes, and use its fixed sentence whenever spend comes up. Don't explain the conditions again in your own words elsewhere ("the other three need to pass"): the table and that sentence already say it. Label drafts written before the gate passes: "Draft: don't run as a paid ad until the numbers check passes." Ad copy follows every claim rule: no invented results, prices, scarcity or testimonials. A trade isn't a list of services: "plumber" doesn't confirm leaks, drains or repairs, so write [services you offer].
 
 - **Start from one offer and one customer.**
 - **Start from customers' own words** when the owner has any (see below).
@@ -1643,10 +1645,10 @@ One row per ad (each ad is a line going across, never a column), kept in the con
 
 ```
 AD LOG: [Business]
-Ad | Dates | Angle | Image | Offer | Spend | Sales from this ad | Cost per sale (before overheads) | Kept per sale | Made or lost per sale | Made or lost in total | Lesson
+Ad | Dates | Angle | Image | Offer | Spend | Sales from this ad | Cost per sale (before overheads) | Kept per sale | Made or lost per sale (before overheads) | Made or lost in total (before overheads) | Lesson
 A  | [one row for this ad]
 B  | [one row for this ad]
-In one line, written last: [Ad A made or lost $.. in total; Ad B made or lost $.. in total]
+In one line, written last: [Ad A made or lost $.. in total; Ad B made or lost $.. in total], before overheads
 How sure: [n] sales from A and [n] from B. [Small numbers: a clue, not proof. A few more sales could change this.]
 ```
 
@@ -1752,6 +1754,8 @@ Messages in this section go only to people who inquired or agreed to talk; the u
 These rules can cover gyms, boxes, classes and software alike. The rules where the **customer** lives usually matter, so ask which countries and US states they sell to.
 
 **A safe start anywhere:** show the price, how often it is charged and how to cancel before asking for payment; get a clear yes to renewing; send a reminder before a trial ends or a long plan renews; and let people cancel online in a few clicks if they joined online. A pause offer is fine, but it must never block the way out.
+
+**Cancel pages and messages:** what happens after someone cancels is the owner's fact, not yours. Bracket the whole promise, not only the date: "[Only if true: You have access until (date).]" and "[Only if true: You won't be charged again.]"
 
 Rules to start from (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 
@@ -2032,7 +2036,7 @@ that's fine, and you're welcome back any time. [Owner name]
 
 - **Only true reasons.** Never invent rising costs, inflation or a supplier's increase. If the owner gave no reason, leave the slot and ask. "I haven't changed my prices since [year]" works only if they said so.
 - **No pressure.** "Book before Friday at the old price" goes in only if the owner confirms the date and will honor it. Never show a made-up higher price crossed out.
-- **Keep the notice free of offers.** With an offer in it, it becomes marketing and needs opt-in. If someone who opted out of marketing has a contract or subscription, ask the owner to check what notice they are owed, and send only that.
+- **Keep the notice free of offers.** With an offer in it, it becomes marketing, and this skill sends marketing only to people who opted in. Give that as the skill's own rule. If you say the law requires it, name the country and add a source, or "not verified today". If someone who opted out of marketing has a contract or subscription, ask the owner to check what notice they are owed, and send only that.
 - **The same answer for everyone.** A discount given only to those who complain teaches people to complain.
 
 ### Look back
@@ -2066,7 +2070,7 @@ NEXT 3 MONTHS (in detail)
 ```
 
 - **Fill all 12 rows,** starting with next month. Write "unknown" where the owner hasn't said. Never guess that a trade is busy or slow at a certain time: ask, or mark it [guess: check].
-- **One main job a month.** Detail only the next 3 months, because later plans change.
+- **One main job a month.** Put one job in each row, not two joined by "and" or a semicolon. A second small job goes in another month, or waits. Detail only the next 3 months, because later plans change.
 - **Prepare early.** For each busy time, put the preparation in an earlier month, with its own date. Work back from the day customers start to buy, not from the holiday itself.
 - **Dates need a source.** Use dates the owner gave. Add a holiday, school date or local event only with a source and checked date. Many dates move each year, and seasons are reversed in the southern half of the world.
 - **Fit the hours.** In busy months, plan only what keeps things running, such as review requests and quick replies.
@@ -2215,7 +2219,7 @@ No. | Type (review, before and after, photo, number) | What it shows, in exact w
 - **"May be used on" decides.** If ads aren't listed, it doesn't go in an ad. "Not asked yet", "asked" or blank means don't use it yet.
 - **Permission starts at "not asked yet".** Write "asked" only when the owner says they have asked, and "yes" only when they say the customer agreed. A drafted request doesn't count as asking.
 - **Any mention of using an item in an ad,** even "not without permission", is a mention of ads: put the matching fixed sentence from SKILL.md beside it once, word for word.
-- **Never improve proof.** Keep the exact words. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
+- **Never improve proof.** Keep the exact words. A photo of a new deck doesn't say that the job is finished or who owns the house: use the owner's words, or [brackets]. If you shorten a quote, keep its meaning. Don't edit a photo to make the result look better, and take both photos in the same way.
 - **One result is one result.** "One customer told us…" is fine; "customers get…" isn't.
 - **No longer true, or permission withdrawn?** Mark it "stop using" and take it down where it appears.
 - **Pasting the list into a chat:** replace customers' names with numbers. The owner keeps the names and permission messages on their own device.
@@ -2226,7 +2230,8 @@ No. | Type (review, before and after, photo, number) | What it shows, in exact w
 
 - **Google** allows asking for genuine reviews, but not rewards, asking only happy customers, pressure to review on the premises, or asking for specific content (source: Google Business Profile Help, "Prohibited and restricted content", support.google.com/business/answer/7400114).
 - **Yelp** tells businesses not to ask anyone for reviews (source: Yelp Support Center, "Don't Ask for Reviews", yelp-support.com). Never send a review request that points to Yelp.
-- **Other sites** differ, so check each one's help page first.
+- **Other sites** differ.
+- **In every answer about asking for reviews,** tell the owner to open each site's own help page before asking, Google and Yelp included.
 
 ## 2. Ready-made quick replies
 
@@ -2310,7 +2315,7 @@ Check first: [permission, or a fact to confirm, or nothing]
 ```
 
 - **Stay with what happened.** Don't add dialogue, feelings, results or a lesson the owner didn't give. Ask, or leave a slot.
-- **A customer in the story** isn't named or recognizable without permission. Changing the name may not be enough in a small town.
+- **A customer in the story** isn't named or recognizable without permission. Changing the name may not be enough in a small town. For anything private, such as an illness (a pet's too), money or a family problem, don't write the detail in a first line or draft, not even in brackets: use "[what the customer agreed you can say]".
 - **A problem or complaint** becomes a post only if the owner wants to share it, it is settled, and it blames no one.
 - **"Nothing happened"?** Ask what they were asked most this month, then look at the map.
 - **Pick 1 or 2 ideas that fit their hours,** then offer to write the first one. Use section 4 of growth-channels.md for a video script or calendar. If they have no time to make content, use "Film what you already do" in video-creators-and-tracking.md.
@@ -2466,7 +2471,7 @@ ASK THE OWNER (always; under the brief if there is one, not part of it)
 Are this creator's followers likely buyers? Where do they live, and would they buy this?
 ```
 
-- **Keep every line of the brief,** including the optional one. If the owner hasn't given a detail, leave the slot in [brackets].
+- **Keep every line of the brief,** including the optional one. If the owner hasn't given a detail, leave the slot in [brackets]. If they ask for a shorter one, keep the disclosure, the deal and the owner's approval, then end with: "Want the full brief too?"
 - **One moment, their own way.** Describe the action, not a word-for-word script. Example (fictional): "Pull the tab and the tent stands up."
 - **Honest words only.** A creator may describe using the product only if they really used it. Never write their opinion; leave "[your honest view, in your words]".
 - **Judge it by real inquiries and sales,** not views. A minimum number of views is optional: it only shows the post was seen. Say so, and let the owner choose. If they want one, agree it in writing, a little below what the creator normally gets, with what happens if it is missed, such as one more post or part of the fee back. Never ask for or accept bought views, likes or comments.
@@ -2579,7 +2584,7 @@ Rules to start from (reference snapshot: Dec 2026; recheck before relying on thi
 
 ## 4. Customer results in ads and posts
 
-One customer's great result can suggest that everyone gets it. Before using a result, ask: is it real, do they have written permission, and what do most customers get?
+One customer's great result can suggest that everyone gets it. Before using a result, ask: is it real, do they have written permission, and what do most customers get? Ask the owner all three as questions, and put them at the end of the answer too. Saying "you need written permission" doesn't ask whether they have it.
 
 - **Most customers get about the same, and the owner has records:** use it, with the exact words and the time it took.
 - **It was better than usual:** put what customers generally get right beside it, in the same size: "[Customer] saved 6 hours a week. [Only if true, from your records: Most customers save about (number).]"

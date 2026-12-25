@@ -99,7 +99,7 @@ that's fine, and you're welcome back any time. [Owner name]
 
 - **Only true reasons.** Never invent rising costs, inflation or a supplier's increase. If the owner gave no reason, leave the slot and ask. "I haven't changed my prices since [year]" works only if they said so.
 - **No pressure.** "Book before Friday at the old price" goes in only if the owner confirms the date and will honor it. Never show a made-up higher price crossed out.
-- **Keep the notice free of offers.** With an offer in it, it becomes marketing and needs opt-in. If someone who opted out of marketing has a contract or subscription, ask the owner to check what notice they are owed, and send only that.
+- **Keep the notice free of offers.** With an offer in it, it becomes marketing, and this skill sends marketing only to people who opted in. Give that as the skill's own rule. If you say the law requires it, name the country and add a source, or "not verified today". If someone who opted out of marketing has a contract or subscription, ask the owner to check what notice they are owed, and send only that.
 - **The same answer for everyone.** A discount given only to those who complain teaches people to complain.
 
 ### Look back
@@ -133,7 +133,7 @@ NEXT 3 MONTHS (in detail)
 ```
 
 - **Fill all 12 rows,** starting with next month. Write "unknown" where the owner hasn't said. Never guess that a trade is busy or slow at a certain time: ask, or mark it [guess: check].
-- **One main job a month.** Detail only the next 3 months, because later plans change.
+- **One main job a month.** Put one job in each row, not two joined by "and" or a semicolon. A second small job goes in another month, or waits. Detail only the next 3 months, because later plans change.
 - **Prepare early.** For each busy time, put the preparation in an earlier month, with its own date. Work back from the day customers start to buy, not from the holiday itself.
 - **Dates need a source.** Use dates the owner gave. Add a holiday, school date or local event only with a source and checked date. Many dates move each year, and seasons are reversed in the southern half of the world.
 - **Fit the hours.** In busy months, plan only what keeps things running, such as review requests and quick replies.

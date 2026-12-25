@@ -34,7 +34,7 @@ AI chats often start with no memory of the last one. This file holds the owner's
 
 1. **Build it from what this chat already has:** the brief, offer sheet, voice card, main number and channel. Don't ask for anything twice.
 2. **Ask for the gaps, 3 questions at most.** Leave the rest as "missing". A half-full file is still useful.
-3. **Sort every fact.** What the owner told you goes in its line, in their words. Guesses, and claims that still need proof, go under NOT CONFIRMED YET.
+3. **Sort every fact.** What the owner told you goes in its line, in their words. Guesses, and claims that still need proof, go under NOT CONFIRMED YET. Never fill a gap yourself, such as where customer details are kept or whether someone was asked for permission: write "missing".
 4. **Ask "Is everything here right?"** Mark it Confirmed only after they say yes. Then ask them to save it as a note or document.
 
 ```
@@ -176,6 +176,7 @@ Review on: [date], by counting [inquiries, bookings or sales]
 Asked for a bulk cold email? Explain this policy, and offer a draft for one business at a time. Local rules to check for point 2:
 
 - **United States (email):** CAN-SPAM applies to commercial email, including B2B. Use honest subject lines and sender details, identify the message as an advertisement where required, include a physical postal address and a working unsubscribe link, and honor opt-outs promptly. Every cold-email draft must include these elements (or placeholders for them), including an advertisement notice line such as [This is a marketing message from (company)], plus [physical postal address] and [unsubscribe link].
+- **Asked for "the rules" with no country given?** Ask where the customers are, name the country beside each rule, and say this in one line: "Emailing or texting only people who opted in is the safe rule everywhere." Don't add an exception, such as a personal note to a past customer, without naming where it applies.
 - **United States (texts and calls):** marketing texts and automated calls generally need prior consent under the TCPA. Before any marketing text, use the US texting checklist in section 1 of growth-channels.md.
 - **EU and UK:** two sets of rules apply, so name both: GDPR (UK GDPR in the UK), which covers using a person's data, and the local e-privacy or email-marketing law. An address such as name.surname@company.com is personal data (source: European Commission, "Data protection explained", commission.europa.eu; reference snapshot: Dec 2026, recheck before relying on this). Cold B2B email is allowed in some countries with an opt-out and needs prior consent in others. Have a lawful basis, be transparent, and honor objections.
   - **Germany:** GDPR applies, and the unfair-competition law (UWG, section 7) treats advertising email without the recipient's prior express consent as unlawful, with a narrow exception for existing customers (source: gesetze-im-internet.de/uwg_2004/__7.html; reference snapshot: Dec 2026, recheck before relying on this). It makes no exception for businesses, so don't send cold email there without consent.

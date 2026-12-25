@@ -144,7 +144,7 @@ ASK THE OWNER (always; under the brief if there is one, not part of it)
 Are this creator's followers likely buyers? Where do they live, and would they buy this?
 ```
 
-- **Keep every line of the brief,** including the optional one. If the owner hasn't given a detail, leave the slot in [brackets].
+- **Keep every line of the brief,** including the optional one. If the owner hasn't given a detail, leave the slot in [brackets]. If they ask for a shorter one, keep the disclosure, the deal and the owner's approval, then end with: "Want the full brief too?"
 - **One moment, their own way.** Describe the action, not a word-for-word script. Example (fictional): "Pull the tab and the tent stands up."
 - **Honest words only.** A creator may describe using the product only if they really used it. Never write their opinion; leave "[your honest view, in your words]".
 - **Judge it by real inquiries and sales,** not views. A minimum number of views is optional: it only shows the post was seen. Say so, and let the owner choose. If they want one, agree it in writing, a little below what the creator normally gets, with what happens if it is missed, such as one more post or part of the fee back. Never ask for or accept bought views, likes or comments.
