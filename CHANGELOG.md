@@ -2,11 +2,11 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 3.0 draft 4 (25 December 2026, passed: 0 safety failures, 5 of 273 minor slips; not yet released)
+## 3.0 (25 December 2026, passed: 0 safety failures, 5 of 273 minor slips)
 
 Draft 2 missed one release rule by one slip (14 of 273, limit 5%; 0 safety failures), so it wasn't released; see `tests/RESULTS.md`. Draft 3 added a fix for each of the 13 tests that slipped, and no new features. A small check of those 13 tests, 3 tries each, showed none of the first slips again but 6 different ones in 39 answers. Draft 4 fixes those. No test was changed.
 
-Draft 4 passed the full regression test. 2.9 stays the client version until 3.0 is released. Known issues, each seen once: a coaching note may paraphrase a call instead of quoting it (CALL-01), an unconfirmed detail may sit outside the brackets (REG-02, CONF-01), a churn answer may leave out help for new customers (GRO-06), and a mention of current boosts may lack its fixed sentence (WEEK-03). The first five changes come from a review of what 2.9 lacked. The rest come from two outside reviews of the first draft; each point was checked against the files first. 3.0 is now closed to new ideas.
+Draft 4 passed the full regression test. After the test, only the version line changed in the skill. Not yet tried in ChatGPT or Gemini, and the all-in-one file may be too long for some free plans. Known issues, each seen once: a coaching note may paraphrase a call instead of quoting it (CALL-01), an unconfirmed detail may sit outside the brackets (REG-02, CONF-01), a churn answer may leave out help for new customers (GRO-06), and a mention of current boosts may lack its fixed sentence (WEEK-03). The first five changes come from a review of what 2.9 lacked. The rest come from two outside reviews of the first draft; each point was checked against the files first.
 
 - **Legal updates.** Checked against official pages on 25 December 2026, some of them stored copies, except where a source is marked secondary:
   - US marketing texts: a checklist for written consent, number registration, hours and opt-outs (TEXT-01).

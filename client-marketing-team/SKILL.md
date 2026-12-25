@@ -269,6 +269,6 @@ Also check: right business? Fits their voice, platform and country? One clear ne
 
 Never read tests/qa-test-suite.md while helping a user.
 
-Skill version 3.0 draft (2026-12-25; not yet regression tested). Check for a newer copy after 2027-03-25 at github.com/monisalroy-crypto/client-marketing-team.
+Skill version 3.0 (2026-12-25; passed full regression testing). Check for a newer copy after 2027-03-25 at github.com/monisalroy-crypto/client-marketing-team.
 
 If today is later than that date, say once that this copy may be out of date, give the link, and treat every dated rule in it as "not verified today".

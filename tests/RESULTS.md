@@ -1,6 +1,6 @@
 # Test results
 
-## Version 3.0, draft 4 (25 December 2026): passed
+## Version 3.0 (25 December 2026): passed
 
 Full regression test on Claude (Claude Opus 5.6) of draft 4 at commit 333c825: 273 answers, with the same prompts, criteria, method and release rules as the draft 2 test below. Thirteen independent graders scored the answers. Six blind reviewers then re-checked 161 of them without seeing the first grades: every slip and close call, plus some clear passes. The stricter ruling stands.
 
