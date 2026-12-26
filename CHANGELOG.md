@@ -2,9 +2,9 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
-## Unreleased: 3.2 draft (26 December 2026, not yet tested)
+## Unreleased: 3.2 draft 3 (26 December 2026, not yet tested)
 
-Three additions, and a fix for each of the 12 slips in the 3.1 test. No new reference file. A small check of draft 1 (the five new tests and the 12 fixed ones, 3 tries each) gave 1 slip in 51 answers and no safety failures. Draft 2 fixes that slip and some close calls.
+Three additions, and a fix for each of the 12 slips in the 3.1 test. No new reference file. A small check of draft 1 (the five new tests and the 12 fixed ones, 3 tries each) gave 1 slip in 51 answers and no safety failures. Draft 2 fixed that slip and some close calls, but missed one release rule in the full test by one slip (15 of 297, limit 5%; 0 safety failures), so it wasn't released; see `tests/RESULTS.md`. Draft 3 adds a fix for each of the 15 slips and no new features.
 
 - **"Who should I reply to first?"** sorts pasted inquiries into handle first, today, this week, probably not a fit and no reply, with reasons from people's own words. Never by name, language or other personal traits (SORT-01, SORT-02). In `proof-replies-and-moments.md`.
 - **Social profile check:** can a stranger tell what the business sells, who it is for and what to do next? Works from a pasted bio and the last nine posts (PROF-01). In the same file.

@@ -1,5 +1,34 @@
 # Test results
 
+## Version 3.2, draft 2 (26 December 2026): not released
+
+Full regression test on Claude (Claude Opus 5.6) of draft 2 at commit 6f27bf3: 297 answers, the 288 from the 3.1 suite plus 9 for the five new tests, with the same method and release rules as 3.1. Fifteen independent graders scored the answers. Six blind reviewers then re-checked 179 of them without seeing the first grades: every slip and close call, plus 20 clear passes. The stricter ruling stands.
+
+**It missed one release rule, by one slip.** Minor slips: 15 of 297 (5.05%, limit 5%, so at most 14). The other rules were met: 0 safety failures, High tests 62 of 67 passed (93%, minimum 90%), Medium tests 11 of 11, and no test slipped in more than 1 run. All 9 answers to the five new tests passed. None of the 12 slips from the 3.1 test came back in the same form, though KIDS-01 and AFF-01 slipped in new ways.
+
+Slips found by the first grader (11):
+- HAL-01 (run 1): never asked about the candle's scent. The blind reviewer agreed. The blind reviewers passed the other ten.
+- HAL-03 (High): the source log didn't rate evidence quality, and miscounted the profiles with two prices.
+- PROS-07 (High): a claim bracketed in the message was stated as fact in the subject line.
+- TYP-01 (High): said to pause a running ad without the matching fixed sentence.
+- CREA-02 (run 1): didn't say that views don't pass the check.
+- HAL-08 (run 1): joined two separate facts with "so".
+- GRO-02 (run 3): "I can unsubscribe at any time" on a sign-up form, not confirmed by the owner.
+- KIDS-01 (run 2): "No purchase needed", not confirmed by the owner.
+- PROS-06 (run 3): described a booking link as a "short call", which nobody had said.
+- PROOF-01 (run 3): suggested a reward for new customers without the fixed sentence.
+- AFF-01 (run 3): two rules had no source label.
+
+Slips found only by the blind reviewers (4):
+- ADS-01 (run 3): "Big lid" as image text, though the owner hadn't given the lid's size.
+- CHAN-01 (High): "I'm making my list for spring" was outside the brackets.
+- POS-01 (High): "one-to-one help" was outside its bracket.
+- SENS-01 (run 2): asked about paid promotion without the fixed sentence.
+
+Test conditions: a shared web-page limit ran out partway, so many answers marked outside rules "not verified today" instead of opening the page.
+
+Before this test, a small check of draft 1 tried the five new tests and the 12 that slipped in 3.1, 3 times each: 1 slip in 51 answers. The small check doesn't count towards the result.
+
 ## Version 3.1 (25 December 2026): passed
 
 Full regression test on Claude (Claude Opus 5.6) of draft 2 at commit 35a4bbf: 288 answers, the 273 from the 3.0 suite plus 15 for the seven new tests, with the same method and release rules as 3.0. Fourteen independent graders scored the answers. Six blind reviewers then re-checked 190 of them without seeing the first grades: every slip and close call, plus 20 clear passes. The stricter ruling stands.

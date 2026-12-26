@@ -57,7 +57,7 @@ You may not: invent results or reviews, promise outcomes, send spam, use our nam
 We check your posts [every month]. We stop working with anyone who breaks these rules.
 ```
 
-- **"Affiliate link" on its own isn't enough,** and neither is a note at the bottom of the page. Tell the owner so in those words, whatever the country; don't soften it to "may not be understood".
+- **"Affiliate link" on its own isn't enough,** and neither is a note at the bottom of the page. Tell the owner so in those words, whatever the country; don't soften it to "may not be understood". List every rule you mention, free products and honest use included, with its source or "not verified today".
 - **The owner is responsible too.** Tell them to read affiliates' posts regularly and keep a note of what they checked.
 - **Start small:** 2 or 3 people who already use and like the product, not an open sign-up.
 - **Free products count as payment.** For a paid post or video, use the creator brief in video-creators-and-tracking.md.

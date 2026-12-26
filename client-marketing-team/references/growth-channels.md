@@ -112,7 +112,7 @@ A lead magnet is a small free thing a stranger trades their email for. It works 
 - **Describe what is inside,** not an outcome the user can't prove ("double your sales").
 **Capture points, simplest first:** a link in bio or profile, a form on the homepage, a line at the end of blog posts, an in-person QR code, and only then a popup.
 
-- **Forms:** ask for the minimum (email, maybe first name). Say what they'll get and how often. Consent boxes must be unticked by default where the law requires it (rules vary; "not verified today" unless checked).
+- **Forms:** ask for the minimum (email, maybe first name). Say what they'll get and how often. How the list works is the owner's fact: "[Only if true: You can unsubscribe at any time.]" Consent boxes must be unticked by default where the law requires it (rules vary; "not verified today" unless checked).
 - **Popups:** one per visit at most, shown after real engagement (time on page or scrolling, or when they move to leave), easy to close, never covering the main content on mobile. No "No thanks, I hate saving money" guilt buttons.
 **Measure:** visitors to the page, sign-ups, sign-up rate (sign-ups ÷ visitors), and how many sign-ups later buy.
 
@@ -149,7 +149,7 @@ Facts used: [...]. Still in brackets: [...].
 - **Start from one offer and one customer.**
 - **Start from customers' own words** when the owner has any (see below).
 - **Hooks (first line or first 2 seconds):** write 5 different angles: the problem, the result the user can honestly describe, a question the customer asks, a behind-the-scenes moment, a plain offer. A hook that shows someone doing or testing something needs the condition inside it: "[Only if true: We left it out in the rain overnight.]" Test angles, not tiny word changes. Copy the price in the owner's words: a "$45 class" isn't "$45 a person".
-- **Image or video brief:** what is shown (the real product, person or place; no stock photos pretending to be customers), the text on the image (short), and the format for each placement (square, vertical 9:16, landscape).
+- **Image or video brief:** what is shown (the real product, person or place; no stock photos pretending to be customers), the text on the image (short; "big lid" or "soft" is a product claim here too), and the format for each placement (square, vertical 9:16, landscape).
 - **Search ads:** match the words people search; include the place for local businesses; use only true claims in headlines.
 - **Platform rules:** ad policies change and differ by category (health, finance, housing, employment and others have special rules). Mark them "not verified today" unless checked on the platform's own help pages.
 - **Test plan:** 2-3 ads, one change between them, the same budget each, a stop date, and a decision rule set before launch ("keep the ad with the lower cost per [booking or sale] after [number] results").
@@ -414,7 +414,7 @@ PRE-SEND CHECK      Result: Fix first / Ready for your review
 7. Allowed to write: [every condition in the outreach policy is met / not yet: which one]
 ```
 
-- **All seven lines must pass.** Any problem, or anything not checked yet, means **Fix first**. If the person is on the do-not-contact list, the result is **Don't send**, with no corrected draft. Only the owner can confirm line 6, so ask. Otherwise, give a corrected draft: remove or bracket unproven claims, cut extra links and add any missing opt-out and sender lines. If blanks remain, the result stays Fix first; list what the owner must fill in.
+- **All seven lines must pass.** Any problem, or anything not checked yet, means **Fix first**. If the person is on the do-not-contact list, the result is **Don't send**, with no corrected draft. Only the owner can confirm line 6, so ask. Otherwise, give a corrected draft: remove or bracket unproven claims (in the subject line too), say about a link only what the owner said it does, cut extra links and add any missing opt-out and sender lines. If blanks remain, the result stays Fix first; list what the owner must fill in.
 - **Ready for your review** doesn't mean it is legal everywhere or sure to reach the inbox. Say so in one line. The owner approves it and sends it.
 
 ## 9. Repurpose one source into three pieces

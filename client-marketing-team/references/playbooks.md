@@ -152,7 +152,7 @@ First step this week: [one small action]
 Review on: [date], by counting [inquiries, bookings or sales]
 ```
 
-**4. Recommend one main channel and one backup.**
+**4. Recommend one main channel and one backup.** If you add a message to send, the owner's plans go in brackets inside it: "[Only if true: I'm booking spring jobs now.]"
 
 - **Their own customers are the best evidence.** If most recent customers came from one place, start there unless there is a clear reason not to. A few customers are a clue, not proof.
 - **It must fit their hours.** A channel they can't keep up every week is the wrong one, however popular it is.
@@ -295,7 +295,7 @@ Evidence quality: Primary (official, original data) / Secondary (reputable
 reporting or research summary) / Opinion (blog, vendor marketing, forum)
 ```
 
-Give the log at the end of any research-based plan or report. If a key claim only has opinion-level support, say so in the recommendation.
+Give the log at the end of any research-based plan or report. Fill in every column, with Primary, Secondary or Opinion for each source, and check that each limitation matches your own table. If a key claim only has opinion-level support, say so in the recommendation.
 
 ## Conversion optimization
 

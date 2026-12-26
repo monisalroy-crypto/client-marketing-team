@@ -110,7 +110,7 @@ Made or lost in total: [$]
 
 - **Doesn't know, or has no records:** treat it as paid before, so don't pay yet. Suggest looking through bank or payment-app records and old messages. If the owner simply hasn't said, ask.
 
-If nobody tracked the last campaign, check 2 is unknown, so don't pay again yet. Ask recent customers "How did you hear about us?" first. Views, likes and comments from last time don't pass a check.
+If nobody tracked the last campaign, check 2 is unknown, so don't pay again yet. Ask recent customers "How did you hear about us?" first. Views, likes and comments from last time don't pass a check: say so in those words whenever the owner mentions them, and don't call the views good.
 
 **Choosing a creator: buyers over views.** Ask these every time, even when the owner has already picked someone. Put the "Ask the owner" box below in every answer about paying a creator, even when you don't write a brief:
 

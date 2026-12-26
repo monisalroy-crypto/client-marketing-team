@@ -89,7 +89,7 @@ What you give up: [who or what this leaves out]
 4. **Test it:** say the line to 3-5 customers and ask what they think the business does and who it is for.
 5. **Save it.** Put the chosen line in the "My business" file (playbooks.md) and use it in later drafts.
 
-Fill gaps with [placeholders], never guesses. Don't say what named competitors lack unless you checked, with a source and date, and don't use "only", "first" or "best" without proof.
+Fill gaps with [placeholders], never guesses, and bracket the whole phrase, not a note beside it: "[only if true: one-to-one help]". Don't say what named competitors lack unless you checked, with a source and date, and don't use "only", "first" or "best" without proof.
 
 ## 3. Visual consistency
 

@@ -8,7 +8,7 @@ Proof is anything real that shows the business does what it says: a review, a be
 
 **The routine, after every finished job or sale:**
 
-1. **Ask for an honest review.** Ask every customer the same way, not only the happy ones. No reward, no suggested wording or star rating, and no pressure to do it on the spot.
+1. **Ask for an honest review.** Ask every customer the same way, not only the happy ones. No reward, no suggested wording or star rating, and no pressure to do it on the spot. If the owner wanted to give a reward, don't suggest spending that money on new customers instead; offer the referral program (section 10 of growth-channels.md) without an amount.
 2. **Write before and after notes,** even when there are photos: a photo doesn't say what the problem was. Two plain lines: what it was like before, and what changed. Only what the owner saw or the customer said. Record a number only if someone measured it.
 3. **Take a photo** of the work, with permission. Keep out faces, house numbers, number plates, documents and other people's belongings.
 4. **Get permission in writing,** saying exactly what may be used and where. A text message or email is fine. A public review isn't automatically permission to use it in an ad.

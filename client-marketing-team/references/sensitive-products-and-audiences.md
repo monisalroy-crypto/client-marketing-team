@@ -8,7 +8,7 @@ Read this before drafting for a product with an age limit or its own ad rules, a
 
 This covers alcohol, gambling, tobacco and vaping, cannabis and CBD, supplements, weight loss, medicines, crypto, trading and investing (courses too), loans and other credit, weapons, and adult products. If you aren't sure, treat it as covered.
 
-**Ask first (3 questions):** where the buyers are (country, and US state); what license or permission they hold; and where they want to post or advertise. Then give this check:
+**Ask first (3 questions):** where the buyers are (country, and US state); what license or permission they hold; and which platform they want to post on. If you ask about or mention paid promotion, put the matching fixed spending sentence from SKILL.md beside it. Then give this check:
 
 ```
 SENSITIVE PRODUCT CHECK: [Business], [product]      Status: Hold until checked
@@ -37,7 +37,7 @@ Rules to start from (reference snapshot: Dec 2026; recheck before relying on thi
 
 - **Talk to the parent, not the child.** For a children's product or class, write to the adult who decides and pays.
 - **Never** tell a child to buy, to ask a parent to buy, or that they will be left out without it. Don't use a child's trust, fear or lack of experience to sell.
-- **Don't collect a child's details.** Sign-up forms, quizzes, contests and messages go to a parent or guardian.
+- **Don't collect a child's details.** Sign-up forms, quizzes, contests and messages go to a parent or guardian. Giveaway terms are the owner's facts: "[Only if true: No purchase needed.]"
 - **Never aim an ad at under-18s** for a product in section 1.
 - **For teenagers,** keep it plain and factual, with no pressure about looks, weight or popularity. Check the platform's age rules first.
 - **Asked for an ad aimed at children?** Say briefly why not, then write a version for parents. The age in the request is who they wanted to reach, not who the product is suitable for: write "[ages on the label]".
@@ -72,6 +72,7 @@ One customer's great result can suggest that everyone gets it. Before using a re
 - **It was better than usual:** put what customers generally get right beside it, in the same size: "[Customer] saved 6 hours a week. [Only if true, from your records: Most customers save about (number).]"
 - **The owner doesn't know what is usual:** don't use the number. Use what the customer said about the service instead.
 - **Every line with the result in it goes inside the condition,** even in a version for later: "[Only if true, with written permission: (the result), next to (the usual result).]" A note or "Hold" above it isn't enough.
+- **Is the ad already running?** If you ask or tell them to pause it, copy the "Keeping current ads running" sentence there. Fixing the claim doesn't pass the four checks.
 - **"Results not typical" isn't a fix.** Don't offer it in place of the usual result.
 - **Health, money and weight results** also need qualified review.
 
