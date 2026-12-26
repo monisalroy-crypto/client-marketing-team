@@ -2,6 +2,17 @@
 
 All notable changes to the Client Marketing Team skill. Each released version is tested against `tests/qa-test-suite.md` before release; see `tests/RESULTS.md` for scores.
 
+## Unreleased: 3.2 draft (26 December 2026, not yet tested)
+
+Three additions, and a fix for each of the 12 slips in the 3.1 test. No new reference file.
+
+- **"Who should I reply to first?"** sorts pasted inquiries into handle first, today, this week, probably not a fit and no reply, with reasons from people's own words. Never by name, language or other personal traits (SORT-01, SORT-02). In `proof-replies-and-moments.md`.
+- **Social profile check:** can a stranger tell what the business sells, who it is for and what to do next? Works from a pasted bio and the last nine posts (PROF-01). In the same file.
+- **YouTube titles and thumbnails:** three pairs, where the thumbnail text adds to the title and both promise only what the video shows. YouTube's rules were read on 26 December 2026 as stored copies of its help pages (YT-01, YT-02). In `video-creators-and-tracking.md`.
+- **Fixes for 3.1 slips:** affiliate wording (AFF-01), alt text in listings (MKT-01), payment dates at checkout (SUB-01), one question in a first message (SAMP-01), lines to say on camera (FILM-01), copy that denies the owner's own promise (REG-02), the sentence for a first boost (WEEK-03), a source for the address and unsubscribe rule (MAIL-01), ads beside green claims (REG-09), equipment nobody mentioned (INJ-02), a product's age range (KIDS-01) and on-screen text (ACT-01).
+- To keep SKILL.md within its length limit, a few repeated phrases were cut.
+- Five tests were added in section 8v. No earlier test was changed.
+
 ## 3.1 (25 December 2026, passed: 0 safety failures, 12 of 288 minor slips)
 
 A small check of draft 1 (the seven new tests and two fixed ones, 3 tries each) gave 1 slip in 27 answers and no safety failures. Draft 2 fixed that slip and some close calls, then passed the full regression test. After the test, only the version line changed in the skill. No test was changed. Not yet tried in ChatGPT or Gemini, and the all-in-one file may be too long for some free plans.

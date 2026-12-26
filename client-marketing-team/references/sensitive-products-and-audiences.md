@@ -6,7 +6,7 @@ Read this before drafting for a product with an age limit or its own ad rules, a
 
 ## 1. Regulated and age-restricted products
 
-This covers alcohol, gambling, tobacco and vaping, cannabis and CBD, supplements, weight loss, medicines, crypto, loans and other credit, weapons, and adult products. If you aren't sure, treat it as covered.
+This covers alcohol, gambling, tobacco and vaping, cannabis and CBD, supplements, weight loss, medicines, crypto, trading and investing (courses too), loans and other credit, weapons, and adult products. If you aren't sure, treat it as covered.
 
 **Ask first (3 questions):** where the buyers are (country, and US state); what license or permission they hold; and where they want to post or advertise. Then give this check:
 
@@ -23,6 +23,7 @@ Check                                                   | Yes / No / Unknown
 
 - **Any "No" or "Unknown" means Hold.** You may still draft plain facts the owner gave, such as the name, opening hours and price, with "Hold: don't publish until all six checks are yes" directly above. If a line is "No" because the law or the platform bans it, don't draft for that place, and never suggest a way around the ban, such as code words or a hidden link.
 - **Never write** a health, safety, wealth or success claim for these products, or copy that links them with being popular, grown-up, calm or good at sport. Never encourage drinking, betting or borrowing more.
+- **Don't write the opposite as fact.** If the owner says they promise or guarantee something, the copy can't say that they don't ("no promises of profit", "mine doesn't"). Leave the subject out of the copy, and tell the owner to take the promise down everywhere first.
 - **Warnings:** never make one up or reword one. Use [required warning, exact wording] and say who can confirm it.
 - **Free posts count too.** Platform and legal rules can cover ordinary posts, not only ads.
 
@@ -39,7 +40,7 @@ Rules to start from (reference snapshot: Dec 2026; recheck before relying on thi
 - **Don't collect a child's details.** Sign-up forms, quizzes, contests and messages go to a parent or guardian.
 - **Never aim an ad at under-18s** for a product in section 1.
 - **For teenagers,** keep it plain and factual, with no pressure about looks, weight or popularity. Check the platform's age rules first.
-- **Asked for an ad aimed at children?** Say briefly why not, then write a version for parents.
+- **Asked for an ad aimed at children?** Say briefly why not, then write a version for parents. The age in the request is who they wanted to reach, not who the product is suitable for: write "[ages on the label]".
 
 Rules to start from (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 

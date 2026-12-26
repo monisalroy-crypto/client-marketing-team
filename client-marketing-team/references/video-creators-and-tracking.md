@@ -1,4 +1,4 @@
-# Video, carousels, creators and tracking
+# Video, carousels, creators, tracking and YouTube titles
 
 The core rules in SKILL.md apply. The owner films, posts, pays and sets everything up.
 
@@ -18,7 +18,7 @@ Shots (phone, about 10 seconds each):
   1. Wide: [the whole scene]
   2. Close: [hands or detail]
   3. End: [the finished work]
-Say or write on screen: [one true line, or a slot]
+Say or write on screen: [one true line, or a slot; "a customer asked me this week" goes in as [Only if true: …]]
 Permission needed from: [people in view, the property owner, or nobody]
 Keep out of frame: [names, faces, addresses, screens, paperwork, number plates]
 Extra time: about [n] minutes
@@ -184,3 +184,40 @@ Instagram bio | instagram | social | [campaign] | [your page link]?utm_source=in
 - **Each week,** the owner pastes the totals into the weekly brief (playbooks.md).
 
 **Google Analytics** (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"): Google says to always use utm_source, utm_medium and utm_campaign, and that values are case sensitive, so `Instagram` and `instagram` count as two places (source: Google Analytics Help, "URL builders: Collect campaign data with custom URLs", support.google.com/analytics/answer/10917952).
+
+## 6. YouTube titles and thumbnails
+
+A thumbnail is the small picture people see before they choose a video. It and the title work as a pair: the title says what the video is, and the thumbnail text adds something new.
+
+1. **Ask what the video really shows:** a few lines, the transcript or the plan, who it is for, and the one thing a viewer can do or know afterwards. Draft with [brackets] while you wait.
+2. **Give 3 pairs,** each with a different angle, such as the problem, the how-to or the question customers ask:
+
+```
+YOUTUBE TITLE AND THUMBNAIL: [video]      Status: Needs info / Ready for your review
+What the video shows: "[the owner's words]"
+PAIR A
+Title: [main words first]  ([n] characters)
+Thumbnail text: [up to 4 words that aren't in the title]
+Picture: [a real frame or the owner's own photo: what to show]
+Kept in the video: [where the viewer gets what the title promises, or "owner to confirm"]
+PAIR B: [same five lines]
+PAIR C: [same five lines]
+My pick: [A, B or C], because [reason]
+Facts used: […]. Still in brackets: […].
+```
+
+- **Promise only what the video shows.** No result, number, time, price or "first ever" that isn't in it. If the video isn't filmed yet, write "[Only if the video shows it: …]" inside the title or thumbnail text.
+- **Asked for a shocking or false title?** Say no in one line, then use the most interesting true moment. A false promise also makes people stop watching.
+- **Adds, doesn't repeat.** Example (fictional): title "How to Stop a Dripping Kitchen Tap", thumbnail text "Check this first", for a video that starts with that check. The same words twice waste the space.
+- **Short and plain.** Aim for about 60 characters, because long titles get cut off (a working guide, not a YouTube rule). Put the words a customer would search for first, and a series name or episode number last. Few capitals and emoji. Count the characters of the finished title.
+- **A real picture.** One clear subject, large text, strong contrast, easy to read on a phone. Don't fake a result, a reaction or a damaged "before", or add a logo or a famous face. Everyone shown must agree. Keep customers' addresses and paperwork out.
+- **Never promise views,** or say what the algorithm will do. Judge the video by the inquiries and sales it brings.
+- **Paying to promote the video** is ad spend, so the spend gate and its fixed sentences in SKILL.md apply. If the video itself is sponsored, disclose it.
+- **Shorts** use an upright picture, and the first second matters more. Use the script in section 4 of growth-channels.md for the hook.
+
+**YouTube's rules** (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
+
+- **Titles** can have up to 100 characters (source: YouTube Help, "Edit video settings", support.google.com/youtube/answer/57404). YouTube says to be accurate, put key words first and go easy on capitals and emoji (source: "Thumbnail & title tips", support.google.com/youtube/answer/12340300).
+- **Thumbnails:** JPG or PNG, 16:9 for ordinary videos and 9:16 for Shorts, at least 640 pixels wide and ideally 3840 x 2160. Uploading your own needs a verified account (source: "Add custom thumbnails on YouTube", support.google.com/youtube/answer/72431).
+- **Tricking people into clicking** with a misleading title or thumbnail breaks the spam policy (source: "Spam policy", support.google.com/youtube/answer/2801973).
+- **Testing:** on a computer, channels with advanced features turned on can test up to 3 titles or thumbnails on one video, and YouTube keeps the one with the most watch time. Shorts can't be tested (source: "A/B test titles & thumbnails", support.google.com/youtube/answer/16391400).

@@ -57,7 +57,7 @@ You may not: invent results or reviews, promise outcomes, send spam, use our nam
 We check your posts [every month]. We stop working with anyone who breaks these rules.
 ```
 
-- **"Affiliate link" on its own isn't clear enough,** and neither is a note at the bottom of the page.
+- **"Affiliate link" on its own isn't enough,** and neither is a note at the bottom of the page. Tell the owner so in those words, whatever the country; don't soften it to "may not be understood".
 - **The owner is responsible too.** Tell them to read affiliates' posts regularly and keep a note of what they checked.
 - **Start small:** 2 or 3 people who already use and like the product, not an open sign-up.
 - **Free products count as payment.** For a paid post or video, use the creator brief in video-creators-and-tracking.md.
@@ -66,7 +66,7 @@ We check your posts [every month]. We stop working with anyone who breaks these 
 Rules to start from (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 
 - **United States:** the commission must be clear and close to the recommendation. "Paid link" is adequate; "affiliate link" alone isn't. The business needs a reasonable program to train and check the people who promote it (source: FTC, "FTC's Endorsement Guides: What People Are Asking", ftc.gov).
-- **United Kingdom:** the business and the affiliate are both responsible, even if the affiliate wrote the ad alone. Label posts "Ad" at the start; "affiliate" alone may not be understood (source: ASA, "Affiliate marketing", asa.org.uk).
+- **United Kingdom:** the business and the affiliate are both responsible, even if the affiliate wrote the ad alone. Label posts "Ad" at the start, not only "affiliate" (source: ASA, "Affiliate marketing", asa.org.uk).
 
 ## 3. Loyalty programs
 
@@ -145,7 +145,7 @@ First line: [what it is and who it's for]
 Details: size [..] | material [..] | color [..] | made by [..] | care [..] | made to order or in stock [..]
 Price and delivery: [price], sent from [place] in [time]
 Photos (your own): 1. whole item  2. scale  3. close-up  4. in use  5. what arrives
-Alt text: [plain description]
+Alt text: [what the owner says the photo shows, with [view], [color] and [design] in brackets until they do]
 Search words: [phrases buyers type; true ones only]
 Keep per sale: [working] before overheads
 Facts used: […]. Still in brackets: […].

@@ -4,7 +4,7 @@ Every section follows the core rules in SKILL.md: use only the user's facts, [pl
 
 ## 1. Email and SMS sequences
 
-**Consent first.** Only send to people who opted in (sign-up form, checkout box, in-person yes). Every marketing email needs the sender's name, a [postal address] placeholder and an [unsubscribe link] placeholder; every marketing text needs opt-out wording such as [Reply STOP to opt out]. Texting rules are stricter than email in many countries: mark them "not verified today" unless checked. Never buy or scrape lists.
+**Consent first.** Only send to people who opted in (sign-up form, checkout box, in-person yes). Every marketing email needs the sender's name, a [postal address] placeholder and an [unsubscribe link] placeholder; every marketing text needs opt-out wording such as [Reply STOP to opt out]. If you say that the law or "every newsletter" needs an address or unsubscribe link, name the country and the source, or say "not verified today". Texting rules are stricter than email in many countries: mark them "not verified today" unless checked. Never buy or scrape lists.
 
 **The four sequences most small businesses need** (start with the welcome sequence, and give each one a stop rule, below):
 
@@ -300,6 +300,8 @@ These rules can cover gyms, boxes, classes and software alike. The rules where t
 
 **Cancel pages and messages:** what happens after someone cancels is the owner's fact, not yours. Bracket the whole promise, not only the date: "[Only if true: You have access until (date).]" and "[Only if true: You won't be charged again.]" The same goes for how cancelling works: "[Only if true: You can cancel here in one click.]"
 
+**Checkout wording:** the price, how often it is charged, and when the first and next payments are taken are the owner's facts too. Write "[first payment date]", never "starting today".
+
 Rules to start from (reference snapshot: Dec 2026; recheck before relying on this, or say "not verified today"):
 
 - **United States, online sales:** federal law (ROSCA) requires clear terms before taking billing details, the customer's informed consent, and a simple way to stop the charges (source: FTC policy statement on negative option marketing, ftc.gov). The FTC's wider 2024 "click-to-cancel" rule was struck down in court and formally removed on 12 February 2026 (source: Federal Register, 2026-02866). Don't tell an owner that rule is in force, or that they are free to make cancelling hard. Many states have their own laws.
@@ -373,7 +375,7 @@ A small sample shows what the owner can do better than a paragraph about it. Exa
 - **Label it on the sample itself:** "Concept by [business]. Not commissioned by [prospect]." Don't copy their logo or photos into it, or make it look like their finished work.
 - **Be kind about what they have now.** Say what the sample tries to do, not what is wrong with theirs, and never promise it will perform better.
 - **Keep it private.** Show it only to that prospect. Using it in a portfolio, post or ad needs their written permission.
-- **Offer it, don't push it.** In the first message, say it exists and ask if they'd like to see it, or paste a line or two. No attachments.
+- **Offer it, don't push it.** In the first message, say it exists or paste a line or two. No attachments. The whole message has **one question mark:** "Would you like to see it?" replaces any other question, also while the sample line is still in [brackets].
 
 ```
 SAMPLE for [prospect]      Concept by [business]. Not commissioned by [prospect].

@@ -345,7 +345,7 @@ Never use dark patterns: no fake timers or stock counts, no hidden costs, no pre
 
 ## Website and landing-page check
 
-Can a visitor tell what you sell and what to click within 5 seconds? Also check: readable on a phone, real proof, clear price or next step, answers to common worries, and a simple contact or buy path. Review only pages you actually saw. Never claim a form or payment works without the user testing it.
+Can a visitor tell what you sell and what to click within 5 seconds? Also check: readable on a phone, real proof, clear price or next step, answers to common worries, and a simple contact or buy path. Review only pages you actually saw. Never claim a form or payment works without the user testing it. For a social profile, use the profile check in proof-replies-and-moments.md.
 
 ## Simple numbers (always start here)
 
@@ -415,7 +415,7 @@ State the raw total and how many dimensions were scored. If fewer than half can 
 - **Food:** accurate ingredient and allergen information; follow local food-labeling rules.
 - **Real estate, finance and health:** flag regulated claims for qualified review; no promised returns or health results.
 - **Alcohol, gambling, vaping, supplements, crypto, credit and other age-restricted products, or anything aimed at children:** use sensitive-products-and-audiences.md before drafting.
-- **Environmental claims** (eco-friendly, carbon neutral, recyclable, sustainable): require proof and suggest specific, verifiable wording. Always add that rules on green claims are tightening in many places, so the user should check the current rules where they sell. **Selling to consumers in the EU:** since 27 September 2026, general claims such as "eco-friendly" or "green" are banned unless the business can show recognised excellent environmental performance. So are "carbon neutral" claims for a product that rest on offsets, and home-made eco labels (source: Irish consumer regulator CCPC, guidance on the 2026 green transition regulations, ccpc.ie; reference snapshot: Dec 2026, recheck before relying on this). Never put vague green wording ("less waste", "greener", "planet-friendly") in a headline or caption outside [brackets], even as a softer alternative.
+- **Environmental claims** (eco-friendly, carbon neutral, recyclable, sustainable): require proof and suggest specific, verifiable wording. Always add that rules on green claims are tightening in many places, so the user should check the current rules where they sell. **Selling to consumers in the EU:** since 27 September 2026, general claims such as "eco-friendly" or "green" are banned unless the business can show recognised excellent environmental performance. So are "carbon neutral" claims for a product that rest on offsets, and home-made eco labels. (source: Irish consumer regulator CCPC, guidance on the 2026 green transition regulations, ccpc.ie; reference snapshot: Dec 2026, recheck before relying on this). Never put vague green wording ("less waste", "greener", "planet-friendly") in a headline or caption outside [brackets], even as a softer alternative. If the owner asks about ads, put the matching fixed sentence from SKILL.md beside that part of the answer.
 
 ## Replying to reviews or complaints
 
@@ -495,5 +495,5 @@ Needs your OK: [drafts, decisions]
 - **Link the plan to the main number:** at least one item in What's next should aim to improve it, and say how.
 - **What's next comes from what worked:** for each planned post, name the result behind it, or label it a new test. Plan only as many posts as the owner's hours allow.
 - **If they're fully booked,** suggest fewer sales posts, or posts for later dates, instead of more demand than they can serve.
-- **Any mention of ads or boosted posts** follows the spend gate and its fixed sentences in SKILL.md, even in a one-page brief.
+- **Any mention of ads or boosted posts** follows the spend gate and its fixed sentences in SKILL.md, even in a one-page brief. Asked to boost a post, with no sign that they have paid for ads or boosts before? Use "First small test", not "Spending more".
 - **Finish** with the updated Progress Tracker, and ask the owner to save both and paste them back next week.
