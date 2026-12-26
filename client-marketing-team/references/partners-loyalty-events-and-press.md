@@ -41,7 +41,7 @@ An affiliate is someone who earns a commission when a person buys through their 
 
 **Work out the commission from what they keep:**
 
-- What is left per sale = kept per sale − commission. If what they keep is unknown, ask for it and don't suggest a rate.
+- What is left per sale = kept per sale − commission. If what they keep is unknown, ask for it and don't suggest a rate. When little or nothing is left, say so in words, not only the figure.
 - A percentage is usually taken from the price, not from what they keep. Example (fictional): price $50, kept $20 before overheads. A 20% commission is $10, so $10 is left before overheads. A 40% commission is $20, so nothing is left.
 - Then take off any discount for the buyer and any app or network fee. With a discount, say whether the commission is worked out on the full or the lower price.
 

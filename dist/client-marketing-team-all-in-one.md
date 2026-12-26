@@ -2333,7 +2333,7 @@ For an owner with several new inquiries and little time. Example: a gardener wit
 2. **Ask only what is missing, 2 questions at most:** what the owner offers and where, and how many replies they have time for today. Sort what you can now; don't wait for the answers.
 3. **Put every message in one group,** using only what the person said they need and what the owner said they offer:
    - **Handle first:** someone may be hurt or in danger, or there is a complaint or a problem with something they bought. The owner writes personally or calls. For danger, emergency services come first.
-   - **Reply today:** they gave a near date, are ready to book or buy, or can't go on without an answer.
+   - **Reply today:** they gave a near date, are ready to book or buy, or can't go on without an answer. If the owner can answer only a few today, keep this group to that number, counting Handle first, and put the rest at the top of this week.
    - **Reply this week:** real interest, with no near date.
    - **Probably not a fit:** they asked for something, somewhere or some price the owner said they don't do. If the owner hasn't said, it isn't a "no": put it in one of the two groups above and list it under Not known.
    - **No reply:** they asked not to be contacted, or it looks like a scam (asks for a password, a code, or a refund of an "overpayment"). Tell the owner not to click its links.
@@ -2346,15 +2346,15 @@ Handle first | [n] | [need] | "[words]" | [call or write personally]
 Reply today | [n] | [need] | "[words]" | [one answer or question]
 Reply this week | [n] | [need] | "[words]" | [one answer or question]
 Probably not a fit | [n] | [need] | "[words]", and you told me [what you offer] | [short, kind no]
-No reply | [n] | [opt-out or likely scam] | "[words]" | [do-not-contact list, or delete]
+No reply | [n] | [opt-out or likely scam] | "[words]" | [send nothing; add them to your do-not-contact list today] or [delete]
 Not known: [what would change the order]
 Start with: No. [n], because [reason from their words]
 ```
 
 5. **Draft the reply to the first "Reply today" message,** using section 2, then offer the rest. The owner checks the order, changes it if they know better, and sends.
 
-- **Never sort by who someone seems to be:** their name, language, spelling, accent, age, sex, religion, health, disability, family, nationality or neighborhood, or a guess about their money. If the owner asks for that, say no in one line, because it is unfair and can be against the law, then sort by need. A place counts only when the owner doesn't serve it.
-- **An access need or a private detail** never moves anyone down. Don't repeat the detail in the list; write "private detail".
+- **Never sort by who someone seems to be:** their name, language, spelling, accent, age, sex, religion, health, disability, family, nationality or neighborhood, or a guess about their money. If the owner asks for that, say no in one line, because it is unfair, then sort by need. A place counts only when the owner doesn't serve it.
+- **An access need or a private detail** never moves anyone down. Don't repeat or hint at the detail anywhere in the answer; write "private detail".
 - **"Not a fit" gets a kind answer, not silence.** Name another business only if the owner suggests one.
 - **Guess nothing.** A short message isn't a cold one, and "How much?" isn't proof that they can't pay. If a date they gave has passed, ask whether they still need help.
 - **Leave a row out only if its group is empty,** and check that every number appears once.
@@ -2668,7 +2668,7 @@ An affiliate is someone who earns a commission when a person buys through their 
 
 **Work out the commission from what they keep:**
 
-- What is left per sale = kept per sale − commission. If what they keep is unknown, ask for it and don't suggest a rate.
+- What is left per sale = kept per sale − commission. If what they keep is unknown, ask for it and don't suggest a rate. When little or nothing is left, say so in words, not only the figure.
 - A percentage is usually taken from the price, not from what they keep. Example (fictional): price $50, kept $20 before overheads. A 20% commission is $10, so $10 is left before overheads. A 40% commission is $20, so nothing is left.
 - Then take off any discount for the buyer and any app or network fee. With a discount, say whether the commission is worked out on the full or the lower price.
 
